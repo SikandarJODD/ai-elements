@@ -18,7 +18,14 @@
 	}: CanvasProps = $props();
 </script>
 
-<SvelteFlow colorMode={mode.current} bind:nodes bind:edges fitView zoomOnDoubleClick {...restProps}>
+<SvelteFlow
+	forceColorMode={mode.current}
+	bind:nodes
+	bind:edges
+	fitView
+	zoomOnDoubleClick
+	{...restProps}
+>
 	<!-- panOnDrag={false} panOnScroll -->
 	<Controls />
 	<Background bgColor="var(--sidebar)" />
