@@ -104,7 +104,7 @@
 					<Queue.SectionContent>
 						<Queue.List>
 							{#each messages as message (message.id)}
-								{@const summary = (() => {
+								{const summary = $derived.by(() => {
 									const textParts = message.parts.filter(
 										(p) => p.type === "text"
 									);
@@ -113,10 +113,10 @@
 										.join(" ")
 										.trim();
 									return text || "(queued message)";
-								})()}
-								{@const hasFiles = message.parts.some(
+								})}
+								{const hasFiles = $derived(message.parts.some(
 									(p) => p.type === "file" && p.url
-								)}
+								))}
 
 								<Queue.Item>
 									<div class="flex items-center gap-2">
@@ -176,7 +176,7 @@
 					<Queue.SectionContent>
 						<Queue.List>
 							{#each todos as todo (todo.id)}
-								{@const isCompleted = todo.status === "completed"}
+								{const isCompleted = $derived(todo.status === "completed")}
 								<Queue.Item>
 									<div class="flex items-center gap-2">
 										<Queue.ItemIndicator completed={isCompleted} />

@@ -8,7 +8,7 @@
 	import { UseClipboard } from "#lib/hooks/use-clipboard.svelte.ts";
 	import { scale } from "svelte/transition";
 	import Button from "../ui/button/button.svelte";
-	import Code from "#lib/components/ui/code/code.svelte.ts";
+	import Code from "#lib/components/ui/code/code.svelte";
 
 	interface CodeViewProps {
 		activeFile?: BlockCodeFile;

@@ -7,12 +7,12 @@
 		children,
 		title,
 		titleBaseClass,
-	} = $props<{
+	}: {
 		class?: string;
 		children?: Snippet;
 		title?: string;
 		titleBaseClass?: string;
-	}>();
+	} = $props();
 </script>
 
 <div class={cn("relative pb-10 pl-8", className)}>

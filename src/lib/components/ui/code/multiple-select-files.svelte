@@ -263,9 +263,9 @@
 			<Select.Trigger size="sm" class="min-w-76">
 				<span class="flex min-w-0 items-center gap-1.5">
 					{#if selectedCode}
-						{@const CurrentFileIcon = getIconForKind(
+						{const CurrentFileIcon = $derived(getIconForKind(
 							inferFileKind(selectedCode.name, selectedCode.lang)
-						)}
+						))}
 						<CurrentFileIcon class="size-4" />
 					{/if}
 					<span class="truncate font-mono text-[13px] text-primary">
@@ -277,7 +277,7 @@
 			<Select.Content align="start" class="max-h-80 overflow-auto p-1">
 				{#each code as item, index (`${item.name}-${index}`)}
 					<Select.Item value={String(index)} class="gap-2 pr-9">
-						{@const ItemIcon = getIconForKind(inferFileKind(item.name, item.lang))}
+						{const ItemIcon = $derived(getIconForKind(inferFileKind(item.name, item.lang)))}
 						<ItemIcon class="size-4" />
 						<span class="truncate font-mono text-sm">{item.name}</span>
 					</Select.Item>
@@ -342,9 +342,9 @@
 														class="size-4 shrink-0 text-amber-600 dark:text-amber-400"
 													/>
 												{:else}
-													{@const EntryIcon = getIconForKind(
+													{const EntryIcon = $derived(getIconForKind(
 														entry.fileKind ?? inferFileKind(entry.name)
-													)}
+													))}
 													<EntryIcon class="size-4 shrink-0" />
 												{/if}
 												<span class="truncate font-mono text-xs sm:text-sm">
