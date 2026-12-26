@@ -1,19 +1,20 @@
 <script lang="ts">
-	import { Button } from "$lib/components/ui/button";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { FaviconLink } from "#lib/components/ui/favicon-link/index.ts";
 </script>
 
 <div
-	class="flex sticky top-0 z-50 items-center justify-center gap-1 bg-[lab(95.916_-1.21653_23.111)] px-4 h-14 md:h-12 text-left md:text-center text-[lab(15.8111_20.9107_23.3752)] dark:bg-[lab(22_8_15)] dark:text-[lab(92_-1_18)]"
+	class="bg-secondary/30 z-50 flex h-14 items-center justify-center gap-1 rounded-lg border px-4 text-left md:h-12 md:text-center"
 >
-	<p class="text-sm font-normal">Explore the official shadcn-svelte AI Elements.</p>
-	<Button
-		variant="link"
-		class="shrink-0 cursor-pointer! text-[lab(15.8111_20.9107_23.3752)] underline dark:text-[lab(92_-1_18)] pl-1 pr-2"
+	<p class="text-sm font-normal">Explore the Official Shadcn-Svelte AI Elements.</p>
+	<FaviconLink
 		href="https://www.shadcn-svelte.com/docs/ai-elements"
 		target="_blank"
 		rel="noreferrer"
+		class="dark:bg-secondary dark:text-primary shrink-0 cursor-pointer! rounded-sm bg-amber-700/10 py-0.5 pr-2 pl-1.5 text-sm! text-[#FF3E00]/90 hover:text-[#FF3E00]/80"
 		data-s-event="shadcn-svelte-ai-elements-banner-click"
+		imageClass="rounded-xs"
 	>
-		Learn More
-	</Button>
+		AI Elements
+	</FaviconLink>
 </div>

@@ -1,13 +1,11 @@
 <script lang="ts">
 	import { page } from "$app/state";
-	import Toc from "$lib/components/docs/base/toc/toc.svelte";
-	import DocsNavigation from "$lib/components/docs/layout/navigation/docs-navigation.svelte";
-	import { UseToc } from "$lib/hooks/use-toc.svelte";
-	import { getPrevNext } from "$lib/registry/components";
-	import * as Sidebar from "$lib/components/ui/sidebar/index.js";
-	import AppSidebar from "$lib/components/docs/layout/all-sidebar/app-sidebar.svelte";
-	import ContributeCard from "$lib/components/docs/base/main/contribute-card.svelte";
-	import SupportWork from "$lib/components/docs/base/main/support-work.svelte";
+	import Toc from "#lib/components/docs/base/toc/toc.svelte";
+	import DocsNavigation from "#lib/components/docs/layout/navigation/docs-navigation.svelte";
+	import { UseToc } from "#lib/hooks/use-toc.svelte.ts";
+	import { getPrevNext } from "#lib/registry/components.ts";
+	import ContributeCard from "#lib/components/docs/base/main/contribute-card.svelte";
+	import SupportWork from "#lib/components/docs/base/main/support-work.svelte";
 
 	let { children } = $props();
 
@@ -29,22 +27,21 @@
 	});
 </script>
 
-<Sidebar.Provider>
-	<AppSidebar />
+<div class="@container w-full px-4 py-6 sm:px-6">
 	<div
-		class="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-8 w-full xl:grid-cols-8 gap-x-8 px-4 py-6 sm:px-6 lg:gap-x-10 lg:pr-4 lg:pl-6 xl:pl-10"
+		class="mx-auto grid w-full max-w-7xl grid-cols-1 gap-x-8 @min-[44rem]:grid-cols-[minmax(0,1fr)_clamp(12rem,26%,18rem)] @min-[60rem]:gap-x-10 @min-[70rem]:gap-x-20"
 	>
-		<main class="min-w-full md:col-span-6 lg:col-span-6 xl:col-span-6" bind:this={toc.ref}>
+		<div class="mx-auto w-full max-w-4xl min-w-0 pt-3" bind:this={toc.ref}>
 			<!-- Main area -->
 			{@render children()}
 
 			<!-- Prev/Next Navigation -->
 			<DocsNavigation previous={navigation.previous} next={navigation.next} />
-		</main>
+		</div>
 
-		<aside class="hidden w-full shrink-0 lg:block lg:col-span-2 xl:col-span-2">
-			<div class="sticky top-28">
-				<div class="flex h-[calc(100vh-10rem)] min-h-0 flex-col">
+		<aside class="hidden min-w-0 @min-[44rem]:block">
+			<div class="sticky top-12">
+				<div class="flex h-[calc(100dvh-6rem)] min-h-0 flex-col">
 					<div>
 						<h2 class="mb-2 text-sm font-medium">On this page</h2>
 					</div>
@@ -59,4 +56,4 @@
 			</div>
 		</aside>
 	</div>
-</Sidebar.Provider>
+</div>

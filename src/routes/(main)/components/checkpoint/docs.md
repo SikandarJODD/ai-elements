@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Checkpoint } from "$lib/components/ai-elements/checkpoint";
+  import { Checkpoint } from "#lib/components/ai-elements/checkpoint/index.ts";
 </script>
 
 <Checkpoint />

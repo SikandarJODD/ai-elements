@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import type { HTMLAttributes } from "svelte/elements";
 
 	type GridFillerProps = HTMLAttributes<HTMLDivElement> & {
@@ -39,12 +39,16 @@
 </script>
 
 {#each { length: maxFillers } as _, i}
-	{@const neededSm = (smColumns - (totalItems % smColumns)) % smColumns}
-	{@const neededMd = (actualMdColumns - (totalItems % actualMdColumns)) % actualMdColumns}
-	{@const neededLg = (actualLgColumns - (totalItems % actualLgColumns)) % actualLgColumns}
-	{@const showSm = i < neededSm ? "sm:block" : "sm:hidden"}
-	{@const showMd = i < neededMd ? "md:block" : "md:hidden"}
-	{@const showLg = i < neededLg ? "lg:block" : "lg:hidden"}
+	{const neededSm = $derived((smColumns - (totalItems % smColumns)) % smColumns)}
+	{const neededMd = $derived(
+		(actualMdColumns - (totalItems % actualMdColumns)) % actualMdColumns
+	)}
+	{const neededLg = $derived(
+		(actualLgColumns - (totalItems % actualLgColumns)) % actualLgColumns
+	)}
+	{const showSm = $derived(i < neededSm ? "sm:block" : "sm:hidden")}
+	{const showMd = $derived(i < neededMd ? "md:block" : "md:hidden")}
+	{const showLg = $derived(i < neededLg ? "lg:block" : "lg:hidden")}
 
 	<!-- {#if showSm === 'sm:hidden' && showMd === 'md:hidden' && showLg === 'lg:hidden'}
 		<div></div>

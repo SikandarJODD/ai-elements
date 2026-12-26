@@ -1,7 +1,7 @@
 <script lang="ts">
-	import * as PromptInput from "$lib/components/ai-elements/prompt-input";
-	import type { Message } from "$lib/components/ai-elements/prompt-input";
-	import { Button } from "$lib/components/ui/button";
+	import * as PromptInput from "#lib/components/ai-elements/prompt-input/index.ts";
+	import type { Message } from "#lib/components/ai-elements/prompt-input/index.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
 	import { Image, Lightbulb, Telescope } from "@lucide/svelte";
 
 	function handleSubmit(message: Message) {
@@ -43,8 +43,8 @@
 				{#if mode === "create-image"}
 					<Button size="sm" variant="outline" class="rounded-full font-normal">
 						<Image strokeWidth={1.4} />
-						Image</Button
-					>
+						Image
+					</Button>
 				{:else if mode === "thinking"}
 					<Button size="sm" variant="outline" class="rounded-full font-normal">
 						<Lightbulb strokeWidth={1.4} />

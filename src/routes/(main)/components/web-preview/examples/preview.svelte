@@ -1,6 +1,6 @@
 <script lang="ts">
-	import * as WebPreview from "$lib/components/ai-elements/web-preview/index.js";
-	import type { LogEntry } from "$lib/components/ai-elements/web-preview/index.js";
+	import * as WebPreview from "#lib/components/ai-elements/web-preview/index.js";
+	import type { LogEntry } from "#lib/components/ai-elements/web-preview/index.js";
 
 	import ArrowLeft from "@lucide/svelte/icons/arrow-left";
 	import ArrowRight from "@lucide/svelte/icons/arrow-right";

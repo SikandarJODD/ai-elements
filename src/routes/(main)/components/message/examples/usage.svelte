@@ -1,15 +1,15 @@
 <script lang="ts">
 	import CopyIcon from "@lucide/svelte/icons/copy";
 	import RefreshCcwIcon from "@lucide/svelte/icons/refresh-ccw";
-	import * as PromptInput from "$lib/components/ai-elements/prompt-input";
-	import type { PromptInputMessage } from "$lib/components/ai-elements/prompt-input";
+	import * as PromptInput from "#lib/components/ai-elements/prompt-input/index.ts";
+	import type { PromptInputMessage } from "#lib/components/ai-elements/prompt-input/index.ts";
 	import {
 		Message,
 		MessageContent,
 		MessageResponse,
 		MessageActions,
 		MessageAction,
-	} from "$lib/components/ai-elements/message";
+	} from "#lib/components/ai-elements/message/index.ts";
 
 	import { Chat } from "@ai-sdk/svelte";
 	let chat = new Chat({});
@@ -33,7 +33,7 @@
 <div class="flex w-full max-w-2xl flex-col gap-4">
 	<div class="flex w-full flex-col gap-4">
 		{#each chat.messages as message, index (message.id)}
-			{@const isLastMessage = index === chat.messages.length - 1}
+			{const isLastMessage = $derived(index === chat.messages.length - 1)}
 			{#each message.parts as part}
 				{#if part.type === "text"}
 					<Message from={message.role}>

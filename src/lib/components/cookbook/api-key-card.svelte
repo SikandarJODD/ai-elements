@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { Button } from "$lib/components/ui/button";
-	import { Input } from "$lib/components/ui/input";
-	import * as Popover from "$lib/components/ui/popover";
-	import * as HoverCard from "$lib/components/ui/hover-card";
-	// import { openRouterKeyStore } from "$lib/config/open-router-key.svelte";
-	// import { aiGatewayKeyStore } from "$lib/config/ai-gateway-key.svelte";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { Input } from "#lib/components/ui/input/index.ts";
+	import * as Popover from "#lib/components/ui/popover/index.ts";
+	import * as HoverCard from "#lib/components/ui/hover-card/index.ts";
+	// import { openRouterKeyStore } from "#lib/config/open-router-key.svelte";
+	// import { aiGatewayKeyStore } from "#lib/config/ai-gateway-key.svelte";
 	import KeyIcon from "@lucide/svelte/icons/key-round";
 	import Trash2Icon from "@lucide/svelte/icons/trash-2";
 	import CheckIcon from "@lucide/svelte/icons/check";
@@ -71,8 +71,9 @@
 						<h5 class="text-sm font-medium">OpenRouter API Key</h5>
 						<span
 							class="rounded-full bg-green-500/15 px-2 py-0.5 text-[10px] font-medium text-green-600 dark:text-green-400"
-							>free</span
 						>
+							free
+						</span>
 					</div>
 					<p class="text-muted-foreground text-xs">
 						Used for text generation & streaming

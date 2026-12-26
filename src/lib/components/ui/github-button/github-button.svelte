@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import type { ButtonProps, Size } from "$lib/components/ui/extra/button.svelte";
+	import type { ButtonProps, Size } from "#lib/components/ui/extra/button.svelte";
 
 	export type GithubButtonProps = Omit<ButtonProps, "href" | "children" | "size"> & {
 		repo: {
@@ -13,8 +13,8 @@
 </script>
 
 <script lang="ts">
-	import Button, { sizeMap } from "$lib/components/ui/extra/button.svelte";
-	import { cn } from "$lib/utils";
+	import Button, { sizeMap } from "#lib/components/ui/extra/button.svelte";
+	import { cn } from "#lib/utils.ts";
 	import { cubicInOut } from "svelte/easing";
 	import { Tween } from "svelte/motion";
 
@@ -51,13 +51,13 @@
 
 <Button
 	href={`https://github.com/${repo.owner}/${repo.repo}`}
-	class={cn("gap-2 font-mono text-xs [&_span]:text-muted-foreground", className)}
+	class={cn("[&_span]:text-muted-foreground gap-2 font-mono text-xs", className)}
 	{variant}
 	size={stars === undefined ? sizeMap[size].icon : sizeMap[size].normal}
 	{...rest}
 >
 	<svg
-		class={cn("size-4 shrink-0 fill-current text-foreground", className)}
+		class={cn("text-foreground size-4 shrink-0 fill-current", className)}
 		viewBox="0 0 256 250"
 		xmlns="http://www.w3.org/2000/svg"
 		preserveAspectRatio="xMidYMid"

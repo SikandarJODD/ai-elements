@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import { untrack } from "svelte";
 	import { WebPreviewContext, setWebPreviewContext } from "./web-preview-context.svelte.js";
 

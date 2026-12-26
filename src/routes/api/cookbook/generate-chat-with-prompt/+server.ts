@@ -1,7 +1,7 @@
 import { type ModelMessage, generateText } from "ai";
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
 import type { RequestHandler } from "./$types";
-import { OPENROUTER_API_KEY } from "$env/static/private";
+import { OPENROUTER_API_KEY } from "$app/env/private";
 import { json } from "@sveltejs/kit";
 
 // z-ai/glm-4.5-air:free
@@ -18,7 +18,7 @@ export const POST: RequestHandler = async ({ request }) => {
 	let text = await generateText({
 		model: openrouter(defaultModel),
 		system: `You are a helpful assistant.` + `Response in 100 words.`,
-		messages: messages,
+		messages,
 	});
 	return json(text.response.messages);
 };

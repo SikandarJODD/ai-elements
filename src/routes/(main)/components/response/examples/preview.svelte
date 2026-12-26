@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Response } from "$lib/components/ai-elements/response/index.js";
+	import { Response } from "#lib/components/ai-elements/response/index.js";
 	import { onMount } from "svelte";
 
 	const tokens = [

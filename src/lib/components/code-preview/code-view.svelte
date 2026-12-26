@@ -1,14 +1,14 @@
 <script lang="ts">
 	import type { BlockCodeFile } from "./types";
-	import { CSS, Markdown, Svelte, Terminal, TypeScript } from "$lib/components/icons";
+	import { CSS, Markdown, Svelte, Terminal, TypeScript } from "#lib/components/icons/index.ts";
 	import Check from "@lucide/svelte/icons/check";
 	import Copy from "@lucide/svelte/icons/copy";
 	import ExternalLink from "@lucide/svelte/icons/external-link";
 	import FileCode2 from "@lucide/svelte/icons/file-code-2";
-	import { UseClipboard } from "$lib/hooks/use-clipboard.svelte";
+	import { UseClipboard } from "#lib/hooks/use-clipboard.svelte.ts";
 	import { scale } from "svelte/transition";
 	import Button from "../ui/button/button.svelte";
-	import Code from "$lib/components/ui/code/code.svelte";
+	import Code from "#lib/components/ui/code/code.svelte";
 
 	interface CodeViewProps {
 		activeFile?: BlockCodeFile;

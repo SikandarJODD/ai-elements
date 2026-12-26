@@ -1,16 +1,16 @@
 <script lang="ts">
-	import Badge from "$lib/components/ui/spell/badge/badge.svelte";
-	import Button from "$lib/components/ui/button/button.svelte";
-	import * as Command from "$lib/components/ui/command/index.js";
-	import * as Kbd from "$lib/components/ui/kbd/index.js";
-	import { recipes } from "$lib/config/cookbook";
+	import Badge from "#lib/components/ui/spell/badge/badge.svelte";
+	import Button from "#lib/components/ui/button/button.svelte";
+	import * as Command from "#lib/components/ui/command/index.js";
+	import * as Kbd from "#lib/components/ui/kbd/index.js";
+	import { recipes } from "#lib/config/cookbook.ts";
 	import {
 		// blockPages,
 		components,
 		docsPages,
 		// primitivePages
-	} from "$lib/registry/components";
-	import { type Component } from "$lib/registry/components";
+	} from "#lib/registry/components.ts";
+	import { type Component } from "#lib/registry/components.ts";
 	let open = $state(false);
 
 	function handleKeydown(e: KeyboardEvent) {
@@ -33,11 +33,11 @@
 
 <svelte:document onkeydown={handleKeydown} />
 
-<div class="mr-2 text-sm text-muted-foreground">
+<div class="text-muted-foreground mr-2 text-sm">
 	<Button
 		variant="ghost"
 		size="sm"
-		class="flex justify-between bg-secondary px-1.5 md:min-w-46 md:pr-1  dark:bg-muted/60"
+		class="bg-secondary dark:bg-muted/60 flex justify-between px-1.5 md:min-w-46  md:pr-1"
 		onclick={() => (open = true)}
 	>
 		<span class="hidden pl-1 md:block"> Search... </span>
@@ -115,8 +115,8 @@
 							stroke-linejoin="round"
 						></path>
 					</svg>
-					{doc.name}</Command.LinkItem
-				>
+					{doc.name}
+				</Command.LinkItem>
 			{/each}
 		</Command.Group>
 		<!-- <Command.Group heading="Primitives">
@@ -247,8 +247,8 @@
 							stroke-linejoin="round"
 						></path>
 					</svg>
-					{recipe.name}</Command.LinkItem
-				>
+					{recipe.name}
+				</Command.LinkItem>
 			{/each}
 		</Command.Group>
 	</Command.List>

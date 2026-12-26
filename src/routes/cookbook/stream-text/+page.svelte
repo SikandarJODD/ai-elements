@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { PUBLIC_WEBSITE_URL } from "$env/static/public";
+	import { PUBLIC_WEBSITE_URL } from "$app/env/public";
 	import { MetaTags } from "svelte-meta-tags";
-	import { Badge } from "$lib/components/ui/badge";
+	import { Badge } from "#lib/components/ui/badge/index.ts";
 	import Demo from "./demo/demo.svelte";
-	import CookbookPrevNext from "$lib/components/cookbook/cookbook-prev-next.svelte";
+	import CookbookPrevNext from "#lib/components/cookbook/cookbook-prev-next.svelte";
 
 	import DemoCode from "./demo/demo.svelte?raw";
-	import { CopyPageDropdown } from "$lib/components/docs/base/main";
-	import { CodeChip, H1, H2, Paragraph } from "$lib/components/docs/markdown";
-	import { SingleFile } from "$lib/components/ui/code";
+	import { CopyPageDropdown } from "#lib/components/docs/base/main/index.ts";
+	import { CodeChip, H1, H2, Paragraph } from "#lib/components/docs/markdown/index.ts";
+	import { SingleFile } from "#lib/components/ui/code/index.ts";
 
 	let llmsTxtUrl = `${PUBLIC_WEBSITE_URL}/cookbook/stream-text/llms.txt`;
 
@@ -16,7 +16,7 @@
 
 	let serverCode = `import { type UIMessage, convertToModelMessages, streamText } from "ai";
 import type { RequestHandler } from "./$types";
-import { defaultModel, openrouter } from "$lib/config/ai";
+import { defaultModel, openrouter } from "#lib/config/ai.ts";
 
 export const POST: RequestHandler = async ({ request }) => {
 	const { messages }: { messages: UIMessage[] } = await request.json();
@@ -49,6 +49,7 @@ export const POST: RequestHandler = async ({ request }) => {
 			<H1 id="stream-text" class="text-3xl font-semibold tracking-tight sm:text-4xl">
 				Stream Text
 			</H1>
+
 			<CopyPageDropdown class="shrink-0" componentName="Stream Text" {llmsTxtUrl} />
 		</div>
 
@@ -81,7 +82,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="create-prompt-ui" class="mb-2 text-2xl font-semibold">Step 1: Create Prompt UI</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Start by creating a simple chat interface with an input field and a submit button.
 		</Paragraph>
 		<SingleFile
@@ -102,7 +103,7 @@ export const POST: RequestHandler = async ({ request }) => {
 		<H2 id="create-api-endpoint" class="mb-6 text-2xl font-semibold">
 			Step 2: Create API Endpoint
 		</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The server endpoint uses <CodeChip>streamText</CodeChip> to generate responses and
 			<CodeChip>toUIMessageStreamResponse()</CodeChip> to stream them back to the client in a format
 			the Chat class can consume.

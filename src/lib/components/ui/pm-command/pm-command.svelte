@@ -24,14 +24,14 @@
 </script>
 
 <script lang="ts">
-	import { cn } from "$lib/utils.js";
+	import { cn } from "#lib/utils.js";
 	import type { Command, Agent } from "package-manager-detector";
 	import { resolveCommand } from "package-manager-detector/commands";
 	import CopyButton from "../copy-button/copy-button.svelte";
 	import ClipboardIcon from "@lucide/svelte/icons/clipboard";
 	import TerminalIcon from "@lucide/svelte/icons/terminal";
-	import * as Tooltip from "$lib/components/ui/tooltip";
-	import * as Tabs from "$lib/components/ui/tabs";
+	import * as Tooltip from "#lib/components/ui/tooltip/index.ts";
+	import * as Tabs from "#lib/components/ui/tabs/index.ts";
 	import { page } from "$app/state";
 
 	let {
@@ -54,10 +54,10 @@
 </script>
 
 <div data-slot="pm-command" class={cn(style({ variant }), className)}>
-	<div class="flex place-items-center justify-between gap-2 border-b border-border py-1 pr-2">
+	<div class="border-border flex place-items-center justify-between gap-2 border-b py-1 pr-2">
 		<div class="flex place-items-center gap-2 px-2">
-			<div class="flex size-4 place-items-center justify-center bg-foreground opacity-50">
-				<TerminalIcon class="size-3 text-background" />
+			<div class="bg-foreground flex size-4 place-items-center justify-center opacity-50">
+				<TerminalIcon class="text-background size-3" />
 			</div>
 			<Tabs.Root bind:value={agent}>
 				<Tabs.List class="h-auto bg-transparent p-0">
@@ -94,7 +94,7 @@
 	</div>
 	<div class="no-scrollbar overflow-x-auto p-3">
 		<span
-			class="command-text font-mono text-sm leading-none font-light text-nowrap text-primary"
+			class="command-text text-primary font-mono text-sm leading-none font-light text-nowrap"
 		>
 			{commandText}
 		</span>

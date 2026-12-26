@@ -1,5 +1,5 @@
 <script lang="ts">
-	import * as Tool from "$lib/components/ai-elements/tool/index.js";
+	import * as Tool from "#lib/components/ai-elements/tool/index.js";
 
 	// Mock tool data
 	let toolData = {

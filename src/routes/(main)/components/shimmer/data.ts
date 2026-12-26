@@ -1,9 +1,9 @@
-import IndexTsRaw from "$lib/components/ai-elements/shimmer/index.ts?raw";
-import ShimmerSvelteRaw from "$lib/components/ai-elements/shimmer/shimmer.svelte?raw";
-import TypesTsRaw from "$lib/components/ai-elements/shimmer/types.ts?raw";
+import IndexTsRaw from "#lib/components/ai-elements/shimmer/index.ts?raw";
+import ShimmerSvelteRaw from "#lib/components/ai-elements/shimmer/shimmer.svelte?raw";
+import TypesTsRaw from "#lib/components/ai-elements/shimmer/types.ts?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

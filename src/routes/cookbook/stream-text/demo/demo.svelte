@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { Chat } from "@ai-sdk/svelte";
 	import { DefaultChatTransport } from "ai";
-	import { Button } from "$lib/components/ui/button";
-	import { Input } from "$lib/components/ui/input";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { Input } from "#lib/components/ui/input/index.ts";
 	import LoaderIcon from "@lucide/svelte/icons/loader";
 	import SendIcon from "@lucide/svelte/icons/send";
 

@@ -1,16 +1,17 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
+	import { getPromptInputCanSubmit } from "../context/text-registration.svelte.js";
 	import type { ChatStatus } from "../context/types.js";
 	import LoaderIcon from "@lucide/svelte/icons/loader";
-	import SendIcon from "@lucide/svelte/icons/send";
 	import SquareIcon from "@lucide/svelte/icons/square";
 	import XIcon from "@lucide/svelte/icons/x";
+	import ArrowUpIcon from "@lucide/svelte/icons/arrow-up";
 
 	import {
 		buttonVariants,
 		type ButtonSize,
 		type ButtonVariant,
-	} from "$lib/components/ui/button/index.js";
+	} from "#lib/components/ui/button/index.js";
 
 	import type { HTMLButtonAttributes } from "svelte/elements";
 
@@ -36,13 +37,16 @@
 		variant = "default",
 		size = "icon",
 		status = "ready",
+		disabled,
 		onStop,
 		onclick,
 		children,
 		...props
 	}: Props = $props();
 
+	let canSubmit = getPromptInputCanSubmit();
 	let isGenerating = $derived(status === "submitted" || status === "streaming");
+	let isDisabled = $derived(disabled || (!isGenerating && canSubmit?.() === false));
 
 	let Icon = $derived.by(() => {
 		if (status === "submitted") {
@@ -53,7 +57,7 @@
 			return XIcon;
 		}
 		// for ready status, show send icon
-		return SendIcon;
+		return ArrowUpIcon;
 	});
 
 	let buttonType = $derived.by((): "button" | "submit" => {
@@ -86,7 +90,9 @@
 	bind:this={ref}
 	aria-label={ariaLabel}
 	class={cn(buttonVariants({ variant, size }), "gap-1.5 rounded-lg", className)}
+	data-prompt-input-submit
 	data-slot="button"
+	disabled={isDisabled}
 	type={buttonType}
 	onclick={handleClick}
 	{...props}

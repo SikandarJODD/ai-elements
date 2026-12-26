@@ -1,17 +1,14 @@
 import { type UIMessage, convertToModelMessages, streamText } from "ai";
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
 import type { RequestHandler } from "./$types";
-import { OPENROUTER_API_KEY } from "$env/static/private";
+import { OPENROUTER_API_KEY } from "$app/env/private";
 
 let defaultModel = "z-ai/glm-4.5-air:free";
 
 export const POST: RequestHandler = async ({ request }) => {
 	const { messages, name, age }: { messages: UIMessage[]; name: string; age: number } =
 		await request.json();
-
-	const openrouter = createOpenRouter({
-		apiKey: OPENROUTER_API_KEY,
-	});
+	const openrouter = createOpenRouter({ apiKey: OPENROUTER_API_KEY });
 
 	let result = streamText({
 		model: openrouter(defaultModel),

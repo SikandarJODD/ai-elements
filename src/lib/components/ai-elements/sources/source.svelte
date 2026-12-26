@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import BookIcon from "@lucide/svelte/icons/book";
 
 	interface Props {

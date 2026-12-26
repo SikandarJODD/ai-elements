@@ -11,7 +11,7 @@
 			"target": "ai-elements/loader/loader-icon.svelte"
 		},
 		{
-			"content": "<script lang=\"ts\">\n\timport type { HTMLAttributes } from \"svelte/elements\";\n\timport LoaderIcon from \"./loader-icon.svelte\";\n\t// indexing \n\n\texport type LoaderProps = HTMLAttributes<HTMLDivElement> & {\n\t\tsize?: number;\n\t};\n\n\tlet { size = 16, class: _class, ...rest }: LoaderProps = $props();\n</script>\n\n<div class={[\"inline-flex animate-spin items-center justify-center\", _class]} {...rest}>\n\t<LoaderIcon {size} />\n</div>\n",
+			"content": "<script lang=\"ts\">\n\timport type { HTMLAttributes } from \"svelte/elements\";\n\timport LoaderIcon from \"./loader-icon.svelte\";\n\t// indexing\n\n\texport type LoaderProps = HTMLAttributes<HTMLDivElement> & {\n\t\tsize?: number;\n\t};\n\n\tlet { size = 16, class: _class, ...rest }: LoaderProps = $props();\n</script>\n\n<div class={[\"inline-flex animate-spin items-center justify-center\", _class]} {...rest}>\n\t<LoaderIcon {size} />\n</div>\n",
 			"type": "registry:component",
 			"target": "ai-elements/loader/loader.svelte"
 		},

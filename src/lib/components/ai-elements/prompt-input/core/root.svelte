@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { FileUIPart } from "ai";
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import { watch } from "runed";
 	import { onDestroy } from "svelte";
 	import { AttachmentsContext, setAttachmentsContext } from "../context/attachments.svelte.js";
@@ -61,8 +61,15 @@
 	let localAttachmentsContext = new AttachmentsContext();
 	let attachmentsContext = controller?.attachments ?? localAttachmentsContext;
 	let promptTextHandle = $state<PromptInputTextHandle | null>(null);
+	let formText = $state("");
+	let draftText = $derived(
+		controller?.textInput.value ?? promptTextHandle?.getValue() ?? formText
+	);
+	let canSubmit = (value: string) =>
+		value.trim().length > 0 || attachmentsContext.attachments.length > 0;
 
 	setPromptInputTextRegistration({
+		canSubmit: () => canSubmit(draftText),
 		register: (handle) => {
 			promptTextHandle = handle;
 		},
@@ -71,6 +78,38 @@
 				promptTextHandle = null;
 			}
 		},
+	});
+
+	let readFormText = (form: HTMLFormElement) => {
+		let value = new FormData(form).get("message");
+		return typeof value === "string" ? value : "";
+	};
+
+	// Keep custom form controls named "message" in sync with the submit button.
+	$effect(() => {
+		let form = formRef;
+		if (!form || controller || promptTextHandle) return;
+
+		let syncFormText = () => {
+			formText = readFormText(form);
+		};
+		let resetTimer: ReturnType<typeof setTimeout>;
+		let syncAfterReset = () => {
+			clearTimeout(resetTimer);
+			resetTimer = setTimeout(syncFormText);
+		};
+
+		syncFormText();
+		form.addEventListener("input", syncFormText);
+		form.addEventListener("change", syncFormText);
+		form.addEventListener("reset", syncAfterReset);
+
+		return () => {
+			clearTimeout(resetTimer);
+			form.removeEventListener("input", syncFormText);
+			form.removeEventListener("change", syncFormText);
+			form.removeEventListener("reset", syncAfterReset);
+		};
 	});
 
 	$effect(() => {
@@ -152,6 +191,8 @@
 			};
 
 			let onDrop = (e: DragEvent) => {
+				if (e.target instanceof Node && formRef?.contains(e.target)) return;
+
 				if (e.dataTransfer?.types?.includes("Files")) {
 					e.preventDefault();
 				}
@@ -230,10 +271,10 @@
 		event.preventDefault();
 
 		let form = event.currentTarget as HTMLFormElement;
-		let text = usingProvider
-			? (controller?.textInput.value ?? "")
-			: (promptTextHandle?.getValue() ??
-				((new FormData(form).get("message") as string) || ""));
+		let text =
+			controller?.textInput.value ?? promptTextHandle?.getValue() ?? readFormText(form);
+		if (!canSubmit(text)) return;
+
 		let submittedAttachments = attachmentsContext.attachments.map((attachment) => ({
 			...attachment,
 		}));
@@ -301,7 +342,7 @@
 />
 <form
 	bind:this={formRef}
-	class={cn("bg-background w-full overflow-hidden rounded-xl border shadow-sm", className)}
+	class={cn("bg-background w-full overflow-hidden rounded-xl border", className)}
 	onsubmit={handleSubmit}
 	{...props}
 >

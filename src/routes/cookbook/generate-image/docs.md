@@ -32,7 +32,7 @@ export const generateImageTool = tool({
 
 ```typescript
 import { streamText, convertToModelMessages, stepCountIs } from "ai";
-import { generateImageTool } from "$lib/components/cookbook/tools";
+import { generateImageTool } from "#lib/components/cookbook/tools/index.ts";
 
 const tools = { generateImageTool };
 

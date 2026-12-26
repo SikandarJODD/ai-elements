@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import type { Snippet } from "svelte";
 
 	export interface CheckpointIconProps {

@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Tool } from "$lib/components/ai-elements/tool";
+  import { Tool } from "#lib/components/ai-elements/tool/index.ts";
 </script>
 
 <Tool />

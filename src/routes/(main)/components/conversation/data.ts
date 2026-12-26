@@ -1,12 +1,12 @@
-import ConversationContentSvelteRaw from "$lib/components/ai-elements/conversation/conversation-content.svelte?raw";
-import ConversationEmptyStateSvelteRaw from "$lib/components/ai-elements/conversation/conversation-empty-state.svelte?raw";
-import ConversationScrollButtonSvelteRaw from "$lib/components/ai-elements/conversation/conversation-scroll-button.svelte?raw";
-import ConversationSvelteRaw from "$lib/components/ai-elements/conversation/conversation.svelte?raw";
-import IndexTsRaw from "$lib/components/ai-elements/conversation/index.ts?raw";
-import StickToBottomContextSvelteTsRaw from "$lib/components/ai-elements/conversation/stick-to-bottom-context.svelte.ts?raw";
+import ConversationContentSvelteRaw from "#lib/components/ai-elements/conversation/conversation-content.svelte?raw";
+import ConversationEmptyStateSvelteRaw from "#lib/components/ai-elements/conversation/conversation-empty-state.svelte?raw";
+import ConversationScrollButtonSvelteRaw from "#lib/components/ai-elements/conversation/conversation-scroll-button.svelte?raw";
+import ConversationSvelteRaw from "#lib/components/ai-elements/conversation/conversation.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/conversation/index.ts?raw";
+import StickToBottomContextSvelteTsRaw from "#lib/components/ai-elements/conversation/stick-to-bottom-context.svelte.ts?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

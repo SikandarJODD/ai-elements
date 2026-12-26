@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import { getCarouselContext } from "./carousel-context.svelte.js";
 	import ArrowLeft from "@lucide/svelte/icons/arrow-left";
 	import type { HTMLButtonAttributes } from "svelte/elements";

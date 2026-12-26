@@ -1,17 +1,17 @@
 <script lang="ts">
-	import { Button } from "$lib/components/ui/button";
-	import { createScroll } from "$lib/hooks/use-scroll.svelte";
-	import Logo from "$lib/svg/logo.svelte";
-	import { cn } from "$lib/utils";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { createScroll } from "#lib/hooks/use-scroll.svelte.ts";
+	import Logo from "#lib/svg/logo.svelte";
+	import { cn } from "#lib/utils.ts";
 	import DesktopNav from "./desktop-nav.svelte";
 	import MobileNav from "./mobile-nav.svelte";
-	import { GitHubButton, getStars } from "$lib/components/ui/github-button";
+	import { GitHubButton, getStars } from "#lib/components/ui/github-button/index.ts";
 	import { onMount } from "svelte";
-	import { X } from "$lib/svg";
-	import { LightSwitch } from "$lib/components/ui/light-switch";
-	import { github_repo } from "$lib/config/repo";
+	import { X } from "#lib/svg/index.ts";
+	import { LightSwitch } from "#lib/components/ui/light-switch/index.ts";
+	import { github_repo } from "#lib/config/repo.ts";
 	import { page } from "$app/state";
-	import SearchNavigation from "$lib/components/docs/layout/navigation/search-navigation.svelte";
+	import SearchNavigation from "#lib/components/docs/layout/navigation/search-navigation.svelte";
 
 	let scroll = createScroll(100);
 	let isComponentorDocsPage = $derived.by(() => {
@@ -32,16 +32,16 @@
 
 <header
 	class={cn(
-		"sticky top-14 md:top-12 z-50 w-full border-b border-transparent",
+		"sticky top-0 z-50 w-full border-b border-transparent md:top-0",
 		scroll.scrolled &&
-			"border-border bg-background/95 backdrop-blur-sm supports-backdrop-filter:bg-background/50",
+			"border-border bg-background/95 supports-backdrop-filter:bg-background/50 backdrop-blur-sm",
 		isComponentorDocsPage &&
-			"border-border bg-background/95 backdrop-blur-sm supports-backdrop-filter:bg-background/50"
+			"border-border bg-background/95 supports-backdrop-filter:bg-background/50 backdrop-blur-sm"
 	)}
 >
 	<nav class="mx-auto flex h-14 w-full max-w-6xl items-center justify-between px-4">
 		<div class="flex items-center gap-5">
-			<a class="rounded-lg p-2 hover:bg-muted dark:hover:bg-muted/50" href="/">
+			<a class="hover:bg-muted dark:hover:bg-muted/50 rounded-lg p-2" href="/">
 				<Logo class="h-4" />
 			</a>
 			<DesktopNav />

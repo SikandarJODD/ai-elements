@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { PUBLIC_WEBSITE_URL } from "$env/static/public";
+	import { PUBLIC_WEBSITE_URL } from "$app/env/public";
 	import { MetaTags } from "svelte-meta-tags";
-	import { Button } from "$lib/components/ui/button";
-	import { Badge } from "$lib/components/ui/badge";
-	import CookbookPrevNext from "$lib/components/cookbook/cookbook-prev-next.svelte";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { Badge } from "#lib/components/ui/badge/index.ts";
+	import CookbookPrevNext from "#lib/components/cookbook/cookbook-prev-next.svelte";
 	import CheckIcon from "@lucide/svelte/icons/check";
 	import ExternalLinkIcon from "@lucide/svelte/icons/external-link";
 	import Demo from "./demo/demo.svelte";
-	import { CopyPageDropdown } from "$lib/components/docs/base/main";
+	import { CopyPageDropdown } from "#lib/components/docs/base/main/index.ts";
 	import {
 		CodeChip,
 		H1,
@@ -16,9 +16,9 @@
 		ListItem,
 		Paragraph,
 		UnorderedList,
-	} from "$lib/components/docs/markdown";
-	import { PMCommand } from "$lib/components/ui/pm-command";
-	import { SingleFile } from "$lib/components/ui/code";
+	} from "#lib/components/docs/markdown/index.ts";
+	import { PMCommand } from "#lib/components/ui/pm-command/index.ts";
+	import { SingleFile } from "#lib/components/ui/code/index.ts";
 
 	let llmsTxtUrl = `${PUBLIC_WEBSITE_URL}/cookbook/getting-started/llms.txt`;
 
@@ -36,7 +36,7 @@ export const defaultModel = "openrouter/free";`;
 
 	let serverCode = `// src/routes/api/chat/+server.ts
 import { streamText, convertToModelMessages, type UIMessage } from "ai";
-import { openrouter, defaultModel } from "$lib/config/ai";
+import { openrouter, defaultModel } from "#lib/config/ai.ts";
 import type { RequestHandler } from "./$types";
 
 export const POST: RequestHandler = async ({ request }) => {
@@ -101,6 +101,7 @@ export const POST: RequestHandler = async ({ request }) => {
 			<H1 id="getting-started" class="text-3xl font-semibold tracking-tight sm:text-4xl">
 				Getting Started
 			</H1>
+
 			<CopyPageDropdown class="shrink-0" componentName="Getting Started" {llmsTxtUrl} />
 		</div>
 
@@ -259,7 +260,7 @@ export const POST: RequestHandler = async ({ request }) => {
 		<Paragraph class="mb-6">
 			This is the simple chat app you will have at the end of this setup.
 		</Paragraph>
-		<div class="overflow-hidden rounded-lg border p-3 min-h-80 mb-4">
+		<div class="mb-4 min-h-80 overflow-hidden rounded-lg border p-3">
 			<Demo />
 		</div>
 		<Paragraph class="mb-6">

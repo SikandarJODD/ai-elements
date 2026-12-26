@@ -1,7 +1,7 @@
-import { openrouter } from "$lib/config/ai";
+import { openrouter } from "#lib/config/ai.ts";
 import { generateText, Output } from "ai";
 import type { RequestHandler } from "./$types";
-import { notificationSchema } from "$lib/schema/notification-schema";
+import { notificationSchema } from "#lib/schema/notification-schema.ts";
 import { json } from "@sveltejs/kit";
 
 export const POST: RequestHandler = async ({ request }) => {

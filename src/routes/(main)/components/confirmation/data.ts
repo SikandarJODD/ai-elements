@@ -1,16 +1,16 @@
-import ConfirmationAcceptedSvelteRaw from "$lib/components/ai-elements/confirmation/confirmation-accepted.svelte?raw";
-import ConfirmationActionSvelteRaw from "$lib/components/ai-elements/confirmation/confirmation-action.svelte?raw";
-import ConfirmationActionsSvelteRaw from "$lib/components/ai-elements/confirmation/confirmation-actions.svelte?raw";
-import ConfirmationContextSvelteTsRaw from "$lib/components/ai-elements/confirmation/confirmation-context.svelte.ts?raw";
-import ConfirmationRejectedSvelteRaw from "$lib/components/ai-elements/confirmation/confirmation-rejected.svelte?raw";
-import ConfirmationRequestSvelteRaw from "$lib/components/ai-elements/confirmation/confirmation-request.svelte?raw";
-import ConfirmationTitleSvelteRaw from "$lib/components/ai-elements/confirmation/confirmation-title.svelte?raw";
-import ConfirmationSvelteRaw from "$lib/components/ai-elements/confirmation/confirmation.svelte?raw";
-import IndexTsRaw from "$lib/components/ai-elements/confirmation/index.ts?raw";
+import ConfirmationAcceptedSvelteRaw from "#lib/components/ai-elements/confirmation/confirmation-accepted.svelte?raw";
+import ConfirmationActionSvelteRaw from "#lib/components/ai-elements/confirmation/confirmation-action.svelte?raw";
+import ConfirmationActionsSvelteRaw from "#lib/components/ai-elements/confirmation/confirmation-actions.svelte?raw";
+import ConfirmationContextSvelteTsRaw from "#lib/components/ai-elements/confirmation/confirmation-context.svelte.ts?raw";
+import ConfirmationRejectedSvelteRaw from "#lib/components/ai-elements/confirmation/confirmation-rejected.svelte?raw";
+import ConfirmationRequestSvelteRaw from "#lib/components/ai-elements/confirmation/confirmation-request.svelte?raw";
+import ConfirmationTitleSvelteRaw from "#lib/components/ai-elements/confirmation/confirmation-title.svelte?raw";
+import ConfirmationSvelteRaw from "#lib/components/ai-elements/confirmation/confirmation.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/confirmation/index.ts?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { Example } from "$lib/types/example";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { Example } from "#lib/types/example.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 import DemoExample from "./examples/demo-example.svelte";

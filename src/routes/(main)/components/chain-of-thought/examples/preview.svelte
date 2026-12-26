@@ -1,5 +1,5 @@
 <script lang="ts">
-	import * as ChainOfThought from "$lib/components/ai-elements/chain-of-thought";
+	import * as ChainOfThought from "#lib/components/ai-elements/chain-of-thought/index.ts";
 	import SearchIcon from "@lucide/svelte/icons/search";
 	import ImageIcon from "@lucide/svelte/icons/image";
 

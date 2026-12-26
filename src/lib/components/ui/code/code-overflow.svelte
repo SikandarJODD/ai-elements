@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Button from "$lib/components/ui/extra/button.svelte";
+	import Button from "#lib/components/ui/extra/button.svelte";
 	import { useCodeOverflow } from "./code.svelte.js";
 	import { box } from "svelte-toolbelt";
 	import type { CodeOverflowProps } from "./types";
-	import { cn } from "$lib/utils.js";
+	import { cn } from "#lib/utils.js";
 
 	let {
 		collapsed = $bindable(true),
@@ -29,7 +29,7 @@
 	{@render children?.()}
 	{#if collapsed}
 		<div
-			class="absolute bottom-0 left-0 z-10 h-full w-full bg-linear-to-t from-card from-15% to-transparent"
+			class="from-card absolute bottom-0 left-0 z-10 h-full w-full bg-linear-to-t from-15% to-transparent"
 		></div>
 	{/if}
 	{#if collapsed}

@@ -1,8 +1,8 @@
 import type { WithChildren, WithoutChildren } from "bits-ui";
-import type { CodeVariant } from ".";
+import type { CodeVariant } from "./code.svelte";
 import type { SupportedLanguage } from "./shiki";
 import type { HTMLAttributes } from "svelte/elements";
-import type { CopyButtonPropsWithoutHTML } from "$lib/components/ui/copy-button/copy-button.svelte";
+import type { CopyButtonPropsWithoutHTML } from "#lib/components/ui/copy-button/copy-button.svelte";
 
 export type CodeRootPropsWithoutHTML = WithChildren<{
 	ref?: HTMLDivElement | null;

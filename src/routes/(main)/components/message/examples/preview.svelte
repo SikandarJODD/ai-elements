@@ -1,5 +1,9 @@
 <script lang="ts">
-	import { Message, MessageContent, MessageResponse } from "$lib/components/ai-elements/message";
+	import {
+		Message,
+		MessageContent,
+		MessageResponse,
+	} from "#lib/components/ai-elements/message/index.ts";
 
 	let content = `Svelte is a frontend framework used to build fast web applications and user interfaces.
 
@@ -136,7 +140,7 @@ are examples of real-world Svelte ecosystems.
 `;
 </script>
 
-<div class="flex w-full flex-col gap-4 max-w-2xl mx-auto">
+<div class="mx-auto flex w-full max-w-2xl flex-col gap-4">
 	<Message from="user">
 		<MessageContent>What is Svelte? provide some examples</MessageContent>
 	</Message>

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { recipes } from "$lib/config/cookbook";
+	import { recipes } from "#lib/config/cookbook.ts";
 	import ChevronLeft from "@lucide/svelte/icons/chevron-left";
 	import ChevronRight from "@lucide/svelte/icons/chevron-right";
 
@@ -27,11 +27,11 @@
 					/>
 					<div class="text-left">
 						<div
-							class="text-muted-foreground mb-1 text-[11px] uppercase tracking-[0.22em]"
+							class="text-muted-foreground mb-1 text-[11px] tracking-[0.22em] uppercase"
 						>
 							Previous
 						</div>
-						<div class="text-foreground text-base font-medium leading-tight">
+						<div class="text-foreground text-base leading-tight font-medium">
 							{prevRecipe.name}
 						</div>
 					</div>
@@ -53,11 +53,11 @@
 					/>
 					<div class="text-left sm:text-right">
 						<div
-							class="text-muted-foreground mb-1 text-[11px] uppercase tracking-[0.22em]"
+							class="text-muted-foreground mb-1 text-[11px] tracking-[0.22em] uppercase"
 						>
 							Next
 						</div>
-						<div class="text-foreground text-base font-medium leading-tight">
+						<div class="text-foreground text-base leading-tight font-medium">
 							{nextRecipe.name}
 						</div>
 					</div>

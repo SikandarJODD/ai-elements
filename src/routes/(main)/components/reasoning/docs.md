@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Reasoning } from "$lib/components/ai-elements/reasoning";
+  import { Reasoning } from "#lib/components/ai-elements/reasoning/index.ts";
 </script>
 
 <Reasoning />

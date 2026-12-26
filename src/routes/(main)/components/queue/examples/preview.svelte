@@ -1,6 +1,6 @@
 <script lang="ts">
-	import * as Queue from "$lib/components/ai-elements/queue/index.js";
-	import type { QueueMessage, QueueTodo } from "$lib/components/ai-elements/queue/index.js";
+	import * as Queue from "#lib/components/ai-elements/queue/index.js";
+	import type { QueueMessage, QueueTodo } from "#lib/components/ai-elements/queue/index.js";
 
 	import ArrowUp from "@lucide/svelte/icons/arrow-up";
 	import Trash2 from "@lucide/svelte/icons/trash-2";
@@ -104,7 +104,7 @@
 					<Queue.SectionContent>
 						<Queue.List>
 							{#each messages as message (message.id)}
-								{@const summary = (() => {
+								{const summary = $derived.by(() => {
 									const textParts = message.parts.filter(
 										(p) => p.type === "text"
 									);
@@ -113,9 +113,9 @@
 										.join(" ")
 										.trim();
 									return text || "(queued message)";
-								})()}
-								{@const hasFiles = message.parts.some(
-									(p) => p.type === "file" && p.url
+								})}
+								{const hasFiles = $derived(
+									message.parts.some((p) => p.type === "file" && p.url)
 								)}
 
 								<Queue.Item>
@@ -155,9 +155,9 @@
 														src={file.url}
 													/>
 												{:else}
-													<Queue.ItemFile
-														>{file.filename || "file"}</Queue.ItemFile
-													>
+													<Queue.ItemFile>
+														{file.filename || "file"}
+													</Queue.ItemFile>
 												{/if}
 											{/each}
 										</Queue.ItemAttachment>
@@ -176,7 +176,7 @@
 					<Queue.SectionContent>
 						<Queue.List>
 							{#each todos as todo (todo.id)}
-								{@const isCompleted = todo.status === "completed"}
+								{const isCompleted = $derived(todo.status === "completed")}
 								<Queue.Item>
 									<div class="flex items-center gap-2">
 										<Queue.ItemIndicator completed={isCompleted} />

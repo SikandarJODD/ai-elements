@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Suggestion } from "$lib/components/ai-elements/suggestion";
+  import { Suggestion } from "#lib/components/ai-elements/suggestion/index.ts";
 </script>
 
 <Suggestion />

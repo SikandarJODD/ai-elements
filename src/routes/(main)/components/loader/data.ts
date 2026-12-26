@@ -1,9 +1,9 @@
-import IndexTsRaw from "$lib/components/ai-elements/loader/index.ts?raw";
-import LoaderIconSvelteRaw from "$lib/components/ai-elements/loader/loader-icon.svelte?raw";
-import LoaderSvelteRaw from "$lib/components/ai-elements/loader/loader.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/loader/index.ts?raw";
+import LoaderIconSvelteRaw from "#lib/components/ai-elements/loader/loader-icon.svelte?raw";
+import LoaderSvelteRaw from "#lib/components/ai-elements/loader/loader.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

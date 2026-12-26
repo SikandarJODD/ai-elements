@@ -5,7 +5,7 @@
 		TaskItem,
 		TaskItemFile,
 		TaskTrigger,
-	} from "$lib/components/ai-elements/task/index.js";
+	} from "#lib/components/ai-elements/task/index.js";
 
 	// Using crypto.randomUUID() as requested instead of nanoid
 	let tasks = [

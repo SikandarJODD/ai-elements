@@ -1,7 +1,7 @@
 <script lang="ts" module>
-	import type { SEO } from "$lib/types/seo";
-	import type { Example } from "$lib/types/example";
-	import type { InstallComponentDocs, PreviewComp, PropsTable } from "$lib/types/structure";
+	import type { SEO } from "#lib/types/seo.ts";
+	import type { Example } from "#lib/types/example.ts";
+	import type { InstallComponentDocs, PreviewComp, PropsTable } from "#lib/types/structure.ts";
 
 	export type ComponentDocPageProps = {
 		id: string;
@@ -23,12 +23,12 @@
 
 <script lang="ts">
 	import { page } from "$app/state";
-	import { H1, H2, Paragraph, H3 } from "$lib/components/docs/markdown";
-	import type { CodeBlock } from "$lib/types/code";
+	import { H1, H2, Paragraph, H3 } from "#lib/components/docs/markdown/index.ts";
+	import type { CodeBlock } from "#lib/types/code.ts";
 	import PackageBadges from "./package-badges.svelte";
 	import InstallComponent from "./install-component.svelte";
 	import Seo from "./seo.svelte";
-	import { PreviewComponent } from "$lib/components/ui/preview-component";
+	import { PreviewComponent } from "#lib/components/ui/preview-component/index.ts";
 	import CopyPageDropdown from "./copy-page-dropdown.svelte";
 	import { CompactApiTable } from "../api-table";
 

@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { PUBLIC_WEBSITE_URL } from "$env/static/public";
+	import { PUBLIC_WEBSITE_URL } from "$app/env/public";
 	import { MetaTags } from "svelte-meta-tags";
-	import * as Item from "$lib/components/ui/item/index.js";
-	import { Button } from "$lib/components/ui/button";
-	import { Badge } from "$lib/components/ui/badge";
+	import * as Item from "#lib/components/ui/item/index.js";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { Badge } from "#lib/components/ui/badge/index.ts";
 	import Demo from "./demo/demo.svelte";
-	import CookbookPrevNext from "$lib/components/cookbook/cookbook-prev-next.svelte";
+	import CookbookPrevNext from "#lib/components/cookbook/cookbook-prev-next.svelte";
 
 	import GenerateTextRaw from "./demo/demo.svelte?raw";
-	import { CopyPageDropdown } from "$lib/components/docs/base/main";
-	import { SingleFile } from "$lib/components/ui/code";
+	import { CopyPageDropdown } from "#lib/components/docs/base/main/index.ts";
+	import { SingleFile } from "#lib/components/ui/code/index.ts";
 
 	let llmsTxtUrl = `${PUBLIC_WEBSITE_URL}/cookbook/generate-text/llms.txt`;
 
@@ -26,7 +26,7 @@ export const defaultModel = "z-ai/glm-4.5-air:free";`;
 
 	let serverCode = `import { generateText, type ModelMessage } from "ai";
 import type { RequestHandler } from "./$types";
-import { defaultModel, openrouter } from "$lib/config/ai";
+import { defaultModel, openrouter } from "#lib/config/ai.ts";
 import { json } from "@sveltejs/kit";
 
 export const POST: RequestHandler = async ({ request }) => {
@@ -62,6 +62,7 @@ export const POST: RequestHandler = async ({ request }) => {
 			<h1 id="generate-text" class="text-3xl font-semibold tracking-tight sm:text-4xl">
 				Generate Text
 			</h1>
+
 			<CopyPageDropdown class="shrink-0" componentName="Generate Text" {llmsTxtUrl} />
 		</div>
 
@@ -128,12 +129,13 @@ export const POST: RequestHandler = async ({ request }) => {
 		<Item.Root variant="muted" size="sm">
 			<Item.Content>
 				<Item.Title>Note</Item.Title>
-				<Item.Description
-					>Make sure to add your <span
+				<Item.Description>
+					Make sure to add your <span
 						class="rounded-sm bg-yellow-500/20 px-1 font-mono text-yellow-500"
-						>OPENROUTER_API_KEY</span
-					> to your .env file.</Item.Description
-				>
+					>
+						OPENROUTER_API_KEY
+					</span> to your .env file.
+				</Item.Description>
 			</Item.Content>
 			<Item.Actions>
 				<Button

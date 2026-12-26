@@ -1,9 +1,9 @@
-import ImageSvelteRaw from "$lib/components/ai-elements/image/image.svelte?raw";
-import IndexTsRaw from "$lib/components/ai-elements/image/index.ts?raw";
-import TypesTsRaw from "$lib/components/ai-elements/image/types.ts?raw";
+import ImageSvelteRaw from "#lib/components/ai-elements/image/image.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/image/index.ts?raw";
+import TypesTsRaw from "#lib/components/ai-elements/image/types.ts?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

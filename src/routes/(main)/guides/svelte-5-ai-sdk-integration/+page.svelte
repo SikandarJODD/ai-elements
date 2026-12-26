@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { MetaTags } from "svelte-meta-tags";
-	import { PUBLIC_WEBSITE_URL } from "$env/static/public";
-	import * as Toc from "$lib/components/docs/base/toc";
-	import { UseToc } from "$lib/hooks/use-toc.svelte";
-	// import AiElementsPrevNext from "$lib/components/ai-elements/ai-elements-prev-next.svelte";
-	import { PMCommand } from "$lib/components/ui/pm-command";
-	import { CodeSpan, SubHeading } from "$markdown";
-	import { SingleFile } from "$lib/components/ui/code";
+	import { PUBLIC_WEBSITE_URL } from "$app/env/public";
+	import * as Toc from "#lib/components/docs/base/toc/index.ts";
+	import { UseToc } from "#lib/hooks/use-toc.svelte.ts";
+	// import AiElementsPrevNext from "#lib/components/ai-elements/ai-elements-prev-next.svelte";
+	import { PMCommand } from "#lib/components/ui/pm-command/index.ts";
+	import { CodeSpan, SubHeading } from "#lib/components/docs/markdown/index.ts";
+	import { SingleFile } from "#lib/components/ui/code/index.ts";
 
 	let toc = new UseToc();
 </script>
@@ -105,7 +105,7 @@
 					<SingleFile
 						code={{
 							code: `import { streamText, type UIMessage, convertToModelMessages } from 'ai';
-import { openrouter, defaultModel } from '$lib/ai/config';
+import { openrouter, defaultModel } from '#lib/ai/config';
 import type { RequestHandler } from './$types';
 
 export const POST: RequestHandler = async ({ request }) => {
@@ -141,9 +141,9 @@ export const POST: RequestHandler = async ({ request }) => {
 					code={{
 						code: `\<script lang="ts"\>
   import { Chat } from "@ai-sdk/svelte";
-  import * as Message from "$lib/components/ai-elements/message";
-	import * as PromptInput from "$lib/components/ai-elements/prompt-input";
-	import type { PromptInputMessage } from "$lib/components/ai-elements/prompt-input";
+  import * as Message from "#lib/components/ai-elements/message/index.ts";
+	import * as PromptInput from "#lib/components/ai-elements/prompt-input/index.ts";
+	import type { PromptInputMessage } from "#lib/components/ai-elements/prompt-input/index.ts";
 
 	let chat = new Chat({});
 
@@ -198,8 +198,10 @@ export const POST: RequestHandler = async ({ request }) => {
 						href="https://ai-sdk.dev/docs/getting-started/svelte#wire-up-the-ui"
 						class="text-primary underline underline-offset-2"
 						target="_blank"
-						rel="noopener">official Vercel AI SDK Svelte documentation</a
-					>.
+						rel="noopener"
+					>
+						official Vercel AI SDK Svelte documentation
+					</a>.
 				</p>
 			</section>
 			<!-- <AiElementsPrevNext currentSlug="svelte-5-ai-sdk-integration" /> -->

@@ -1,8 +1,8 @@
 <script lang="ts">
-	import * as Command from "$lib/components/ui/command/index.js";
+	import * as Command from "#lib/components/ui/command/index.js";
 	import type { Command as CommandPrimitive } from "bits-ui";
-	import type { WithoutChildrenOrChild } from "$lib/utils";
-	import { cn } from "$lib/utils";
+	import type { WithoutChildrenOrChild } from "#lib/utils.ts";
+	import { cn } from "#lib/utils.ts";
 
 	let {
 		ref = $bindable(null),

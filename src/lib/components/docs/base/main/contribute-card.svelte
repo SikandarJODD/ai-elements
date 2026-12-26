@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { github_repo } from "$lib/config/repo";
+	import { github_repo } from "#lib/config/repo.ts";
 	import BugIcon from "@lucide/svelte/icons/bug";
 	import LightbulbIcon from "@lucide/svelte/icons/lightbulb";
 	let { class: className = "" }: { class?: string } = $props();
@@ -12,7 +12,7 @@
 		<ul class="space-y-1.5">
 			<li>
 				<a
-					class="inline-flex items-center gap-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+					class="text-muted-foreground hover:text-foreground inline-flex items-center gap-2.5 text-sm transition-colors"
 					href={`${github_repo.url}/issues/new?template=bug_report.md`}
 					target="_blank"
 					rel="noreferrer"
@@ -23,7 +23,7 @@
 			</li>
 			<li>
 				<a
-					class="inline-flex items-center gap-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+					class="text-muted-foreground hover:text-foreground inline-flex items-center gap-2.5 text-sm transition-colors"
 					href={`${github_repo.url}/issues/new?template=feature_request.md`}
 					target="_blank"
 					rel="noreferrer"

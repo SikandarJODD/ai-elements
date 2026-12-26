@@ -1,14 +1,14 @@
-import IndexTsRaw from "$lib/components/ai-elements/web-preview/index.ts?raw";
-import WebPreviewBodySvelteRaw from "$lib/components/ai-elements/web-preview/web-preview-body.svelte?raw";
-import WebPreviewConsoleSvelteRaw from "$lib/components/ai-elements/web-preview/web-preview-console.svelte?raw";
-import WebPreviewContextSvelteTsRaw from "$lib/components/ai-elements/web-preview/web-preview-context.svelte.ts?raw";
-import WebPreviewNavigationButtonSvelteRaw from "$lib/components/ai-elements/web-preview/web-preview-navigation-button.svelte?raw";
-import WebPreviewNavigationSvelteRaw from "$lib/components/ai-elements/web-preview/web-preview-navigation.svelte?raw";
-import WebPreviewUrlSvelteRaw from "$lib/components/ai-elements/web-preview/web-preview-url.svelte?raw";
-import WebPreviewSvelteRaw from "$lib/components/ai-elements/web-preview/web-preview.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/web-preview/index.ts?raw";
+import WebPreviewBodySvelteRaw from "#lib/components/ai-elements/web-preview/web-preview-body.svelte?raw";
+import WebPreviewConsoleSvelteRaw from "#lib/components/ai-elements/web-preview/web-preview-console.svelte?raw";
+import WebPreviewContextSvelteTsRaw from "#lib/components/ai-elements/web-preview/web-preview-context.svelte.ts?raw";
+import WebPreviewNavigationButtonSvelteRaw from "#lib/components/ai-elements/web-preview/web-preview-navigation-button.svelte?raw";
+import WebPreviewNavigationSvelteRaw from "#lib/components/ai-elements/web-preview/web-preview-navigation.svelte?raw";
+import WebPreviewUrlSvelteRaw from "#lib/components/ai-elements/web-preview/web-preview-url.svelte?raw";
+import WebPreviewSvelteRaw from "#lib/components/ai-elements/web-preview/web-preview.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

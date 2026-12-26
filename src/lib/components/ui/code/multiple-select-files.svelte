@@ -1,14 +1,21 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
-	import type { CodeBlock } from "$lib/types/code";
+	import { cn } from "#lib/utils.ts";
+	import type { CodeBlock } from "#lib/types/code.ts";
 	import Root from "./code.svelte";
-	import * as Select from "$lib/components/ui/select/index.js";
-	import * as DropdownMenu from "$lib/components/ui/dropdown-menu/index.js";
-	import * as Tooltip from "$lib/components/ui/tooltip/index.js";
-	import { Button } from "$lib/components/ui/button/index.js";
-	import { CopyButton } from "$lib/components/ui/copy-button";
+	import * as Select from "#lib/components/ui/select/index.js";
+	import * as DropdownMenu from "#lib/components/ui/dropdown-menu/index.js";
+	import * as Tooltip from "#lib/components/ui/tooltip/index.js";
+	import { Button } from "#lib/components/ui/button/index.js";
+	import { CopyButton } from "#lib/components/ui/copy-button/index.ts";
 	import { mergeProps } from "bits-ui";
-	import { CodeIcon, CSS, Markdown, Svelte, Terminal, TypeScript } from "$lib/components/icons";
+	import {
+		CodeIcon,
+		CSS,
+		Markdown,
+		Svelte,
+		Terminal,
+		TypeScript,
+	} from "#lib/components/icons/index.ts";
 	import { FolderIcon, FolderTreeIcon } from "@lucide/svelte";
 
 	type Props = {
@@ -248,20 +255,20 @@
 	}
 </script>
 
-<div class="w-full overflow-hidden rounded-xl border bg-background">
+<div class="bg-background w-full overflow-hidden rounded-xl border">
 	<div
-		class="flex flex-wrap items-center justify-between gap-2 border-b border-border/70 py-2 pr-3 pl-1.5"
+		class="border-border/70 flex flex-wrap items-center justify-between gap-2 border-b py-2 pr-3 pl-1.5"
 	>
 		<Select.Root type="single" bind:value={selectedValue}>
 			<Select.Trigger size="sm" class="min-w-76">
 				<span class="flex min-w-0 items-center gap-1.5">
 					{#if selectedCode}
-						{@const CurrentFileIcon = getIconForKind(
-							inferFileKind(selectedCode.name, selectedCode.lang)
+						{const CurrentFileIcon = $derived(
+							getIconForKind(inferFileKind(selectedCode.name, selectedCode.lang))
 						)}
 						<CurrentFileIcon class="size-4" />
 					{/if}
-					<span class="truncate font-mono text-[13px] text-primary">
+					<span class="text-primary truncate font-mono text-[13px]">
 						{selectedCode?.name ?? "No file selected"}
 					</span>
 				</span>
@@ -270,7 +277,9 @@
 			<Select.Content align="start" class="max-h-80 overflow-auto p-1">
 				{#each code as item, index (`${item.name}-${index}`)}
 					<Select.Item value={String(index)} class="gap-2 pr-9">
-						{@const ItemIcon = getIconForKind(inferFileKind(item.name, item.lang))}
+						{const ItemIcon = $derived(
+							getIconForKind(inferFileKind(item.name, item.lang))
+						)}
 						<ItemIcon class="size-4" />
 						<span class="truncate font-mono text-sm">{item.name}</span>
 					</Select.Item>
@@ -292,13 +301,13 @@
 												type="button"
 												variant="secondary"
 												size="icon-sm"
-												class="relative text-muted-foreground"
+												class="text-muted-foreground relative"
 												aria-label="Show folder structure"
 											>
 												<FolderTreeIcon class="size-4" />
 												<span
 													aria-hidden="true"
-													class="absolute inset-e-0 -top-0.5 -right-0.5 size-2 rounded-full dark:bg-emerald-400 bg-emerald-500 outline-2 outline-background"
+													class="outline-background absolute inset-e-0 -top-0.5 -right-0.5 size-2 rounded-full bg-emerald-500 outline-2 dark:bg-emerald-400"
 												></span>
 											</Button>
 										{/snippet}
@@ -310,10 +319,10 @@
 								align="end"
 								class="w-[min(24rem,calc(100vw-2rem))] p-0"
 							>
-								<div class="border-b border-border/70 px-3 py-2">
+								<div class="border-border/70 border-b px-3 py-2">
 									<p class="font-medium">Folder structure</p>
 									{#if folderPath}
-										<p class="truncate font-mono text-xs text-muted-foreground">
+										<p class="text-muted-foreground truncate font-mono text-xs">
 											{folderPath}
 										</p>
 									{/if}
@@ -335,8 +344,11 @@
 														class="size-4 shrink-0 text-amber-600 dark:text-amber-400"
 													/>
 												{:else}
-													{@const EntryIcon = getIconForKind(
-														entry.fileKind ?? inferFileKind(entry.name)
+													{const EntryIcon = $derived(
+														getIconForKind(
+															entry.fileKind ??
+																inferFileKind(entry.name)
+														)
 													)}
 													<EntryIcon class="size-4 shrink-0" />
 												{/if}

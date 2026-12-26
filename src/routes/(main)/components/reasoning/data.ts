@@ -1,11 +1,11 @@
-import IndexTsRaw from "$lib/components/ai-elements/reasoning/index.ts?raw";
-import ReasoningContentSvelteRaw from "$lib/components/ai-elements/reasoning/reasoning-content.svelte?raw";
-import ReasoningContextSvelteTsRaw from "$lib/components/ai-elements/reasoning/reasoning-context.svelte.ts?raw";
-import ReasoningTriggerSvelteRaw from "$lib/components/ai-elements/reasoning/reasoning-trigger.svelte?raw";
-import ReasoningSvelteRaw from "$lib/components/ai-elements/reasoning/reasoning.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/reasoning/index.ts?raw";
+import ReasoningContentSvelteRaw from "#lib/components/ai-elements/reasoning/reasoning-content.svelte?raw";
+import ReasoningContextSvelteTsRaw from "#lib/components/ai-elements/reasoning/reasoning-context.svelte.ts?raw";
+import ReasoningTriggerSvelteRaw from "#lib/components/ai-elements/reasoning/reasoning-trigger.svelte?raw";
+import ReasoningSvelteRaw from "#lib/components/ai-elements/reasoning/reasoning.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

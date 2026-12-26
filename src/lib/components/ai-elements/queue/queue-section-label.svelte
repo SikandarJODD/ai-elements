@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import { cn, type WithElementRef } from "$lib/utils";
+	import { cn, type WithElementRef } from "#lib/utils.ts";
 	import type { HTMLAttributes } from "svelte/elements";
 	import type { Snippet } from "svelte";
 
@@ -14,7 +14,7 @@
 </script>
 
 <script lang="ts">
-	import CollapsibleContent from "$lib/components/ui/collapsible/collapsible-content.svelte";
+	import CollapsibleContent from "#lib/components/ui/collapsible/collapsible-content.svelte";
 	import ChevronDown from "@lucide/svelte/icons/chevron-down";
 
 	let {

@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Confirmation } from "$lib/components/ai-elements/confirmation";
+  import { Confirmation } from "#lib/components/ai-elements/confirmation/index.ts";
 </script>
 
 <Confirmation />

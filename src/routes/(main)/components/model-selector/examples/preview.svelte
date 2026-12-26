@@ -1,6 +1,6 @@
 <script lang="ts">
-	import * as ModelSelector from "$lib/components/ai-elements/model-selector/index.js";
-	import { Button } from "$lib/components/ui/button/index.js";
+	import * as ModelSelector from "#lib/components/ai-elements/model-selector/index.js";
+	import { Button } from "#lib/components/ui/button/index.js";
 	import CheckIcon from "@lucide/svelte/icons/check";
 
 	const models = [

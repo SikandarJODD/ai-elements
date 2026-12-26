@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Shimmer } from "$lib/components/ai-elements/shimmer";
+  import { Shimmer } from "#lib/components/ai-elements/shimmer/index.ts";
 </script>
 
 <Shimmer />

@@ -6,7 +6,7 @@
 	"description": "A data-URL image component with typed props for AI-generated image payloads.",
 	"files": [
 		{
-			"content": "<script lang=\"ts\">\n\timport { cn } from \"$UTILS$\";\n\timport type { ImageProps } from \"./types\";\n\n\tlet {\n\t\tref = $bindable(null),\n\t\tbase64,\n\t\tuint8Array,\n\t\tmediaType,\n\t\talt,\n\t\tclass: className,\n\t\t...rest\n\t}: ImageProps = $props();\n\t// indexing\n</script>\n\n<img\n\tbind:this={ref}\n\t{alt}\n\tclass={cn(\"h-auto max-w-full overflow-hidden rounded-md\", className)}\n\tsrc={`data:${mediaType};base64,${base64}`}\n\t{...rest}\n/>\n",
+			"content": "<script lang=\"ts\">\n\timport { cn } from \"#lib/utils.ts\";\n\timport type { ImageProps } from \"./types\";\n\n\tlet {\n\t\tref = $bindable(null),\n\t\tbase64,\n\t\tuint8Array,\n\t\tmediaType,\n\t\talt,\n\t\tclass: className,\n\t\t...rest\n\t}: ImageProps = $props();\n\t// indexing\n</script>\n\n<img\n\tbind:this={ref}\n\t{alt}\n\tclass={cn(\"h-auto max-w-full overflow-hidden rounded-md\", className)}\n\tsrc={`data:${mediaType};base64,${base64}`}\n\t{...rest}\n/>\n",
 			"type": "registry:component",
 			"target": "ai-elements/image/image.svelte"
 		},

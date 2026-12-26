@@ -6,6 +6,7 @@ export type PromptInputTextHandle = {
 };
 
 type PromptInputTextRegistration = {
+	canSubmit: () => boolean;
 	register: (handle: PromptInputTextHandle) => void;
 	unregister: (handle: PromptInputTextHandle) => void;
 };
@@ -14,6 +15,11 @@ const PROMPT_INPUT_TEXT_REGISTRATION_KEY = Symbol("prompt-input-text-registratio
 
 export function setPromptInputTextRegistration(registration: PromptInputTextRegistration) {
 	setContext(PROMPT_INPUT_TEXT_REGISTRATION_KEY, registration);
+}
+
+export function getPromptInputCanSubmit() {
+	return getContext<PromptInputTextRegistration | undefined>(PROMPT_INPUT_TEXT_REGISTRATION_KEY)
+		?.canSubmit;
 }
 
 export function getPromptInputTextRegistration(): PromptInputTextRegistration {

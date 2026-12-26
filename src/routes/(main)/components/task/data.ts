@@ -1,12 +1,12 @@
-import IndexTsRaw from "$lib/components/ai-elements/task/index.ts?raw";
-import TaskContentSvelteRaw from "$lib/components/ai-elements/task/task-content.svelte?raw";
-import TaskItemFileSvelteRaw from "$lib/components/ai-elements/task/task-item-file.svelte?raw";
-import TaskItemSvelteRaw from "$lib/components/ai-elements/task/task-item.svelte?raw";
-import TaskTriggerSvelteRaw from "$lib/components/ai-elements/task/task-trigger.svelte?raw";
-import TaskSvelteRaw from "$lib/components/ai-elements/task/task.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/task/index.ts?raw";
+import TaskContentSvelteRaw from "#lib/components/ai-elements/task/task-content.svelte?raw";
+import TaskItemFileSvelteRaw from "#lib/components/ai-elements/task/task-item-file.svelte?raw";
+import TaskItemSvelteRaw from "#lib/components/ai-elements/task/task-item.svelte?raw";
+import TaskTriggerSvelteRaw from "#lib/components/ai-elements/task/task-trigger.svelte?raw";
+import TaskSvelteRaw from "#lib/components/ai-elements/task/task.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { CollapsibleTrigger } from "$lib/components/ui/collapsible/index.js";
-	import { Badge } from "$lib/components/ui/badge/index.js";
-	import { cn } from "$lib/utils";
+	import { CollapsibleTrigger } from "#lib/components/ui/collapsible/index.js";
+	import { Badge } from "#lib/components/ui/badge/index.js";
+	import { cn } from "#lib/utils.ts";
 
 	import CheckCircleIcon from "@lucide/svelte/icons/check-circle";
 	import ChevronDownIcon from "@lucide/svelte/icons/chevron-down";
@@ -12,10 +12,7 @@
 
 	type ToolUIPartType = string;
 	type ToolUIPartState =
-		| "input-streaming"
-		| "input-available"
-		| "output-available"
-		| "output-error";
+		"input-streaming" | "input-available" | "output-available" | "output-error";
 
 	interface ToolHeaderProps {
 		type: ToolUIPartType;

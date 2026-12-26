@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { PromptInput } from "$lib/components/ai-elements/prompt-input";
+  import { PromptInput } from "#lib/components/ai-elements/prompt-input/index.ts";
 </script>
 
 <PromptInput />

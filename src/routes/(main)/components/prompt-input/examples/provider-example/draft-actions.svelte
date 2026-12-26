@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { usePromptInput } from "$lib/components/ai-elements/prompt-input";
-	import { Button } from "$lib/components/ui/button";
+	import { usePromptInput } from "#lib/components/ai-elements/prompt-input/index.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
 
 	let promptInput = usePromptInput();
 

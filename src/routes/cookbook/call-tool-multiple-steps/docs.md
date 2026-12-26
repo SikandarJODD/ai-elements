@@ -9,7 +9,10 @@ Sometimes the AI needs to call multiple tools in sequence. For example: first ge
 ## Multiple Tools Setup
 
 ```typescript
-import { getLocation, getWeather } from "$lib/components/cookbook/tools";
+import {
+  getLocation,
+  getWeather,
+} from "#lib/components/cookbook/tools/index.ts";
 
 const tools = {
   getLocation, // Step 1: Get location
@@ -28,7 +31,10 @@ const tools = {
 
 ```typescript
 import { streamText, convertToModelMessages, stepCountIs } from "ai";
-import { getLocation, getWeather } from "$lib/components/cookbook/tools";
+import {
+  getLocation,
+  getWeather,
+} from "#lib/components/cookbook/tools/index.ts";
 
 const tools = { getLocation, getWeather };
 

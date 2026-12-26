@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Image, type ImageProps } from "$lib/components/ai-elements/image/index.js";
+	import { Image, type ImageProps } from "#lib/components/ai-elements/image/index.js";
 	import { onMount } from "svelte";
 
 	// Convert image URL to base64 string

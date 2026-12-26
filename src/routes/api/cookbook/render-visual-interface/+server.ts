@@ -9,12 +9,12 @@ import {
 	streamText,
 } from "ai";
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
-import { OPENROUTER_API_KEY } from "$env/static/private";
+import { OPENROUTER_API_KEY } from "$app/env/private";
 import {
 	getWeatherInformation,
 	askForConfirmation,
 	getLocationClient,
-} from "$lib/components/cookbook/tools";
+} from "#lib/components/cookbook/tools/index.ts";
 
 const tools = {
 	getWeatherInformation,

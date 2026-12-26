@@ -1,8 +1,8 @@
-import IndexTsRaw from "$lib/components/ai-elements/response/index.ts?raw";
-import ResponseSvelteRaw from "$lib/components/ai-elements/response/response.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/response/index.ts?raw";
+import ResponseSvelteRaw from "#lib/components/ai-elements/response/response.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

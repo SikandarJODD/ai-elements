@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Queue } from "$lib/components/ai-elements/queue";
+  import { Queue } from "#lib/components/ai-elements/queue/index.ts";
 </script>
 
 <Queue />

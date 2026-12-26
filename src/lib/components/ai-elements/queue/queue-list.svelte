@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import { cn, type WithoutChild } from "$lib/utils";
+	import { cn, type WithoutChild } from "#lib/utils.ts";
 	import type { Snippet } from "svelte";
 	import type { ScrollArea as ScrollAreaPrimitive } from "bits-ui";
 
@@ -12,7 +12,7 @@
 </script>
 
 <script lang="ts">
-	import { ScrollArea } from "$lib/components/ui/scroll-area/index.js";
+	import { ScrollArea } from "#lib/components/ui/scroll-area/index.js";
 
 	let {
 		class: className,

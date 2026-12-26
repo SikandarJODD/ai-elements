@@ -136,7 +136,7 @@
 }
 
 @theme inline {
-	--font-sans: "Figtree Variable", sans-serif;
+	--font-sans: "Inter Variable", sans-serif;
 	--font-mono: "Geist Mono Variable", monospace;
 	--font-geist-pixel: "GeistPixel", monospace;
 	--font-geist-pixel-circle: "GeistPixel Circle", monospace;
@@ -192,10 +192,10 @@
 		@apply border-border outline-ring/50;
 	}
 	body {
-		@apply bg-background text-foreground;
+		@apply bg-background text-foreground antialiased;
 	}
 	html {
-		@apply scroll-smooth font-sans;
+		@apply scroll-smooth font-sans text-[15px];
 	}
 	@media (pointer: fine) {
 		html {

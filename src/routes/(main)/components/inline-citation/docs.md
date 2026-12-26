@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { InlineCitation } from "$lib/components/ai-elements/inline-citation";
+  import { InlineCitation } from "#lib/components/ai-elements/inline-citation/index.ts";
 </script>
 
 <InlineCitation />

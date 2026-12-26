@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { WebPreview } from "$lib/components/ai-elements/web-preview";
+  import { WebPreview } from "#lib/components/ai-elements/web-preview/index.ts";
 </script>
 
 <WebPreview />

@@ -7,7 +7,7 @@
 // 	type UIMessage,
 // } from "ai";
 
-// import { generateImageTool } from "$lib/components/cookbook/tools/generate-image";
+// import { generateImageTool } from "#lib/components/cookbook/tools/generate-image.ts";
 // import type { RequestHandler } from "./$types";
 
 // const tools = {

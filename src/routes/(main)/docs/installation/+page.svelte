@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { PUBLIC_WEBSITE_URL } from "$env/static/public";
-	import { CopyPageDropdown } from "$lib/components/docs/base/main";
-	import { SingleFile } from "$lib/components/ui/code";
-	import { PMCommand } from "$lib/components/ui/pm-command";
-	import { Badge } from "$lib/components/ui/badge";
-	import { Button } from "$lib/components/ui/button";
+	import { PUBLIC_WEBSITE_URL } from "$app/env/public";
+	import { CopyPageDropdown } from "#lib/components/docs/base/main/index.ts";
+	import { SingleFile } from "#lib/components/ui/code/index.ts";
+	import { PMCommand } from "#lib/components/ui/pm-command/index.ts";
+	import { Badge } from "#lib/components/ui/badge/index.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
 	import PromptInputPreview from "../../components/prompt-input/examples/preview.svelte";
 	import CheckIcon from "@lucide/svelte/icons/check";
 	import ArrowRightIcon from "@lucide/svelte/icons/arrow-right";
@@ -13,7 +13,7 @@
 	const llmsTxtUrl = `${PUBLIC_WEBSITE_URL}/docs/installation/llms.txt`;
 
 	const usageCode = `<script lang="ts">
-  import * as PromptInput from "$lib/components/ai-elements/prompt-input";
+  import * as PromptInput from "#lib/components/ai-elements/prompt-input/index.ts";
 
   function handleSubmit(message: { text: string }) {
     console.log(message.text);
@@ -46,7 +46,7 @@
 
 <article class="mx-auto">
 	<header class="mb-12">
-		<div class="mb-6 flex flex-col md:flex-row items-start justify-between gap-4">
+		<div class="mb-6 flex flex-col items-start justify-between gap-4 md:flex-row">
 			<div class="space-y-4">
 				<!-- <div class="flex flex-wrap items-center gap-2">
 					<Badge variant="secondary">Docs</Badge>

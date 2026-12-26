@@ -4,7 +4,7 @@
 		Sources,
 		SourcesContent,
 		SourcesTrigger,
-	} from "$lib/components/ai-elements/sources/index.js";
+	} from "#lib/components/ai-elements/sources/index.js";
 
 	let sources = [
 		{

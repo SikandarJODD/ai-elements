@@ -1,19 +1,19 @@
 <script lang="ts">
-	import { Button, type ButtonProps } from "$lib/components/ui/button/index.js";
+	import { Button, type ButtonProps } from "#lib/components/ui/button/index.js";
 	import {
 		Tooltip,
 		TooltipContent,
 		TooltipProvider,
 		TooltipTrigger,
-	} from "$lib/components/ui/tooltip/index.js";
-	import { cn } from "$lib/utils";
-	import { type Icon as IconType } from "@lucide/svelte";
+	} from "#lib/components/ui/tooltip/index.js";
+	import { cn } from "#lib/utils.ts";
+	import type { LucideIcon } from "@lucide/svelte";
 
 	interface Props extends ButtonProps {
 		class?: string;
 		tooltip?: string;
 		label?: string;
-		icon?: typeof IconType;
+		icon?: LucideIcon;
 		size?: ButtonProps["size"];
 		variant?: ButtonProps["variant"];
 	}

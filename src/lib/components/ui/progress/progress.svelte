@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Progress as ProgressPrimitive } from "bits-ui";
-	import { cn, type WithoutChildrenOrChild } from "$lib/utils.js";
+	import { cn, type WithoutChildrenOrChild } from "#lib/utils.js";
 
 	let {
 		ref = $bindable(null),
@@ -15,7 +15,7 @@
 	bind:ref
 	data-slot="progress"
 	class={cn(
-		"bg-muted h-1.5 rounded-full relative flex w-full items-center overflow-x-hidden",
+		"bg-muted relative flex h-1.5 w-full items-center overflow-x-hidden rounded-full",
 		className
 	)}
 	{value}

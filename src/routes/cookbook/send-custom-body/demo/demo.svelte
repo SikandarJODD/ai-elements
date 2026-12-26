@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { Chat } from "@ai-sdk/svelte";
 	import { DefaultChatTransport } from "ai";
-	import { Card, CardContent } from "$lib/components/ui/card";
-	import { Button } from "$lib/components/ui/button";
-	import { Input } from "$lib/components/ui/input";
+	import { Card, CardContent } from "#lib/components/ui/card/index.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { Input } from "#lib/components/ui/input/index.ts";
 	import LoaderIcon from "@lucide/svelte/icons/loader";
 	import SendIcon from "@lucide/svelte/icons/send";
 	import UserIcon from "@lucide/svelte/icons/user";
@@ -114,9 +114,9 @@
 			<div class="space-y-3">
 				{#each chat.messages as message}
 					<div class="text-sm">
-						<span class="font-medium"
-							>{message.role === "user" ? "User" : "Assistant"}:</span
-						>
+						<span class="font-medium">
+							{message.role === "user" ? "User" : "Assistant"}:
+						</span>
 						{#each message.parts as part}
 							{#if part.type === "text"}
 								<span class="whitespace-pre-wrap">{part.text}</span>

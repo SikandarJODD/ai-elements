@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { PUBLIC_WEBSITE_URL } from "$env/static/public";
-	import { CopyPageDropdown } from "$lib/components/docs/base/main";
-	import { Badge } from "$lib/components/ui/badge";
-	import { Button } from "$lib/components/ui/button";
+	import { PUBLIC_WEBSITE_URL } from "$app/env/public";
+	import { CopyPageDropdown } from "#lib/components/docs/base/main/index.ts";
+	import { Badge } from "#lib/components/ui/badge/index.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
 	import ArrowRightIcon from "@lucide/svelte/icons/arrow-right";
 	import SparklesIcon from "@lucide/svelte/icons/sparkles";
 	import { MetaTags } from "svelte-meta-tags";
@@ -26,7 +26,7 @@
 
 <article class="mx-auto">
 	<header class="mb-12">
-		<div class="mb-6 flex flex-col md:flex-row items-start justify-between gap-4">
+		<div class="mb-6 flex flex-col items-start justify-between gap-4 md:flex-row">
 			<div class="space-y-4">
 				<!-- <div class="flex flex-wrap items-center gap-2">
 					<Badge variant="secondary">Docs</Badge>

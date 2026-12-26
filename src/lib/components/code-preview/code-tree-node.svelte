@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { BlockCodeNode } from "./types";
-	import { cn } from "$lib/utils";
-	import { CSS, Markdown, Svelte, Terminal, TypeScript } from "$lib/components/icons";
+	import { cn } from "#lib/utils.ts";
+	import { CSS, Markdown, Svelte, Terminal, TypeScript } from "#lib/components/icons/index.ts";
 	import ChevronRight from "@lucide/svelte/icons/chevron-right";
 	import ExternalLink from "@lucide/svelte/icons/external-link";
 	import FileCode2 from "@lucide/svelte/icons/file-code-2";

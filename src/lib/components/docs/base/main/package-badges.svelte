@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Badge } from "$lib/components/ui/spell/badge";
-	import { cn } from "$lib/utils";
+	import { Badge } from "#lib/components/ui/spell/badge/index.ts";
+	import { cn } from "#lib/utils.ts";
 
 	type PackageBadgesProps = {
 		packages?: string[];

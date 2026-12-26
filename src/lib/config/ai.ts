@@ -1,6 +1,6 @@
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
-import { OPENROUTER_API_KEY } from "$env/static/private";
-import { PUBLIC_WEBSITE_URL } from "$env/static/public";
+import { OPENROUTER_API_KEY } from "$app/env/private";
+import { PUBLIC_WEBSITE_URL } from "$app/env/public";
 
 export const openrouter = createOpenRouter({
 	apiKey: OPENROUTER_API_KEY,

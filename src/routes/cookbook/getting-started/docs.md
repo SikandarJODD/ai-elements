@@ -49,7 +49,7 @@ export const defaultModel = "z-ai/glm-4.5-air:free";
 ```typescript
 // src/routes/api/chat/+server.ts
 import { streamText, convertToModelMessages, type UIMessage } from "ai";
-import { openrouter, defaultModel } from "$lib/config/ai";
+import { openrouter, defaultModel } from "#lib/config/ai.ts";
 
 export const POST = async ({ request }) => {
   const { messages }: { messages: UIMessage[] } = await request.json();

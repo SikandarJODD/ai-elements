@@ -1,10 +1,10 @@
 <script lang="ts">
-	import * as Tabs from "$lib/components/ui/tabs/index.js";
+	import * as Tabs from "#lib/components/ui/tabs/index.js";
 	import type { Snippet } from "svelte";
-	import { Button } from "$lib/components/ui/button";
-	import { cn } from "$lib/utils";
-	import type { CodeBlock } from "$lib/types/code";
-	import { MultipleFiles, SingleFile } from "$lib/components/ui/code";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { cn } from "#lib/utils.ts";
+	import type { CodeBlock } from "#lib/types/code.ts";
+	import { MultipleFiles, SingleFile } from "#lib/components/ui/code/index.ts";
 	import MultipleSelectFiles from "../code/multiple-select-files.svelte";
 
 	interface PreviewComponentProps {
@@ -78,10 +78,11 @@
 							stroke-linecap="round"
 							stroke-linejoin="round"
 							class="lucide lucide-rotate-cw-icon lucide-rotate-cw transition-transform duration-200 ease-out group-hover:rotate-45"
-							><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path
-								d="M21 3v5h-5"
-							/></svg
 						>
+							<path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path
+								d="M21 3v5h-5"
+							/>
+						</svg>
 					</Button>
 				{/if}
 				{#key retryKey}

@@ -1,4 +1,4 @@
-import type { SupportedLanguage } from "$lib/components/ai-elements/code/shiki";
+import type { SupportedLanguage } from "#lib/components/ai-elements/code/shiki.ts";
 import { z } from "zod";
 
 export const supportedLanguages = [

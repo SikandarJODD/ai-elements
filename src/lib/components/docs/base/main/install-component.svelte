@@ -16,19 +16,19 @@
 </script>
 
 <script lang="ts">
-	import { cn } from "$lib/utils";
-	import * as Tabs from "$lib/components/ui/tabs";
-	import type { CodeBlock } from "$lib/types/code";
-	import { Steps, Step } from "$markdown";
-	import { MultipleSelectFiles, SingleFile } from "$lib/components/ui/code";
-	import { PMCommand } from "$lib/components/ui/pm-command";
+	import { cn } from "#lib/utils.ts";
+	import * as Tabs from "#lib/components/ui/tabs/index.ts";
+	import type { CodeBlock } from "#lib/types/code.ts";
+	import { Steps, Step } from "#lib/components/docs/markdown/index.ts";
+	import { MultipleSelectFiles, SingleFile } from "#lib/components/ui/code/index.ts";
+	import { PMCommand } from "#lib/components/ui/pm-command/index.ts";
 	import { PersistedState } from "runed";
 	import type { Agent } from "package-manager-detector";
 	import { createLayoutMotion, STOP_UPDATE, MotionConfig } from "motion-sv";
-	import { jsrepo } from "$lib/config/repo";
+	import { jsrepo } from "#lib/config/repo.ts";
 	import { page } from "$app/state";
-	import type { InstallComponentDocs } from "$lib/types/structure";
-	import * as Code from "$lib/components/ui/code";
+	import type { InstallComponentDocs } from "#lib/types/structure.ts";
+	import * as Code from "#lib/components/ui/code/index.ts";
 
 	let {
 		installUrl,
@@ -64,7 +64,7 @@
 	<Tabs.Root value={activeTab} onValueChange={updateActiveTab}>
 		<MotionConfig transition={{ type: "tween", bounce: 0, duration: 0.8 }}>
 			<Tabs.List
-				class="relative h-auto gap-1 rounded-none bg-transparent px-0 text-foreground"
+				class="text-foreground relative h-auto gap-1 rounded-none bg-transparent px-0"
 			>
 				<layout.div>
 					<Tabs.Trigger
@@ -74,7 +74,7 @@
 						CLI
 						{#if activeTab === "cli"}
 							<layout.span
-								class="absolute inset-0 -z-10 rounded-md bg-neutral-200/50 dark:bg-primary/10"
+								class="dark:bg-primary/10 absolute inset-0 -z-10 rounded-md bg-neutral-200/50"
 								layoutId="install-tab-highlight"
 								transition={{ duration: 0.2, type: "tween" }}
 							></layout.span>
@@ -90,7 +90,7 @@
 						Manual
 						{#if activeTab === "manual"}
 							<layout.span
-								class="absolute inset-0 -z-10 rounded-md bg-neutral-200/50 dark:bg-primary/10"
+								class="dark:bg-primary/10 absolute inset-0 -z-10 rounded-md bg-neutral-200/50"
 								layoutId="install-tab-highlight"
 								transition={{ duration: 0.2, type: "tween" }}
 							></layout.span>
@@ -168,7 +168,7 @@
 							<div class="flex w-full">
 								<Code.Root
 									lang="bash"
-									class="w-full text-muted-foreground!"
+									class="text-muted-foreground! w-full"
 									variant="secondary"
 									hideLines
 									code={folderStructure}
@@ -204,9 +204,10 @@
 					<Step title="Add Tailwind CSS">
 						<p class="mb-4">
 							Add the following to your <code
-								class="rounded bg-muted px-1.5 py-0.5 text-sm"
-								>routes/layout.css</code
-							> file:
+								class="bg-muted rounded px-1.5 py-0.5 text-sm"
+							>
+								routes/layout.css
+							</code> file:
 						</p>
 						<SingleFile code={tailwindConfig.code} />
 					</Step>

@@ -1,8 +1,8 @@
 <script lang="ts">
-	import * as PromptInput from "$lib/components/ai-elements/prompt-input/index";
-	import * as Message from "$lib/components/ai-elements/message/index";
-	import * as Context from "$lib/components/ai-elements/context/index.js";
-	import type { PromptInputMessage } from "$lib/components/ai-elements/prompt-input/context/types";
+	import * as PromptInput from "#lib/components/ai-elements/prompt-input/index.ts";
+	import * as Message from "#lib/components/ai-elements/message/index.ts";
+	import * as Context from "#lib/components/ai-elements/context/index.js";
+	import type { PromptInputMessage } from "#lib/components/ai-elements/prompt-input/context/types.ts";
 	import { Chat } from "@ai-sdk/svelte";
 	import { DefaultChatTransport } from "ai";
 
@@ -81,7 +81,7 @@
 
 	<div>
 		{#if chat.messages.length > 0}
-			<div class="max-h-90 max-w-xl overflow-y-auto flex flex-col gap-4">
+			<div class="flex max-h-90 max-w-xl flex-col gap-4 overflow-y-auto">
 				{#each chat.messages as message}
 					<Message.Root from={message.role}>
 						<Message.Content>
@@ -95,7 +95,7 @@
 				{/each}
 			</div>
 		{:else}
-			<p class="text-muted-foreground text-sm p-2 border rounded-md">
+			<p class="text-muted-foreground rounded-md border p-2 text-sm">
 				No messages yet. Start the conversation by typing a prompt above.
 			</p>
 		{/if}

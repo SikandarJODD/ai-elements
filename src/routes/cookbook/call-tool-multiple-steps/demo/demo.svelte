@@ -1,11 +1,11 @@
 <!-- <script lang="ts">
 	import { Chat } from "@ai-sdk/svelte";
 	import { DefaultChatTransport } from "ai";
-	import { Card, CardContent } from "$lib/components/ui/card";
-	import { Button } from "$lib/components/ui/button";
-	import { Input } from "$lib/components/ui/input";
-	import { ToolComposed } from "$lib/components/prompt-kit/tool";
-	import type { ToolPart } from "$lib/components/prompt-kit/tool";
+	import { Card, CardContent } from "#lib/components/ui/card/index.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { Input } from "#lib/components/ui/input/index.ts";
+	import { ToolComposed } from "#lib/components/prompt-kit/tool";
+	import type { ToolPart } from "#lib/components/prompt-kit/tool";
 
 	let chat = $derived(
 		new Chat({

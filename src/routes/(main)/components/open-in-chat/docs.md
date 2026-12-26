@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Root as OpenInChat } from "$lib/components/ai-elements/open-in-chat";
+  import { Root as OpenInChat } from "#lib/components/ai-elements/open-in-chat/index.ts";
 </script>
 
 <OpenInChat />

@@ -1,16 +1,16 @@
-import ChainOfThoughtContentSvelteRaw from "$lib/components/ai-elements/chain-of-thought/chain-of-thought-content.svelte?raw";
-import ChainOfThoughtContextSvelteTsRaw from "$lib/components/ai-elements/chain-of-thought/chain-of-thought-context.svelte.ts?raw";
-import ChainOfThoughtHeaderSvelteRaw from "$lib/components/ai-elements/chain-of-thought/chain-of-thought-header.svelte?raw";
-import ChainOfThoughtImageSvelteRaw from "$lib/components/ai-elements/chain-of-thought/chain-of-thought-image.svelte?raw";
-import ChainOfThoughtSearchResultSvelteRaw from "$lib/components/ai-elements/chain-of-thought/chain-of-thought-search-result.svelte?raw";
-import ChainOfThoughtSearchResultsSvelteRaw from "$lib/components/ai-elements/chain-of-thought/chain-of-thought-search-results.svelte?raw";
-import ChainOfThoughtStepSvelteRaw from "$lib/components/ai-elements/chain-of-thought/chain-of-thought-step.svelte?raw";
-import ChainOfThoughtSvelteRaw from "$lib/components/ai-elements/chain-of-thought/chain-of-thought.svelte?raw";
-import IndexTsRaw from "$lib/components/ai-elements/chain-of-thought/index.ts?raw";
+import ChainOfThoughtContentSvelteRaw from "#lib/components/ai-elements/chain-of-thought/chain-of-thought-content.svelte?raw";
+import ChainOfThoughtContextSvelteTsRaw from "#lib/components/ai-elements/chain-of-thought/chain-of-thought-context.svelte.ts?raw";
+import ChainOfThoughtHeaderSvelteRaw from "#lib/components/ai-elements/chain-of-thought/chain-of-thought-header.svelte?raw";
+import ChainOfThoughtImageSvelteRaw from "#lib/components/ai-elements/chain-of-thought/chain-of-thought-image.svelte?raw";
+import ChainOfThoughtSearchResultSvelteRaw from "#lib/components/ai-elements/chain-of-thought/chain-of-thought-search-result.svelte?raw";
+import ChainOfThoughtSearchResultsSvelteRaw from "#lib/components/ai-elements/chain-of-thought/chain-of-thought-search-results.svelte?raw";
+import ChainOfThoughtStepSvelteRaw from "#lib/components/ai-elements/chain-of-thought/chain-of-thought-step.svelte?raw";
+import ChainOfThoughtSvelteRaw from "#lib/components/ai-elements/chain-of-thought/chain-of-thought.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/chain-of-thought/index.ts?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { Example } from "$lib/types/example";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { Example } from "#lib/types/example.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 import DemoExample from "./examples/demo-example.svelte";

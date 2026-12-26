@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
-	import { Button } from "$lib/components/ui/button/index.js";
+	import { cn } from "#lib/utils.ts";
+	import { Button } from "#lib/components/ui/button/index.js";
 	import {
 		Collapsible,
 		CollapsibleContent,
 		CollapsibleTrigger,
-	} from "$lib/components/ui/collapsible/index.js";
+	} from "#lib/components/ui/collapsible/index.js";
 	import { getWebPreviewContext, type LogEntry } from "./web-preview-context.svelte.js";
 	import ChevronDown from "@lucide/svelte/icons/chevron-down";
 
