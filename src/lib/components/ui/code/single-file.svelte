@@ -59,8 +59,7 @@
 					code={code.code}
 					highlight={code.highlight}
 					hideLines={code.hideLines ?? false}
-				>
-				</Code>
+				></Code>
 			</CodeOverflow>
 		{:else}
 			<Code

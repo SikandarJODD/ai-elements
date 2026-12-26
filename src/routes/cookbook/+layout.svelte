@@ -16,7 +16,7 @@
 		<div
 			class="mx-auto grid w-full max-w-6xl grid-cols-1 gap-x-8 @min-[44rem]:grid-cols-[minmax(0,1fr)_clamp(12rem,20%,14rem)] @min-[60rem]:gap-x-12"
 		>
-			<div class="mx-auto w-full min-w-0 max-w-4xl" bind:this={toc.ref}>
+			<div class="mx-auto w-full max-w-4xl min-w-0" bind:this={toc.ref}>
 				{@render children?.()}
 			</div>
 

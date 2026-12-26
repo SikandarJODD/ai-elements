@@ -136,7 +136,7 @@
 }
 
 @theme inline {
-	--font-sans: 'Inter Variable', sans-serif;
+	--font-sans: "Inter Variable", sans-serif;
 	--font-mono: "Geist Mono Variable", monospace;
 	--font-geist-pixel: "GeistPixel", monospace;
 	--font-geist-pixel-circle: "GeistPixel Circle", monospace;
