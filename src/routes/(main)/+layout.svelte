@@ -27,31 +27,33 @@
 	});
 </script>
 
-<div
-	class="grid w-full grid-cols-1 gap-x-8 px-4 py-6 sm:px-6 md:grid-cols-6 lg:grid-cols-8 lg:gap-x-10 lg:pr-4 lg:pl-6 xl:grid-cols-8 xl:pl-10"
->
-	<div class="min-w-0 md:col-span-6 lg:col-span-6 xl:col-span-6" bind:this={toc.ref}>
-		<!-- Main area -->
-		{@render children()}
+<div class="@container w-full px-4 py-6 sm:px-6">
+	<div
+		class="mx-auto grid w-full max-w-7xl grid-cols-1 gap-x-8 @min-[44rem]:grid-cols-[minmax(0,1fr)_clamp(12rem,26%,18rem)] @min-[60rem]:gap-x-10 @min-[70rem]:gap-x-20"
+	>
+		<div class="mx-auto w-full max-w-4xl min-w-0 pt-3" bind:this={toc.ref}>
+			<!-- Main area -->
+			{@render children()}
 
-		<!-- Prev/Next Navigation -->
-		<DocsNavigation previous={navigation.previous} next={navigation.next} />
-	</div>
+			<!-- Prev/Next Navigation -->
+			<DocsNavigation previous={navigation.previous} next={navigation.next} />
+		</div>
 
-	<aside class="hidden w-full shrink-0 lg:col-span-2 lg:block xl:col-span-2">
-		<div class="sticky top-28">
-			<div class="flex h-[calc(100vh-10rem)] min-h-0 flex-col">
-				<div>
-					<h2 class="mb-2 text-sm font-medium">On this page</h2>
-				</div>
-				<div class="min-h-0 flex-1 overflow-y-auto pr-2">
-					<Toc toc={toc.current}></Toc>
-					<ContributeCard class="mt-auto" />
-				</div>
-				<div>
-					<SupportWork />
+		<aside class="hidden min-w-0 @min-[44rem]:block">
+			<div class="sticky top-12">
+				<div class="flex h-[calc(100dvh-6rem)] min-h-0 flex-col">
+					<div>
+						<h2 class="mb-2 text-sm font-medium">On this page</h2>
+					</div>
+					<div class="min-h-0 flex-1 overflow-y-auto pr-2">
+						<Toc toc={toc.current}></Toc>
+						<ContributeCard class="mt-auto" />
+					</div>
+					<div>
+						<SupportWork />
+					</div>
 				</div>
 			</div>
-		</div>
-	</aside>
+		</aside>
+	</div>
 </div>

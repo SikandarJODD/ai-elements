@@ -12,29 +12,31 @@
 </script>
 
 {#if isRecipePage}
-	<div
-		class="grid w-full grid-cols-1 gap-x-8 px-1 py-0 sm:px-4 md:grid-cols-6 lg:grid-cols-8 lg:gap-x-8 lg:pr-3 lg:pl-4 xl:grid-cols-8 xl:pl-6"
-	>
-		<div class="min-w-0 md:col-span-6 lg:col-span-6 xl:col-span-6" bind:this={toc.ref}>
-			{@render children?.()}
-		</div>
+	<div class="@container w-full px-1 sm:px-4">
+		<div
+			class="mx-auto grid w-full max-w-6xl grid-cols-1 gap-x-8 @min-[44rem]:grid-cols-[minmax(0,1fr)_clamp(12rem,20%,14rem)] @min-[60rem]:gap-x-12"
+		>
+			<div class="mx-auto w-full min-w-0 max-w-4xl" bind:this={toc.ref}>
+				{@render children?.()}
+			</div>
 
-		<aside class="hidden w-full shrink-0 lg:col-span-2 lg:block xl:col-span-2">
-			<div class="sticky top-21">
-				<div class="flex h-[calc(100vh-7rem)] min-h-0 flex-col">
-					<div>
-						<h2 class="mb-2 text-sm font-medium">On this page</h2>
-					</div>
-					<div class="min-h-0 flex-1 overflow-y-auto pr-2">
-						<Toc toc={toc.current} />
-						<ContributeCard class="mt-6" />
-					</div>
-					<div>
-						<SupportWork />
+			<aside class="hidden min-w-0 @min-[44rem]:block">
+				<div class="sticky top-0">
+					<div class="flex h-[calc(100dvh-3rem)] min-h-0 flex-col pt-4">
+						<div>
+							<h2 class="mb-2 text-sm font-medium">On this page</h2>
+						</div>
+						<div class="min-h-0 flex-1 overflow-y-auto pr-2">
+							<Toc toc={toc.current} />
+							<ContributeCard class="mt-6" />
+						</div>
+						<div>
+							<SupportWork />
+						</div>
 					</div>
 				</div>
-			</div>
-		</aside>
+			</aside>
+		</div>
 	</div>
 {:else}
 	{@render children?.()}

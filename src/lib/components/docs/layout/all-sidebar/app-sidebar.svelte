@@ -81,7 +81,7 @@
 
 	<Sidebar.Content class="overflow-hidden">
 		<nav aria-label="Documentation" class="flex min-h-0 flex-1 flex-col gap-4">
-			<Sidebar.Menu class="gap-0 px-1">
+			<Sidebar.Menu class="gap-0.5 px-1">
 				{@render navLink({ name: "Introduction", href: "/docs" })}
 				{@render navLink({ name: "Installation", href: "/docs/installation" })}
 				{@render navLink({ name: "Cookbook", href: "/cookbook" }, isCookbook)}
@@ -100,7 +100,7 @@
 					bind:this={sectionRef}
 					class="min-h-0 overflow-y-auto overscroll-contain px-1 pb-3"
 				>
-					<Sidebar.Menu class="gap-0">
+					<Sidebar.Menu class="gap-0.5">
 						{#each isCookbook ? cookbookItems : components as item (item.href)}
 							{@render navLink(item)}
 						{/each}
