@@ -13,7 +13,6 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes("node_modules") ? undefined : true,
 			},
 			adapter: adapter(),
-			alias: { $markdown: "src/lib/components/docs/markdown" },
 		}),
 	],
 });

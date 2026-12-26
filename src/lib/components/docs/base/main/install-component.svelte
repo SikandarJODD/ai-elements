@@ -19,7 +19,7 @@
 	import { cn } from "#lib/utils.ts";
 	import * as Tabs from "#lib/components/ui/tabs/index.ts";
 	import type { CodeBlock } from "#lib/types/code.ts";
-	import { Steps, Step } from "$markdown";
+	import { Steps, Step } from "#lib/components/docs/markdown/index.ts";
 	import { MultipleSelectFiles, SingleFile } from "#lib/components/ui/code/index.ts";
 	import { PMCommand } from "#lib/components/ui/pm-command/index.ts";
 	import { PersistedState } from "runed";

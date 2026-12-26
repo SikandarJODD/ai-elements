@@ -4,7 +4,7 @@
 	import { UseToc } from "#lib/hooks/use-toc.svelte.ts";
 	// import AiElementsPrevNext from "#lib/components/ai-elements/ai-elements-prev-next.svelte";
 	import { PMCommand } from "#lib/components/ui/pm-command/index.ts";
-	import { CodeSpan, SubHeading } from "$markdown";
+	import { CodeSpan, SubHeading } from "#lib/components/docs/markdown/index.ts";
 	import { SingleFile } from "#lib/components/ui/code/index.ts";
 
 	let toc = new UseToc();
