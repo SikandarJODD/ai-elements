@@ -1,3 +1,4 @@
+import { svelteDevtools } from "@sveltejs/vite-devtools-svelte";
 import adapter from "@sveltejs/adapter-vercel";
 import tailwindcss from "@tailwindcss/vite";
 import { sveltekit } from "@sveltejs/kit/vite";
@@ -5,6 +6,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
 	plugins: [
+		svelteDevtools(),
 		tailwindcss(),
 		sveltekit({
 			compilerOptions: {
@@ -15,4 +17,5 @@ export default defineConfig({
 			adapter: adapter(),
 		}),
 	],
+	devtools: { apply: "serve", clientAuth: true },
 });

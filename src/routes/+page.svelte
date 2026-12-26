@@ -63,12 +63,12 @@
 			<div class="mx-auto max-w-5xl px-6 md:px-6">
 				<div class="sm:mx-auto lg:mt-0 lg:mr-auto">
 					<h1
-						class="mt-8 max-w-2xl font-geist-pixel-circle dark:font-geist-pixel-grid text-5xl font-medium text-balance md:text-6xl lg:mt-16"
+						class="font-geist-pixel-circle dark:font-geist-pixel-grid mt-8 max-w-2xl text-5xl font-medium text-balance md:text-6xl lg:mt-16"
 					>
 						Svelte AI Elements
 					</h1>
 					<p
-						class="text-muted-foreground font-geist-pixel-circle dark:font-geist-pixel-grid mt-8 pl-1 max-w-3xl text-lg text-pretty"
+						class="text-muted-foreground font-geist-pixel-circle dark:font-geist-pixel-grid mt-8 max-w-3xl pl-1 text-lg text-pretty"
 					>
 						High-quality, customizable core building blocks for Svelte AI apps.
 						<br /> It provides pre-built components like conversations, messages, prompt input,

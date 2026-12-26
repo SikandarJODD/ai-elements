@@ -23,11 +23,11 @@ Attachments stay separate from the message body. Render them with \`MessageAttac
 	];
 </script>
 
-<div class="flex w-2xl mx-auto flex-col gap-4">
+<div class="mx-auto flex w-2xl flex-col gap-4">
 	<Message.Root from="user">
-		<Message.Content
-			>Give me three short ways to introduce the component in docs.</Message.Content
-		>
+		<Message.Content>
+			Give me three short ways to introduce the component in docs.
+		</Message.Content>
 	</Message.Root>
 
 	<Message.Root from="assistant">

@@ -40,8 +40,12 @@
 
 {#each { length: maxFillers } as _, i}
 	{const neededSm = $derived((smColumns - (totalItems % smColumns)) % smColumns)}
-	{const neededMd = $derived((actualMdColumns - (totalItems % actualMdColumns)) % actualMdColumns)}
-	{const neededLg = $derived((actualLgColumns - (totalItems % actualLgColumns)) % actualLgColumns)}
+	{const neededMd = $derived(
+		(actualMdColumns - (totalItems % actualMdColumns)) % actualMdColumns
+	)}
+	{const neededLg = $derived(
+		(actualLgColumns - (totalItems % actualLgColumns)) % actualLgColumns
+	)}
 	{const showSm = $derived(i < neededSm ? "sm:block" : "sm:hidden")}
 	{const showMd = $derived(i < neededMd ? "md:block" : "md:hidden")}
 	{const showLg = $derived(i < neededLg ? "lg:block" : "lg:hidden")}

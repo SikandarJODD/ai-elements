@@ -144,7 +144,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="demo" class="mb-6 text-2xl font-semibold">Demo</H2>
-		<Paragraph class="mb-4 mt-0 text-sm">
+		<Paragraph class="mt-0 mb-4 text-sm">
 			Try a multi-turn conversation. Say your name, then ask "What's my name?" - the AI
 			remembers!
 		</Paragraph>
@@ -153,7 +153,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="server-endpoint" class="mb-6 text-2xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The server accepts a <CodeChip>messages</CodeChip> array containing the full conversation
 			history. Using <CodeChip>ModelMessage[]</CodeChip> type ensures proper structure.
 		</Paragraph>
@@ -169,7 +169,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="client-component" class="mb-6 text-2xl font-semibold">Client Component</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The client maintains local message state and sends the complete history with each
 			request. This lets the AI maintain context across turns.
 		</Paragraph>
@@ -187,21 +187,21 @@ export const POST: RequestHandler = async ({ request }) => {
 		<H2 id="key-concepts" class="mb-6 text-2xl font-semibold">Key Concepts</H2>
 		<div class="space-y-4">
 			<div>
-				<H3 id="model-message-type" class="mb-1 mt-0 font-medium">ModelMessage Type</H3>
+				<H3 id="model-message-type" class="mt-0 mb-1 font-medium">ModelMessage Type</H3>
 				<Paragraph class="mt-0 text-sm">
 					Each message has a <CodeChip>role</CodeChip> (user/assistant/system) and
 					<CodeChip>content</CodeChip>. This structure enables multi-turn conversations.
 				</Paragraph>
 			</div>
 			<div>
-				<H3 id="system-message" class="mb-1 mt-0 font-medium">System Message</H3>
+				<H3 id="system-message" class="mt-0 mb-1 font-medium">System Message</H3>
 				<Paragraph class="mt-0 text-sm">
 					Use the <CodeChip>system</CodeChip> parameter to set persistent instructions. This
 					shapes the AI's personality and response style.
 				</Paragraph>
 			</div>
 			<div>
-				<H3 id="conversation-history" class="mb-1 mt-0 font-medium">
+				<H3 id="conversation-history" class="mt-0 mb-1 font-medium">
 					Conversation History
 				</H3>
 				<Paragraph class="mt-0 text-sm">

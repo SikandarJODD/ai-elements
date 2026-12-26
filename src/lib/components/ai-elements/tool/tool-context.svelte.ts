@@ -3,10 +3,7 @@ import { watch } from "runed";
 
 export type ToolUIPartType = string;
 export type ToolUIPartState =
-	| "input-streaming"
-	| "input-available"
-	| "output-available"
-	| "output-error";
+	"input-streaming" | "input-available" | "output-available" | "output-error";
 
 export type ToolSchema = {
 	type: ToolUIPartType;

@@ -242,13 +242,13 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="demo" class="mb-6 text-3xl font-semibold">Demo</H2>
-		<Paragraph class="mb-4 mt-0 text-sm">Ask about weather to see the visual card!</Paragraph>
+		<Paragraph class="mt-0 mb-4 text-sm">Ask about weather to see the visual card!</Paragraph>
 		<Demo />
 	</section>
 
 	<section class="mb-16">
 		<H2 id="define-tools" class="mb-6 text-3xl font-semibold">Define Tools</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Create tools using <CodeChip>tool()</CodeChip> from AI SDK. Server-side tools have an
 			<CodeChip>execute</CodeChip> function, while client-side tools only define schemas - the client
 			handles the execution.
@@ -264,7 +264,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-16">
 		<H2 id="server-endpoint" class="mb-6 text-3xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Import tools and pass them to <CodeChip>streamText</CodeChip>. Export types for
 			client-side type safety using <CodeChip>InferUITools</CodeChip>.
 		</Paragraph>
@@ -279,7 +279,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-10">
 		<H2 id="client-component" class="mb-6 text-3xl font-semibold">Client Component</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Use <CodeChip>onToolCall</CodeChip> to handle client-side tools, and render different UI for
 			each tool type based on <CodeChip>part.type</CodeChip> and
 			<CodeChip>part.state</CodeChip>.

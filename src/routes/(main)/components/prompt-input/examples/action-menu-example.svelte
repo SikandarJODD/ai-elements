@@ -43,8 +43,8 @@
 				{#if mode === "create-image"}
 					<Button size="sm" variant="outline" class="rounded-full font-normal">
 						<Image strokeWidth={1.4} />
-						Image</Button
-					>
+						Image
+					</Button>
 				{:else if mode === "thinking"}
 					<Button size="sm" variant="outline" class="rounded-full font-normal">
 						<Lightbulb strokeWidth={1.4} />

@@ -68,9 +68,9 @@
 					>
 						<div class="flex items-center justify-between">
 							<span class="font-medium">{notification.name}</span>
-							<span class="text-muted-foreground text-xs"
-								>{notification.minutesAgo}m ago</span
-							>
+							<span class="text-muted-foreground text-xs">
+								{notification.minutesAgo}m ago
+							</span>
 						</div>
 						<p class="text-muted-foreground mt-1 text-sm">{notification.message}</p>
 					</div>

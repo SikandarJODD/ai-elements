@@ -20,7 +20,7 @@
 
 <div class="w-full">
 	<div class="overflow-hidden rounded-lg border">
-		<div class="flex items-center justify-between border-b border-border/70 py-1 pr-1 pl-4">
+		<div class="border-border/70 flex items-center justify-between border-b py-1 pr-1 pl-4">
 			<div class="flex items-center gap-1.5">
 				{#if code.lang === "svelte"}
 					<Svelte />
@@ -35,7 +35,7 @@
 				{:else}
 					<Svelte />
 				{/if}
-				<span class="font-mono text-sm text-primary">{code.name}</span>
+				<span class="text-primary font-mono text-sm">{code.name}</span>
 			</div>
 			<div class="flex items-center gap-1">
 				{#if code.isExpand}
@@ -54,7 +54,7 @@
 			<Code.Overflow bind:collapsed={isExpanded}>
 				<Code.Root
 					lang={code.lang || "svelte"}
-					class="w-full rounded-none border-none bg-secondary"
+					class="bg-secondary w-full rounded-none border-none"
 					code={code.code}
 					highlight={code.highlight}
 					hideLines={code.hideLines ?? false}
@@ -65,7 +65,7 @@
 		{:else}
 			<Code.Root
 				lang={code.lang || "svelte"}
-				class="w-full rounded-none border-none bg-background"
+				class="bg-background w-full rounded-none border-none"
 				code={code.code}
 				highlight={code.highlight}
 				hideLines={code.hideLines ?? false}

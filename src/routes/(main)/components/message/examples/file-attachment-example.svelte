@@ -8,7 +8,7 @@
 	} from "#lib/components/ai-elements/message/index.ts";
 </script>
 
-<div class="flex w-2xl mx-auto flex-col gap-4">
+<div class="mx-auto flex w-2xl flex-col gap-4">
 	<Message from="user" class="w-full">
 		<MessageAttachments class="mb-2">
 			<MessageAttachment

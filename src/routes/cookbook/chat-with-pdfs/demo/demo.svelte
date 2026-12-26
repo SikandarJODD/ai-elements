@@ -88,8 +88,10 @@
 				Get your API key from <a
 					href="https://openrouter.ai/keys"
 					target="_blank"
-					class="text-primary underline">openrouter.ai/keys</a
+					class="text-primary underline"
 				>
+					openrouter.ai/keys
+				</a>
 			</p>
 		{/if}
 
@@ -126,9 +128,9 @@
 			<div class="space-y-3">
 				{#each chat.messages as message}
 					<div class="text-sm">
-						<span class="font-medium"
-							>{message.role === "user" ? "User" : "Assistant"}:</span
-						>
+						<span class="font-medium">
+							{message.role === "user" ? "User" : "Assistant"}:
+						</span>
 						{#each message.parts as part}
 							{#if part.type === "text"}
 								<span class="whitespace-pre-wrap">{part.text}</span>

@@ -64,7 +64,7 @@
 	<Tabs.Root value={activeTab} onValueChange={updateActiveTab}>
 		<MotionConfig transition={{ type: "tween", bounce: 0, duration: 0.8 }}>
 			<Tabs.List
-				class="relative h-auto gap-1 rounded-none bg-transparent px-0 text-foreground"
+				class="text-foreground relative h-auto gap-1 rounded-none bg-transparent px-0"
 			>
 				<layout.div>
 					<Tabs.Trigger
@@ -74,7 +74,7 @@
 						CLI
 						{#if activeTab === "cli"}
 							<layout.span
-								class="absolute inset-0 -z-10 rounded-md bg-neutral-200/50 dark:bg-primary/10"
+								class="dark:bg-primary/10 absolute inset-0 -z-10 rounded-md bg-neutral-200/50"
 								layoutId="install-tab-highlight"
 								transition={{ duration: 0.2, type: "tween" }}
 							></layout.span>
@@ -90,7 +90,7 @@
 						Manual
 						{#if activeTab === "manual"}
 							<layout.span
-								class="absolute inset-0 -z-10 rounded-md bg-neutral-200/50 dark:bg-primary/10"
+								class="dark:bg-primary/10 absolute inset-0 -z-10 rounded-md bg-neutral-200/50"
 								layoutId="install-tab-highlight"
 								transition={{ duration: 0.2, type: "tween" }}
 							></layout.span>
@@ -168,7 +168,7 @@
 							<div class="flex w-full">
 								<Code.Root
 									lang="bash"
-									class="w-full text-muted-foreground!"
+									class="text-muted-foreground! w-full"
 									variant="secondary"
 									hideLines
 									code={folderStructure}
@@ -204,9 +204,10 @@
 					<Step title="Add Tailwind CSS">
 						<p class="mb-4">
 							Add the following to your <code
-								class="rounded bg-muted px-1.5 py-0.5 text-sm"
-								>routes/layout.css</code
-							> file:
+								class="bg-muted rounded px-1.5 py-0.5 text-sm"
+							>
+								routes/layout.css
+							</code> file:
 						</p>
 						<SingleFile code={tailwindConfig.code} />
 					</Step>

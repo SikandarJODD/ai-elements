@@ -19,10 +19,10 @@
 	{#if title}
 		<div class={cn("mb-0 flex h-8 items-center", titleBaseClass)}>
 			<div
-				class="absolute -left-3.5 rounded-full border-y-4 border-white dark:border-background"
+				class="dark:border-background absolute -left-3.5 rounded-full border-y-4 border-white"
 			>
 				<span
-					class="flex size-7 items-center justify-center rounded-full bg-muted font-mono text-xs font-medium text-foreground [counter-increment:step] before:content-[counter(step)] dark:bg-card"
+					class="bg-muted text-foreground dark:bg-card flex size-7 items-center justify-center rounded-full font-mono text-xs font-medium [counter-increment:step] before:content-[counter(step)]"
 				></span>
 			</div>
 			<h3 class="text-base leading-none font-medium">
@@ -30,13 +30,13 @@
 			</h3>
 		</div>
 	{:else}
-		<div class="absolute -left-4.5 rounded-full border-2 border-white dark:border-background">
+		<div class="dark:border-background absolute -left-4.5 rounded-full border-2 border-white">
 			<span
-				class="flex size-7 items-center justify-center rounded-full bg-muted font-mono text-xs font-medium text-foreground [counter-increment:step] before:content-[counter(step)] dark:bg-card"
+				class="bg-muted text-foreground dark:bg-card flex size-7 items-center justify-center rounded-full font-mono text-xs font-medium [counter-increment:step] before:content-[counter(step)]"
 			></span>
 		</div>
 	{/if}
-	<div class="text-base leading-relaxed text-foreground/70">
+	<div class="text-foreground/70 text-base leading-relaxed">
 		{@render children?.()}
 	</div>
 </div>

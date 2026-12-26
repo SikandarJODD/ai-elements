@@ -90,17 +90,18 @@
 			<div class="space-y-3">
 				{#each chat.messages as message}
 					<div class="text-sm">
-						<span class="font-medium"
-							>{message.role === "user" ? "User" : "Assistant"}:</span
-						>
+						<span class="font-medium">
+							{message.role === "user" ? "User" : "Assistant"}:
+						</span>
 						{#each message.parts as part}
 							{#if part.type === "text"}
 								<span>{part.text}</span>
 							{:else if part.type === "tool-askForConfirmation"}
 								<div class="my-2 flex gap-2">
 									{#if part.state === "output-available"}
-										<span class="font-medium text-green-600">{part.output}</span
-										>
+										<span class="font-medium text-green-600">
+											{part.output}
+										</span>
 									{:else}
 										<Button
 											size="sm"
@@ -109,8 +110,10 @@
 													tool: "askForConfirmation",
 													toolCallId: part.toolCallId,
 													output: "Confirmed",
-												})}>Yes</Button
+												})}
 										>
+											Yes
+										</Button>
 										<Button
 											size="sm"
 											variant="destructive"
@@ -119,8 +122,10 @@
 													tool: "askForConfirmation",
 													toolCallId: part.toolCallId,
 													output: "Denied",
-												})}>No</Button
+												})}
 										>
+											No
+										</Button>
 									{/if}
 								</div>
 							{:else if part.type === "tool-getWeatherInformation" && part.state === "output-available"}

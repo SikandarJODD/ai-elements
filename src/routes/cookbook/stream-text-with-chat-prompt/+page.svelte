@@ -142,7 +142,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="demo" class="mb-6 text-2xl font-semibold">Demo</H2>
-		<Paragraph class="mb-4 mt-0 text-sm">
+		<Paragraph class="mt-0 mb-4 text-sm">
 			Watch the text stream in real-time. Try asking follow-up questions - the AI remembers
 			context!
 		</Paragraph>
@@ -151,7 +151,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="server-endpoint" class="mb-6 text-2xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The key is <CodeChip>convertToModelMessages()</CodeChip> which transforms client messages
 			to the format expected by <CodeChip>streamText</CodeChip>.
 		</Paragraph>
@@ -167,7 +167,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="client-component" class="mb-6 text-2xl font-semibold">Client Component</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The <CodeChip>Chat</CodeChip> class handles message management, streaming state, and reactive
 			updates. Just call <CodeChip>sendMessage()</CodeChip>!
 		</Paragraph>
@@ -185,7 +185,7 @@ export const POST: RequestHandler = async ({ request }) => {
 		<H2 id="key-concepts" class="mb-6 text-2xl font-semibold">Key Concepts</H2>
 		<div class="space-y-4">
 			<div>
-				<H3 id="convert-to-model-messages" class="mb-1 mt-0 font-medium">
+				<H3 id="convert-to-model-messages" class="mt-0 mb-1 font-medium">
 					convertToModelMessages()
 				</H3>
 				<Paragraph class="mt-0 text-sm">
@@ -195,7 +195,7 @@ export const POST: RequestHandler = async ({ request }) => {
 				</Paragraph>
 			</div>
 			<div>
-				<H3 id="to-ui-message-stream-response" class="mb-1 mt-0 font-medium">
+				<H3 id="to-ui-message-stream-response" class="mt-0 mb-1 font-medium">
 					toUIMessageStreamResponse()
 				</H3>
 				<Paragraph class="mt-0 text-sm">
@@ -204,7 +204,7 @@ export const POST: RequestHandler = async ({ request }) => {
 				</Paragraph>
 			</div>
 			<div>
-				<H3 id="chat-status" class="mb-1 mt-0 font-medium">chat.status</H3>
+				<H3 id="chat-status" class="mt-0 mb-1 font-medium">chat.status</H3>
 				<Paragraph class="mt-0 text-sm">
 					Track streaming state: <CodeChip>"idle"</CodeChip>,
 					<CodeChip>"streaming"</CodeChip>, or <CodeChip>"error"</CodeChip>. Use it to

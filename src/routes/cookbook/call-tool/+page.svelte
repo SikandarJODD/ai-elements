@@ -106,9 +106,9 @@ export const POST = async ({ request }) => {
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="call-tool" class="text-3xl font-semibold tracking-tight sm:text-4xl"
-				>Call Tool</H1
-			>
+			<H1 id="call-tool" class="text-3xl font-semibold tracking-tight sm:text-4xl">
+				Call Tool
+			</H1>
 
 			<CopyPageDropdown class="shrink-0" componentName="Call Tool" {llmsTxtUrl} />
 		</div>
@@ -136,13 +136,13 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="demo" class="mb-6 text-3xl font-semibold">Demo</H2>
-		<Paragraph class="mb-4 mt-0 text-sm">Try asking about weather in any city!</Paragraph>
+		<Paragraph class="mt-0 mb-4 text-sm">Try asking about weather in any city!</Paragraph>
 		<Demo />
 	</section>
 
 	<section class="mb-16">
 		<H2 id="define-a-tool" class="mb-6 text-3xl font-semibold">Define a Tool</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Tools have three parts: a <CodeChip>description</CodeChip> (helps AI understand when to use
 			it), an <CodeChip>inputSchema</CodeChip> (validates parameters), and an
 			<CodeChip>execute</CodeChip> function (runs when called).
@@ -158,7 +158,7 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-16">
 		<H2 id="server-endpoint" class="mb-6 text-3xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Pass tools to <CodeChip>streamText</CodeChip>. The
 			<CodeChip>stopWhen: stepCountIs(5)</CodeChip> prevents infinite tool loops.
 		</Paragraph>
@@ -173,7 +173,7 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-10">
 		<H2 id="client-component" class="mb-6 text-3xl font-semibold">Client Component</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Check <CodeChip>part.type === "tool-invocation"</CodeChip> to display tool calls and their
 			results in your UI.
 		</Paragraph>

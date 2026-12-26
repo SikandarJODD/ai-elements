@@ -66,9 +66,9 @@ export const POST: RequestHandler = async ({ request }) => {
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="generate-object" class="text-3xl font-semibold tracking-tight sm:text-4xl"
-				>Generate Object</H1
-			>
+			<H1 id="generate-object" class="text-3xl font-semibold tracking-tight sm:text-4xl">
+				Generate Object
+			</H1>
 
 			<CopyPageDropdown class="shrink-0" componentName="Generate Object" {llmsTxtUrl} />
 		</div>
@@ -95,7 +95,7 @@ export const POST: RequestHandler = async ({ request }) => {
 		<H2 id="define-your-schema" class="mb-3 text-3xl font-semibold">
 			Step 1: Define Your Schema
 		</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Start by defining a Zod schema. The <CodeChip>.describe()</CodeChip> method helps the AI understand
 			what each field should contain.
 		</Paragraph>
@@ -112,7 +112,7 @@ export const POST: RequestHandler = async ({ request }) => {
 		<H2 id="create-api-endpoint" class="mb-3 text-3xl font-semibold">
 			Step 2: Create API Endpoint
 		</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The api uses <CodeChip>generateText</CodeChip> with <CodeChip>Output.object()</CodeChip> to
 			ensure the response adheres to our Zod schema. This allows us to receive fully typed data
 			on the client.
@@ -134,7 +134,7 @@ export const POST: RequestHandler = async ({ request }) => {
 		<H2 id="create-notification-component" class="mb-3 text-3xl font-semibold">
 			Step 3: Create Notification Component
 		</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Let's build a simple Svelte component to display the generated notifications. This
 			component will receive the structured data from our API.
 		</Paragraph>

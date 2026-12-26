@@ -198,8 +198,10 @@ export const POST: RequestHandler = async ({ request }) => {
 						href="https://ai-sdk.dev/docs/getting-started/svelte#wire-up-the-ui"
 						class="text-primary underline underline-offset-2"
 						target="_blank"
-						rel="noopener">official Vercel AI SDK Svelte documentation</a
-					>.
+						rel="noopener"
+					>
+						official Vercel AI SDK Svelte documentation
+					</a>.
 				</p>
 			</section>
 			<!-- <AiElementsPrevNext currentSlug="svelte-5-ai-sdk-integration" /> -->

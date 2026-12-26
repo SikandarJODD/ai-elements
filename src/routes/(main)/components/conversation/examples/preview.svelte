@@ -141,7 +141,7 @@
 	});
 </script>
 
-<Conversation.Root class="h-full w-2xl mx-auto">
+<Conversation.Root class="mx-auto h-full w-2xl">
 	<Conversation.Content class="gap-4">
 		{#if visibleMessages.length === 0}
 			<Conversation.EmptyState

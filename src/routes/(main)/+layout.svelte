@@ -32,7 +32,7 @@
 <Sidebar.Provider>
 	<AppSidebar />
 	<div
-		class="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-8 w-full xl:grid-cols-8 gap-x-8 px-4 py-6 sm:px-6 lg:gap-x-10 lg:pr-4 lg:pl-6 xl:pl-10"
+		class="grid w-full grid-cols-1 gap-x-8 px-4 py-6 sm:px-6 md:grid-cols-6 lg:grid-cols-8 lg:gap-x-10 lg:pr-4 lg:pl-6 xl:grid-cols-8 xl:pl-10"
 	>
 		<main class="min-w-full md:col-span-6 lg:col-span-6 xl:col-span-6" bind:this={toc.ref}>
 			<!-- Main area -->
@@ -42,7 +42,7 @@
 			<DocsNavigation previous={navigation.previous} next={navigation.next} />
 		</main>
 
-		<aside class="hidden w-full shrink-0 lg:block lg:col-span-2 xl:col-span-2">
+		<aside class="hidden w-full shrink-0 lg:col-span-2 lg:block xl:col-span-2">
 			<div class="sticky top-28">
 				<div class="flex h-[calc(100vh-10rem)] min-h-0 flex-col">
 					<div>

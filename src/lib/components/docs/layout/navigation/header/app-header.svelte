@@ -32,16 +32,16 @@
 
 <header
 	class={cn(
-		"sticky top-14 md:top-12 z-50 w-full border-b border-transparent",
+		"sticky top-14 z-50 w-full border-b border-transparent md:top-12",
 		scroll.scrolled &&
-			"border-border bg-background/95 backdrop-blur-sm supports-backdrop-filter:bg-background/50",
+			"border-border bg-background/95 supports-backdrop-filter:bg-background/50 backdrop-blur-sm",
 		isComponentorDocsPage &&
-			"border-border bg-background/95 backdrop-blur-sm supports-backdrop-filter:bg-background/50"
+			"border-border bg-background/95 supports-backdrop-filter:bg-background/50 backdrop-blur-sm"
 	)}
 >
 	<nav class="mx-auto flex h-14 w-full max-w-6xl items-center justify-between px-4">
 		<div class="flex items-center gap-5">
-			<a class="rounded-lg p-2 hover:bg-muted dark:hover:bg-muted/50" href="/">
+			<a class="hover:bg-muted dark:hover:bg-muted/50 rounded-lg p-2" href="/">
 				<Logo class="h-4" />
 			</a>
 			<DesktopNav />

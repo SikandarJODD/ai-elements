@@ -12,14 +12,14 @@
 	}
 </script>
 
-<div class="p-4 space-y-4">
-	<form onsubmit={handleSubmit} class="flex gap-2 max-w-md">
+<div class="space-y-4 p-4">
+	<form onsubmit={handleSubmit} class="flex max-w-md gap-2">
 		<input
 			bind:value={input}
-			class="flex-1 border px-4 py-2 rounded-full"
+			class="flex-1 rounded-full border px-4 py-2"
 			placeholder="Ask anything..."
 		/>
-		<button type="submit" class="bg-blue-500 text-white px-4 rounded-full"> Send </button>
+		<button type="submit" class="rounded-full bg-blue-500 px-4 text-white"> Send </button>
 	</form>
 
 	{#each chat.messages as message}

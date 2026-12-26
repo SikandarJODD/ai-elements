@@ -129,12 +129,13 @@ export const POST: RequestHandler = async ({ request }) => {
 		<Item.Root variant="muted" size="sm">
 			<Item.Content>
 				<Item.Title>Note</Item.Title>
-				<Item.Description
-					>Make sure to add your <span
+				<Item.Description>
+					Make sure to add your <span
 						class="rounded-sm bg-yellow-500/20 px-1 font-mono text-yellow-500"
-						>OPENROUTER_API_KEY</span
-					> to your .env file.</Item.Description
-				>
+					>
+						OPENROUTER_API_KEY
+					</span> to your .env file.
+				</Item.Description>
 			</Item.Content>
 			<Item.Actions>
 				<Button

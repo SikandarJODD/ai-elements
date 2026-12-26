@@ -199,9 +199,9 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="demo" class="mb-6 text-3xl font-semibold">Demo</H2>
-		<Paragraph class="mb-4 mt-0 text-sm"
-			>Watch the AI chain location -> weather calls!</Paragraph
-		>
+		<Paragraph class="mt-0 mb-4 text-sm">
+			Watch the AI chain location -> weather calls!
+		</Paragraph>
 		<Demo />
 	</section>
 
@@ -231,7 +231,7 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-16">
 		<H2 id="server-endpoint" class="mb-6 text-3xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Simply pass all tools to <CodeChip>streamText</CodeChip>. The AI handles the
 			orchestration.
 		</Paragraph>
@@ -246,7 +246,7 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-10">
 		<H2 id="client-component" class="mb-6 text-3xl font-semibold">Client Component</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The client uses the <CodeChip>Chat</CodeChip> class to send messages and render tool call
 			results as they stream in.
 		</Paragraph>

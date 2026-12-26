@@ -99,8 +99,8 @@
 			<PortalBackdrop />
 			<div
 				class={cn(
-					"size-full overflow-y-auto px-4 pb-28 pt-4",
-					"ease-out data-[slot=open]:animate-in data-[slot=open]:zoom-in-97"
+					"size-full overflow-y-auto px-4 pt-4 pb-28",
+					"data-[slot=open]:animate-in data-[slot=open]:zoom-in-97 ease-out"
 				)}
 				data-slot={open ? "open" : "closed"}
 				id="mobile-menu"
@@ -108,14 +108,14 @@
 				<div class="mx-auto flex w-full max-w-6xl flex-col gap-6">
 					{#each navSections as section (section.title)}
 						<section>
-							<h2 class="pb-2 text-sm font-semibold text-muted-foreground">
+							<h2 class="text-muted-foreground pb-2 text-sm font-semibold">
 								{section.title}
 							</h2>
 							<div class="flex flex-col">
 								{#each section.items as item (item.href)}
 									<a
 										class={cn(
-											"border-b py-2 text-sm text-foreground transition-colors last:border-b-0 active:text-foreground/70",
+											"text-foreground active:text-foreground/70 border-b py-2 text-sm transition-colors last:border-b-0",
 											isActive(item.href) && "font-medium"
 										)}
 										href={item.href}
@@ -129,7 +129,7 @@
 					{/each}
 				</div>
 
-				<div class="fixed bottom-4 right-4 z-10 flex items-center gap-2">
+				<div class="fixed right-4 bottom-4 z-10 flex items-center gap-2">
 					<Button
 						aria-label="Open X profile"
 						class="size-9 rounded-full shadow-md"

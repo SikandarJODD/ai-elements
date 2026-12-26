@@ -123,9 +123,9 @@ Keep responses concise (under 50 words).\`,
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="send-custom-body" class="text-3xl font-semibold tracking-tight sm:text-4xl"
-				>Send Custom Body</H1
-			>
+			<H1 id="send-custom-body" class="text-3xl font-semibold tracking-tight sm:text-4xl">
+				Send Custom Body
+			</H1>
 
 			<CopyPageDropdown class="shrink-0" componentName="Send Custom Body" {llmsTxtUrl} />
 		</div>
@@ -153,7 +153,7 @@ Keep responses concise (under 50 words).\`,
 
 	<section class="mb-12">
 		<H2 id="demo" class="mb-6 text-3xl font-semibold">Demo</H2>
-		<Paragraph class="mb-4 mt-0 text-sm">
+		<Paragraph class="mt-0 mb-4 text-sm">
 			Change the name and age, then send a message!
 		</Paragraph>
 		<Demo />
@@ -161,7 +161,7 @@ Keep responses concise (under 50 words).\`,
 
 	<section class="mb-16">
 		<H2 id="client-component" class="mb-6 text-3xl font-semibold">Client Component</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The <CodeChip>body</CodeChip> option accepts any object. The loading state shows a personalized
 			message with the user's name and age while the AI curates a response.
 		</Paragraph>
@@ -177,7 +177,7 @@ Keep responses concise (under 50 words).\`,
 
 	<section class="mb-10">
 		<H2 id="server-endpoint" class="mb-6 text-3xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Destructure your custom fields from the request body. Use them to personalize the system
 			prompt or for any server-side logic.
 		</Paragraph>

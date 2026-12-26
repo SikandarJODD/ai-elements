@@ -98,9 +98,9 @@ export const POST: RequestHandler = async ({ request }) => {
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="getting-started" class="text-3xl font-semibold tracking-tight sm:text-4xl"
-				>Getting Started</H1
-			>
+			<H1 id="getting-started" class="text-3xl font-semibold tracking-tight sm:text-4xl">
+				Getting Started
+			</H1>
 
 			<CopyPageDropdown class="shrink-0" componentName="Getting Started" {llmsTxtUrl} />
 		</div>
@@ -260,7 +260,7 @@ export const POST: RequestHandler = async ({ request }) => {
 		<Paragraph class="mb-6">
 			This is the simple chat app you will have at the end of this setup.
 		</Paragraph>
-		<div class="overflow-hidden rounded-lg border p-3 min-h-80 mb-4">
+		<div class="mb-4 min-h-80 overflow-hidden rounded-lg border p-3">
 			<Demo />
 		</div>
 		<Paragraph class="mb-6">

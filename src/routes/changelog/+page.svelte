@@ -45,7 +45,7 @@
 <div
 	class="absolute inset-0 -z-10 size-full [background:radial-gradient(125%_125%_at_50%_100%,transparent_0%,var(--color-background)_75%)]"
 ></div>
-<section class="font-figtree min-h-[calc(100vh-4rem)] px-4 py-12 sm:py-16 relative">
+<section class="font-figtree relative min-h-[calc(100vh-4rem)] px-4 py-12 sm:py-16">
 	<div class="mx-auto w-full max-w-2xl">
 		<header class="mb-10">
 			<p

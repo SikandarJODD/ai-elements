@@ -46,9 +46,9 @@ export const POST: RequestHandler = async ({ request }) => {
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="stream-text" class="text-3xl font-semibold tracking-tight sm:text-4xl"
-				>Stream Text</H1
-			>
+			<H1 id="stream-text" class="text-3xl font-semibold tracking-tight sm:text-4xl">
+				Stream Text
+			</H1>
 
 			<CopyPageDropdown class="shrink-0" componentName="Stream Text" {llmsTxtUrl} />
 		</div>
@@ -82,7 +82,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="create-prompt-ui" class="mb-2 text-2xl font-semibold">Step 1: Create Prompt UI</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Start by creating a simple chat interface with an input field and a submit button.
 		</Paragraph>
 		<SingleFile
@@ -103,7 +103,7 @@ export const POST: RequestHandler = async ({ request }) => {
 		<H2 id="create-api-endpoint" class="mb-6 text-2xl font-semibold">
 			Step 2: Create API Endpoint
 		</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The server endpoint uses <CodeChip>streamText</CodeChip> to generate responses and
 			<CodeChip>toUIMessageStreamResponse()</CodeChip> to stream them back to the client in a format
 			the Chat class can consume.

@@ -71,8 +71,9 @@
 						<h5 class="text-sm font-medium">OpenRouter API Key</h5>
 						<span
 							class="rounded-full bg-green-500/15 px-2 py-0.5 text-[10px] font-medium text-green-600 dark:text-green-400"
-							>free</span
 						>
+							free
+						</span>
 					</div>
 					<p class="text-muted-foreground text-xs">
 						Used for text generation & streaming

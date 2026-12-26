@@ -140,7 +140,7 @@ are examples of real-world Svelte ecosystems.
 `;
 </script>
 
-<div class="flex w-full flex-col gap-4 max-w-2xl mx-auto">
+<div class="mx-auto flex w-full max-w-2xl flex-col gap-4">
 	<Message from="user">
 		<MessageContent>What is Svelte? provide some examples</MessageContent>
 	</Message>

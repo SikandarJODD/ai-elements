@@ -114,9 +114,9 @@
 										.trim();
 									return text || "(queued message)";
 								})}
-								{const hasFiles = $derived(message.parts.some(
-									(p) => p.type === "file" && p.url
-								))}
+								{const hasFiles = $derived(
+									message.parts.some((p) => p.type === "file" && p.url)
+								)}
 
 								<Queue.Item>
 									<div class="flex items-center gap-2">
@@ -155,9 +155,9 @@
 														src={file.url}
 													/>
 												{:else}
-													<Queue.ItemFile
-														>{file.filename || "file"}</Queue.ItemFile
-													>
+													<Queue.ItemFile>
+														{file.filename || "file"}
+													</Queue.ItemFile>
 												{/if}
 											{/each}
 										</Queue.ItemAttachment>

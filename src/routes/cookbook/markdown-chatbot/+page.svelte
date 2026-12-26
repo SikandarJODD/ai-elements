@@ -93,9 +93,9 @@ Always format code with the correct language identifier.\`,
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="markdown-chatbot" class="text-3xl font-semibold tracking-tight sm:text-4xl"
-				>Markdown Chatbot</H1
-			>
+			<H1 id="markdown-chatbot" class="text-3xl font-semibold tracking-tight sm:text-4xl">
+				Markdown Chatbot
+			</H1>
 
 			<CopyPageDropdown class="shrink-0" componentName="Markdown Chatbot" {llmsTxtUrl} />
 		</div>
@@ -124,7 +124,7 @@ Always format code with the correct language identifier.\`,
 
 	<section class="mb-12">
 		<H2 id="demo" class="mb-6 text-2xl font-semibold">Demo</H2>
-		<Paragraph class="mb-4 mt-0 text-sm">
+		<Paragraph class="mt-0 mb-4 text-sm">
 			Ask for code examples to see syntax highlighting in action!
 		</Paragraph>
 		<Demo />
@@ -132,7 +132,7 @@ Always format code with the correct language identifier.\`,
 
 	<section class="mb-12">
 		<H2 id="server-endpoint" class="mb-6 text-2xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Guide the AI to use markdown formatting with a system prompt:
 		</Paragraph>
 		<SingleFile
@@ -149,7 +149,7 @@ Always format code with the correct language identifier.\`,
 		<H2 id="the-markdown-component" class="mb-6 text-2xl font-semibold">
 			The Markdown Component
 		</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			<CodeChip>streamdown-svelte</CodeChip> handles streaming markdown gracefully, rendering partial
 			content as it arrives:
 		</Paragraph>
@@ -165,7 +165,7 @@ Always format code with the correct language identifier.\`,
 
 	<section class="mb-12">
 		<H2 id="rendering-messages" class="mb-6 text-2xl font-semibold">Rendering Messages</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Render user messages as plain text and assistant messages as markdown:
 		</Paragraph>
 		<SingleFile

@@ -181,7 +181,7 @@
 							<div class="text-sm font-medium">
 								{nav.prev?.name}
 							</div>
-							<div class="flex items-center gap-2 text-xs text-background/80">
+							<div class="text-background/80 flex items-center gap-2 text-xs">
 								<span>Press</span>
 								<Kbd.Root>&larr;</Kbd.Root>
 							</div>
@@ -220,7 +220,7 @@
 							<div class="text-sm font-medium">
 								{nav.next?.name}
 							</div>
-							<div class="flex items-center gap-2 text-xs text-background/80">
+							<div class="text-background/80 flex items-center gap-2 text-xs">
 								<span>Press</span>
 								<Kbd.Root>&rarr;</Kbd.Root>
 							</div>

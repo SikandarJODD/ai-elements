@@ -154,9 +154,9 @@ export const POST = async ({ request }) => {
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="chat-with-pdfs" class="text-3xl font-semibold tracking-tight sm:text-4xl"
-				>Chat with PDFs</H1
-			>
+			<H1 id="chat-with-pdfs" class="text-3xl font-semibold tracking-tight sm:text-4xl">
+				Chat with PDFs
+			</H1>
 
 			<CopyPageDropdown class="shrink-0" componentName="Chat with PDFs" {llmsTxtUrl} />
 		</div>
@@ -175,7 +175,7 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-12">
 		<H2 id="demo" class="mb-6 text-3xl font-semibold">Demo</H2>
-		<Paragraph class="mb-4 mt-0 text-sm">Upload a PDF and ask questions about it!</Paragraph>
+		<Paragraph class="mt-0 mb-4 text-sm">Upload a PDF and ask questions about it!</Paragraph>
 		<Demo />
 	</section>
 
@@ -183,7 +183,7 @@ export const POST = async ({ request }) => {
 		<H2 id="convert-files-to-data-urls" class="mb-6 text-3xl font-semibold">
 			Convert Files to Data URLs
 		</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			The <CodeChip>FileReader</CodeChip> API converts uploaded files into base64 data URLs that
 			can be sent to the AI model.
 		</Paragraph>
@@ -198,7 +198,7 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-16">
 		<H2 id="client-component" class="mb-6 text-3xl font-semibold">Client Component</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Send both text and file parts in a single message. The <CodeChip>parts</CodeChip> array can
 			contain multiple content types.
 		</Paragraph>
@@ -213,7 +213,7 @@ export const POST = async ({ request }) => {
 
 	<section class="mb-10">
 		<H2 id="server-endpoint" class="mb-6 text-3xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Uses a model that supports document understanding. The
 			<CodeChip>convertToModelMessages</CodeChip> handles the multi-part format.
 		</Paragraph>

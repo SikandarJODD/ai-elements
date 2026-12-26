@@ -89,19 +89,19 @@
 					class="text-muted-foreground mb-6 list-disc space-y-2 pl-6 text-sm sm:text-base"
 				>
 					<li>
-						Which template? → <span class="text-primary font-medium"
-							>SvelteKit minimal</span
-						>
+						Which template? → <span class="text-primary font-medium">
+							SvelteKit minimal
+						</span>
 					</li>
 					<li>
-						Add type checking? → <span class="text-primary font-medium"
-							>Yes, using TypeScript</span
-						>
+						Add type checking? → <span class="text-primary font-medium">
+							Yes, using TypeScript
+						</span>
 					</li>
 					<li>
-						Add additional options? → <span class="text-primary font-medium"
-							>Add Tailwind CSS</span
-						>
+						Add additional options? → <span class="text-primary font-medium">
+							Add Tailwind CSS
+						</span>
 					</li>
 				</ul>
 			</section>
@@ -145,8 +145,10 @@ Configure the import alias for ui: › <span class="text-primary">$lib/component
 						href="https://openrouter.ai/keys"
 						class="text-blue-500 underline underline-offset-2"
 						target="_blank"
-						rel="noopener noreferrer">Generate API Key</a
+						rel="noopener noreferrer"
 					>
+						Generate API Key
+					</a>
 				</p>
 
 				<div class="mb-6 space-y-4">

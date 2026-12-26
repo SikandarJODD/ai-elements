@@ -46,7 +46,7 @@
 
 <article class="mx-auto">
 	<header class="mb-12">
-		<div class="mb-6 flex flex-col md:flex-row items-start justify-between gap-4">
+		<div class="mb-6 flex flex-col items-start justify-between gap-4 md:flex-row">
 			<div class="space-y-4">
 				<!-- <div class="flex flex-wrap items-center gap-2">
 					<Badge variant="secondary">Docs</Badge>

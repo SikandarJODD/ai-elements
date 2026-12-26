@@ -60,12 +60,14 @@
 					{/if}
 					<span
 						class={[
-							"transition-all font-mono tracking-tight duration-200",
+							"font-mono tracking-tight transition-all duration-200",
 							selectedIndex === index
 								? "text-black! dark:text-white!"
 								: "text-muted-foreground",
-						]}>{item?.name || "Svelte"}</span
+						]}
 					>
+						{item?.name || "Svelte"}
+					</span>
 				</Button>
 			{/each}
 		</div>

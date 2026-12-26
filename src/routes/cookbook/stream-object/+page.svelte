@@ -130,9 +130,9 @@ export const POST: RequestHandler = async ({ request }) => {
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="stream-object" class="text-3xl font-semibold tracking-tight sm:text-4xl"
-				>Stream Object</H1
-			>
+			<H1 id="stream-object" class="text-3xl font-semibold tracking-tight sm:text-4xl">
+				Stream Object
+			</H1>
 
 			<CopyPageDropdown class="shrink-0" componentName="Stream Object" {llmsTxtUrl} />
 		</div>
@@ -165,7 +165,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-16">
 		<H2 id="server-endpoint" class="mb-6 text-3xl font-semibold">Server Endpoint</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Use <CodeChip>streamObject</CodeChip> instead of <CodeChip>generateObject</CodeChip>.
 			The key difference is <CodeChip>toTextStreamResponse()</CodeChip> which streams chunks to
 			the client.
@@ -181,7 +181,7 @@ export const POST: RequestHandler = async ({ request }) => {
 
 	<section class="mb-10">
 		<H2 id="client-component" class="mb-6 text-3xl font-semibold">Client Component</H2>
-		<Paragraph class="mb-6 mt-0">
+		<Paragraph class="mt-0 mb-6">
 			Use the <CodeChip>ReadableStream</CodeChip> API to manually read chunks and parse partial
 			JSON as it arrives. This gives you full control over the streaming experience.
 		</Paragraph>

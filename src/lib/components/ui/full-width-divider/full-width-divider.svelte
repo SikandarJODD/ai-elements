@@ -21,7 +21,7 @@
 	data-contained={contained}
 	data-position={position}
 	class={cn(
-		"pointer-events-none absolute h-px bg-border",
+		"bg-border pointer-events-none absolute h-px",
 		// full-bleed (default)
 		"data-[contained=false]:left-1/2 data-[contained=false]:w-screen data-[contained=false]:-translate-x-1/2",
 		// contained
