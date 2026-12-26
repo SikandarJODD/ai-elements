@@ -303,7 +303,7 @@
 />
 <form
 	bind:this={formRef}
-	class={cn("bg-background w-full overflow-hidden rounded-xl border shadow-sm", className)}
+	class={cn("bg-background w-full overflow-hidden rounded-xl border", className)}
 	onsubmit={handleSubmit}
 	{...props}
 >

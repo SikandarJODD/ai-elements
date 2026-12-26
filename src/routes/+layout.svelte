@@ -8,6 +8,8 @@
 	import { fade, scale, slide } from "svelte/transition";
 	import { AppSidebar } from "#lib/components/docs/layout/all-sidebar/index.ts";
 	import * as Sidebar from "#lib/components/ui/sidebar/index.js";
+	import { Banner } from "#lib/components/docs/base/main/index.ts";
+	import { page } from "$app/state";
 	let { children } = $props();
 	let sidebarOpen = $state(true);
 
@@ -25,13 +27,18 @@
 <svelte:head>
 	<link rel="icon" href={favicon} />
 </svelte:head>
-
 <ModeWatcher defaultMode="dark" />
 <Toaster richColors position="bottom-center" />
 
 <Sidebar.Provider bind:open={sidebarOpen}>
 	<AppSidebar />
 	<Sidebar.Inset class="border">
+		{#if page.url.pathname === "/"}
+			<div class="p-2" out:slide|global={{ duration: 180 }} in:slide={{ duration: 200 }}>
+				<Banner />
+			</div>
+		{/if}
+
 		{#if !sidebarOpen}
 			<div
 				in:slide|global={{

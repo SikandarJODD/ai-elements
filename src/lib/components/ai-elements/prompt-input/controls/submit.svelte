@@ -2,9 +2,9 @@
 	import { cn } from "#lib/utils.ts";
 	import type { ChatStatus } from "../context/types.js";
 	import LoaderIcon from "@lucide/svelte/icons/loader";
-	import SendIcon from "@lucide/svelte/icons/send";
 	import SquareIcon from "@lucide/svelte/icons/square";
 	import XIcon from "@lucide/svelte/icons/x";
+	import ArrowUpIcon from "@lucide/svelte/icons/arrow-up";
 
 	import {
 		buttonVariants,
@@ -53,7 +53,7 @@
 			return XIcon;
 		}
 		// for ready status, show send icon
-		return SendIcon;
+		return ArrowUpIcon;
 	});
 
 	let buttonType = $derived.by((): "button" | "submit" => {

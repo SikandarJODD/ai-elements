@@ -68,7 +68,7 @@
 						Svelte AI Elements
 					</h1>
 					<p
-						class="text-muted-foreground font-geist-pixel-circle dark:font-geist-pixel-grid mt-8 max-w-3xl pl-1 text-lg text-pretty"
+						class="text-muted-foreground font-geist-pixel-circle dark:font-geist-pixel-grid mt-8 max-w-3xl pl-1 text-lg text-pretty subpixel-antialiased"
 					>
 						High-quality, customizable core building blocks for Svelte AI apps.
 						<br /> It provides pre-built components like conversations, messages, prompt input,
@@ -98,20 +98,20 @@
 						<Button
 							size="lg"
 							variant="outline"
-							href="https://github.com/sponsors/SikandarJODD"
+							href="https://github.com/SikandarJODD/ai-elements"
 							target="_blank"
 							rel="noreferrer"
 							class="font-geist-pixel-circle h-10.5 rounded-full px-4 font-normal md:text-base"
 						>
-							<span>
+							<!-- <span>
 								<img
 									src="https://github.com/SikandarJODD.png"
 									alt="Bhide Svelte"
 									class="size-5 rounded-full"
 								/>
-							</span>
-							<!-- <Icons.GitHub class="mr-1 size-5" /> -->
-							Support My Work
+							</span> -->
+							<Icons.GitHub class="mr-1 size-5" />
+							Github
 						</Button>
 					</div>
 				</div>
