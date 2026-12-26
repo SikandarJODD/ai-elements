@@ -26,6 +26,6 @@
 <ModeWatcher defaultMode="dark" />
 <Toaster richColors position="bottom-center" />
 
-<Banner />
+<!-- <Banner /> -->
 <AppHeader />
 {@render children?.()}

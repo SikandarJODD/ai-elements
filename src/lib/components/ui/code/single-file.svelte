@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { TypeScript } from "#lib/components/icons/index.ts";
 	import { Svelte, Terminal, CSS, Markdown } from "#lib/components/icons/index.ts";
-	import * as Code from "#lib/components/ui/code/index.ts";
+	import Code from "./code.svelte";
+	import CodeOverflow from "./code-overflow.svelte";
 	import type { CodeBlock } from "#lib/types/code.ts";
 	import CopyButton from "../copy-button/copy-button.svelte";
 	import * as ButtonGroup from "#lib/components/ui/button-group/index.js";
@@ -51,25 +52,24 @@
 			</div>
 		</div>
 		{#if isExpanded}
-			<Code.Overflow bind:collapsed={isExpanded}>
-				<Code.Root
+			<CodeOverflow bind:collapsed={isExpanded}>
+				<Code
 					lang={code.lang || "svelte"}
 					class="bg-secondary w-full rounded-none border-none"
 					code={code.code}
 					highlight={code.highlight}
 					hideLines={code.hideLines ?? false}
 				>
-					<!-- <Code.CopyButton /> -->
-				</Code.Root>
-			</Code.Overflow>
+				</Code>
+			</CodeOverflow>
 		{:else}
-			<Code.Root
+			<Code
 				lang={code.lang || "svelte"}
 				class="bg-background w-full rounded-none border-none"
 				code={code.code}
 				highlight={code.highlight}
 				hideLines={code.hideLines ?? false}
-			></Code.Root>
+			></Code>
 		{/if}
 	</div>
 </div>

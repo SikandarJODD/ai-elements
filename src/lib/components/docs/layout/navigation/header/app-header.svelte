@@ -32,7 +32,7 @@
 
 <header
 	class={cn(
-		"sticky top-14 z-50 w-full border-b border-transparent md:top-12",
+		"sticky top-0 z-50 w-full border-b border-transparent md:top-0",
 		scroll.scrolled &&
 			"border-border bg-background/95 supports-backdrop-filter:bg-background/50 backdrop-blur-sm",
 		isComponentorDocsPage &&

@@ -1,6 +1,21 @@
+<script module lang="ts">
+	import { tv, type VariantProps } from "tailwind-variants";
+
+	export const codeVariants = tv({
+		base: "not-prose relative h-full overflow-auto rounded-lg border",
+		variants: {
+			variant: {
+				default: "border-border bg-card",
+				secondary: "bg-secondary/50 border-transparent",
+			},
+		},
+	});
+
+	export type CodeVariant = VariantProps<typeof codeVariants>["variant"];
+</script>
+
 <script lang="ts">
 	import { cn } from "#lib/utils.ts";
-	import { codeVariants } from ".";
 	import type { CodeRootProps } from "./types";
 	import { useCode } from "./code.svelte.js";
 	import { box } from "svelte-toolbelt";
@@ -34,7 +49,7 @@
 </div>
 
 <style lang="postcss">
-	@reference '../../../../routes/layout.css';
+	@reference "tailwindcss";
 
 	/* Scoped global styles - only affect elements within .ai-code-wrapper */
 	/* Dark mode: check dark class on parent, then scope to wrapper */
@@ -85,11 +100,11 @@
 	}
 
 	.ai-code-wrapper :global(pre.line-numbers .line::before) {
-		@apply text-muted-foreground;
+		color: var(--muted-foreground);
 	}
 
 	.ai-code-wrapper :global(pre .line.line--highlighted) {
-		@apply bg-secondary;
+		background-color: var(--secondary);
 		/* border-l-2 border-primary/40 if needed */
 	}
 
