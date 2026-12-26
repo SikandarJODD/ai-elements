@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { page } from "$app/state";
-	import { recipes } from "$lib/config/cookbook";
-	import { github_repo } from "$lib/config/repo";
-	import { Button } from "$lib/components/ui/button";
-	import { LightSwitch } from "$lib/components/ui/light-switch";
-	import { Portal, PortalBackdrop } from "$lib/components/ui/portal";
-	import { components, docsPages } from "$lib/registry/components";
-	import { Github, X } from "$lib/svg";
-	import { cn } from "$lib/utils";
+	import { recipes } from "#lib/config/cookbook.ts";
+	import { github_repo } from "#lib/config/repo.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { LightSwitch } from "#lib/components/ui/light-switch/index.ts";
+	import { Portal, PortalBackdrop } from "#lib/components/ui/portal/index.ts";
+	import { components, docsPages } from "#lib/registry/components.ts";
+	import { Github, X } from "#lib/svg/index.ts";
+	import { cn } from "#lib/utils.ts";
 	import MenuIcon from "@lucide/svelte/icons/menu";
 	import XIcon from "@lucide/svelte/icons/x";
 

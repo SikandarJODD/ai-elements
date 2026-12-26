@@ -1,6 +1,6 @@
 <script lang="ts">
-	import * as Plan from "$lib/components/ai-elements/plan/index.js";
-	import { Button } from "$lib/components/ui/button/index.js";
+	import * as Plan from "#lib/components/ai-elements/plan/index.js";
+	import { Button } from "#lib/components/ui/button/index.js";
 	import FileTextIcon from "@lucide/svelte/icons/file-text";
 </script>
 

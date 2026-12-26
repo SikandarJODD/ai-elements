@@ -6,9 +6,9 @@
 		NodeFooter,
 		NodeHeader,
 		NodeTitle,
-	} from "$lib/components/ai-elements/workflow/node/index.js";
-	import Toolbar from "$lib/components/ai-elements/workflow/toolbar/toolbar.svelte";
-	import { Button } from "$lib/components/ui/button";
+	} from "#lib/components/ai-elements/workflow/node/index.js";
+	import Toolbar from "#lib/components/ai-elements/workflow/toolbar/toolbar.svelte";
+	import { Button } from "#lib/components/ui/button/index.ts";
 	import type { NodeProps } from "@xyflow/svelte";
 
 	type WorkflowNodeData = {

@@ -1,32 +1,32 @@
-import ActionMenuActionAddAttachmentsSvelteRaw from "$lib/components/ai-elements/prompt-input/action-menu/action-add-attachments.svelte?raw";
-import ActionMenuActionMenuContentSvelteRaw from "$lib/components/ai-elements/prompt-input/action-menu/action-menu-content.svelte?raw";
-import ActionMenuActionMenuItemSvelteRaw from "$lib/components/ai-elements/prompt-input/action-menu/action-menu-item.svelte?raw";
-import ActionMenuActionMenuTriggerSvelteRaw from "$lib/components/ai-elements/prompt-input/action-menu/action-menu-trigger.svelte?raw";
-import ActionMenuActionMenuSvelteRaw from "$lib/components/ai-elements/prompt-input/action-menu/action-menu.svelte?raw";
-import AttachmentsAttachmentImagePreviewSvelteRaw from "$lib/components/ai-elements/prompt-input/attachments/attachment-image-preview.svelte?raw";
-import AttachmentsAttachmentSvelteRaw from "$lib/components/ai-elements/prompt-input/attachments/attachment.svelte?raw";
-import AttachmentsAttachmentsSvelteRaw from "$lib/components/ai-elements/prompt-input/attachments/attachments.svelte?raw";
-import ContextAttachmentsSvelteTsRaw from "$lib/components/ai-elements/prompt-input/context/attachments.svelte.ts?raw";
-import ContextProviderSvelteTsRaw from "$lib/components/ai-elements/prompt-input/context/provider.svelte.ts?raw";
-import ContextTextRegistrationSvelteTsRaw from "$lib/components/ai-elements/prompt-input/context/text-registration.svelte.ts?raw";
-import ContextTypesTsRaw from "$lib/components/ai-elements/prompt-input/context/types.ts?raw";
-import ControlsButtonSvelteRaw from "$lib/components/ai-elements/prompt-input/controls/button.svelte?raw";
-import ControlsSubmitSvelteRaw from "$lib/components/ai-elements/prompt-input/controls/submit.svelte?raw";
-import ControlsTextareaSvelteRaw from "$lib/components/ai-elements/prompt-input/controls/textarea.svelte?raw";
-import CoreProviderSvelteRaw from "$lib/components/ai-elements/prompt-input/core/provider.svelte?raw";
-import CoreRootSvelteRaw from "$lib/components/ai-elements/prompt-input/core/root.svelte?raw";
-import GuideMdRaw from "$lib/components/ai-elements/prompt-input/guide.md?raw";
-import IndexTsRaw from "$lib/components/ai-elements/prompt-input/index.ts?raw";
-import LayoutBodySvelteRaw from "$lib/components/ai-elements/prompt-input/layout/body.svelte?raw";
-import LayoutHeaderSvelteRaw from "$lib/components/ai-elements/prompt-input/layout/header.svelte?raw";
-import LayoutToolbarSvelteRaw from "$lib/components/ai-elements/prompt-input/layout/toolbar.svelte?raw";
-import LayoutToolsSvelteRaw from "$lib/components/ai-elements/prompt-input/layout/tools.svelte?raw";
+import ActionMenuActionAddAttachmentsSvelteRaw from "#lib/components/ai-elements/prompt-input/action-menu/action-add-attachments.svelte?raw";
+import ActionMenuActionMenuContentSvelteRaw from "#lib/components/ai-elements/prompt-input/action-menu/action-menu-content.svelte?raw";
+import ActionMenuActionMenuItemSvelteRaw from "#lib/components/ai-elements/prompt-input/action-menu/action-menu-item.svelte?raw";
+import ActionMenuActionMenuTriggerSvelteRaw from "#lib/components/ai-elements/prompt-input/action-menu/action-menu-trigger.svelte?raw";
+import ActionMenuActionMenuSvelteRaw from "#lib/components/ai-elements/prompt-input/action-menu/action-menu.svelte?raw";
+import AttachmentsAttachmentImagePreviewSvelteRaw from "#lib/components/ai-elements/prompt-input/attachments/attachment-image-preview.svelte?raw";
+import AttachmentsAttachmentSvelteRaw from "#lib/components/ai-elements/prompt-input/attachments/attachment.svelte?raw";
+import AttachmentsAttachmentsSvelteRaw from "#lib/components/ai-elements/prompt-input/attachments/attachments.svelte?raw";
+import ContextAttachmentsSvelteTsRaw from "#lib/components/ai-elements/prompt-input/context/attachments.svelte.ts?raw";
+import ContextProviderSvelteTsRaw from "#lib/components/ai-elements/prompt-input/context/provider.svelte.ts?raw";
+import ContextTextRegistrationSvelteTsRaw from "#lib/components/ai-elements/prompt-input/context/text-registration.svelte.ts?raw";
+import ContextTypesTsRaw from "#lib/components/ai-elements/prompt-input/context/types.ts?raw";
+import ControlsButtonSvelteRaw from "#lib/components/ai-elements/prompt-input/controls/button.svelte?raw";
+import ControlsSubmitSvelteRaw from "#lib/components/ai-elements/prompt-input/controls/submit.svelte?raw";
+import ControlsTextareaSvelteRaw from "#lib/components/ai-elements/prompt-input/controls/textarea.svelte?raw";
+import CoreProviderSvelteRaw from "#lib/components/ai-elements/prompt-input/core/provider.svelte?raw";
+import CoreRootSvelteRaw from "#lib/components/ai-elements/prompt-input/core/root.svelte?raw";
+import GuideMdRaw from "#lib/components/ai-elements/prompt-input/guide.md?raw";
+import IndexTsRaw from "#lib/components/ai-elements/prompt-input/index.ts?raw";
+import LayoutBodySvelteRaw from "#lib/components/ai-elements/prompt-input/layout/body.svelte?raw";
+import LayoutHeaderSvelteRaw from "#lib/components/ai-elements/prompt-input/layout/header.svelte?raw";
+import LayoutToolbarSvelteRaw from "#lib/components/ai-elements/prompt-input/layout/toolbar.svelte?raw";
+import LayoutToolsSvelteRaw from "#lib/components/ai-elements/prompt-input/layout/tools.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
-import type { Example } from "$lib/types/example";
+import type { Example } from "#lib/types/example.ts";
 import ActionMenuExample from "./examples/action-menu-example.svelte";
 import FileAttachmentExample from "./examples/file-attachment-example.svelte";
 import Usage from "./examples/usage.svelte";
@@ -179,7 +179,7 @@ export let defaultModel = "arcee-ai/trinity-large-preview:free";
 
 // Simple Chat API
 let serverTsRaw = `import { streamText, type UIMessage, convertToModelMessages } from "ai";
-import { openrouter, defaultModel } from "$lib/config/ai";
+import { openrouter, defaultModel } from "#lib/config/ai.ts";
 import type { RequestHandler } from "./$types";
 
 export const POST: RequestHandler = async ({ request }) => {
@@ -195,7 +195,7 @@ export const POST: RequestHandler = async ({ request }) => {
 `;
 
 let modelSelectAPIRaw = `import { streamText, type UIMessage, convertToModelMessages } from "ai";
-import { openrouter, defaultModel } from "$lib/config/ai";
+import { openrouter, defaultModel } from "#lib/config/ai.ts";
 import type { RequestHandler } from "./$types";
 
 export const POST: RequestHandler = async ({ request }) => {

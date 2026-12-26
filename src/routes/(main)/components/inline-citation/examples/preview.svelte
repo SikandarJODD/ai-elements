@@ -1,5 +1,5 @@
 <script lang="ts">
-	import * as InlineCitation from "$lib/components/ai-elements/inline-citation/index.js";
+	import * as InlineCitation from "#lib/components/ai-elements/inline-citation/index.js";
 
 	// Example data
 	const sources = [

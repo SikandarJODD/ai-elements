@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { CardDescription } from "$lib/components/ui/card";
-	import type { WithElementRef } from "$lib/utils";
+	import { CardDescription } from "#lib/components/ui/card/index.ts";
+	import type { WithElementRef } from "#lib/utils.ts";
 	import type { HTMLAttributes } from "svelte/elements";
 
 	type Props = WithElementRef<HTMLAttributes<HTMLParagraphElement>>;

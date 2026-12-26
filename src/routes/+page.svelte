@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { MetaTags } from "svelte-meta-tags";
-	import { Button } from "$lib/components/ui/button/index.js";
-	import * as Icons from "$lib/components/icons/index.js";
+	import { Button } from "#lib/components/ui/button/index.js";
+	import * as Icons from "#lib/components/icons/index.js";
 </script>
 
 <MetaTags

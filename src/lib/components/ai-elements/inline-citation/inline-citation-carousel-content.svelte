@@ -1,5 +1,5 @@
 <script lang="ts">
-	import * as Carousel from "$lib/components/ui/carousel/index.js";
+	import * as Carousel from "#lib/components/ui/carousel/index.js";
 	import type { Snippet } from "svelte";
 
 	type Props = {

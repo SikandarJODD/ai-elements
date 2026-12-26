@@ -1,12 +1,12 @@
 <script lang="ts" module>
-	import type { ButtonProps } from "$lib/components/ui/button/button.svelte";
+	import type { ButtonProps } from "#lib/components/ui/button/button.svelte";
 
 	export interface ConfirmationActionProps extends ButtonProps {}
 </script>
 
 <script lang="ts">
-	import { Button } from "$lib/components/ui/button/index.js";
-	import { cn } from "$lib/utils";
+	import { Button } from "#lib/components/ui/button/index.js";
+	import { cn } from "#lib/utils.ts";
 
 	let {
 		class: className,

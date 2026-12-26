@@ -1,25 +1,25 @@
-import ContextCacheUsageSvelteRaw from "$lib/components/ai-elements/context/context-cache-usage.svelte?raw";
-import ContextContentBodySvelteRaw from "$lib/components/ai-elements/context/context-content-body.svelte?raw";
-import ContextContentFooterSvelteRaw from "$lib/components/ai-elements/context/context-content-footer.svelte?raw";
-import ContextContentHeaderSvelteRaw from "$lib/components/ai-elements/context/context-content-header.svelte?raw";
-import ContextContentSvelteRaw from "$lib/components/ai-elements/context/context-content.svelte?raw";
-import ContextContextSvelteTsRaw from "$lib/components/ai-elements/context/context-context.svelte.ts?raw";
-import ContextIconSvelteRaw from "$lib/components/ai-elements/context/context-icon.svelte?raw";
-import ContextInputUsageSvelteRaw from "$lib/components/ai-elements/context/context-input-usage.svelte?raw";
-import ContextOutputUsageSvelteRaw from "$lib/components/ai-elements/context/context-output-usage.svelte?raw";
-import ContextReasoningUsageSvelteRaw from "$lib/components/ai-elements/context/context-reasoning-usage.svelte?raw";
-import ContextTriggerSvelteRaw from "$lib/components/ai-elements/context/context-trigger.svelte?raw";
-import ContextSvelteRaw from "$lib/components/ai-elements/context/context.svelte?raw";
-import IndexTsRaw from "$lib/components/ai-elements/context/index.ts?raw";
-import TokensWithCostSvelteRaw from "$lib/components/ai-elements/context/tokens-with-cost.svelte?raw";
+import ContextCacheUsageSvelteRaw from "#lib/components/ai-elements/context/context-cache-usage.svelte?raw";
+import ContextContentBodySvelteRaw from "#lib/components/ai-elements/context/context-content-body.svelte?raw";
+import ContextContentFooterSvelteRaw from "#lib/components/ai-elements/context/context-content-footer.svelte?raw";
+import ContextContentHeaderSvelteRaw from "#lib/components/ai-elements/context/context-content-header.svelte?raw";
+import ContextContentSvelteRaw from "#lib/components/ai-elements/context/context-content.svelte?raw";
+import ContextContextSvelteTsRaw from "#lib/components/ai-elements/context/context-context.svelte.ts?raw";
+import ContextIconSvelteRaw from "#lib/components/ai-elements/context/context-icon.svelte?raw";
+import ContextInputUsageSvelteRaw from "#lib/components/ai-elements/context/context-input-usage.svelte?raw";
+import ContextOutputUsageSvelteRaw from "#lib/components/ai-elements/context/context-output-usage.svelte?raw";
+import ContextReasoningUsageSvelteRaw from "#lib/components/ai-elements/context/context-reasoning-usage.svelte?raw";
+import ContextTriggerSvelteRaw from "#lib/components/ai-elements/context/context-trigger.svelte?raw";
+import ContextSvelteRaw from "#lib/components/ai-elements/context/context.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/context/index.ts?raw";
+import TokensWithCostSvelteRaw from "#lib/components/ai-elements/context/tokens-with-cost.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 import Usage from "./examples/usage.svelte";
 import UsageCode from "./examples/usage.svelte?raw";
-import type { Example } from "$lib/types/example";
+import type { Example } from "#lib/types/example.ts";
 
 export const meta: ComponentMeta = {
 	id: "context",
@@ -103,7 +103,7 @@ export let defaultModel = "arcee-ai/trinity-large-preview:free";
 `;
 
 let serverTsRaw = `import { streamText, type UIMessage, convertToModelMessages } from "ai";
-import { openrouter, defaultModel } from "$lib/config/ai";
+import { openrouter, defaultModel } from "#lib/config/ai.ts";
 import type { RequestHandler } from "./$types";
 
 export const POST: RequestHandler = async ({ request }) => {

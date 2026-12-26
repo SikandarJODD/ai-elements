@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { NodeToolbar, Position } from "@xyflow/svelte";
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import type { Snippet } from "svelte";
 	import type { NodeToolbarProps } from "@xyflow/svelte";
 	// indexing

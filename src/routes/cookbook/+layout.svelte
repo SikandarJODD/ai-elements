@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { page } from "$app/state";
-	import ContributeCard from "$lib/components/docs/base/main/contribute-card.svelte";
-	import SupportWork from "$lib/components/docs/base/main/support-work.svelte";
-	import Toc from "$lib/components/docs/base/toc/toc.svelte";
-	import { CookbookSidebar } from "$lib/components/docs/layout/all-sidebar";
-	import { UseToc } from "$lib/hooks/use-toc.svelte";
-	import * as Sidebar from "$lib/components/ui/sidebar/index.js";
+	import ContributeCard from "#lib/components/docs/base/main/contribute-card.svelte";
+	import SupportWork from "#lib/components/docs/base/main/support-work.svelte";
+	import Toc from "#lib/components/docs/base/toc/toc.svelte";
+	import { CookbookSidebar } from "#lib/components/docs/layout/all-sidebar/index.ts";
+	import { UseToc } from "#lib/hooks/use-toc.svelte.ts";
+	import * as Sidebar from "#lib/components/ui/sidebar/index.js";
 
 	let { children } = $props();
 	let toc = new UseToc();

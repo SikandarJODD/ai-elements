@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import { cn, type WithElementRef } from "$lib/utils";
+	import { cn, type WithElementRef } from "#lib/utils.ts";
 	import type { HTMLAttributes } from "svelte/elements";
 	import type { Snippet } from "svelte";
 	// indexing
@@ -9,7 +9,7 @@
 </script>
 
 <script lang="ts">
-	import { Separator } from "$lib/components/ui/separator";
+	import { Separator } from "#lib/components/ui/separator/index.ts";
 
 	let {
 		class: className,

@@ -1,6 +1,6 @@
 import { generateText, type ModelMessage } from "ai";
 import type { RequestHandler } from "./$types";
-import { defaultModel, openrouter } from "$lib/config/ai";
+import { defaultModel, openrouter } from "#lib/config/ai.ts";
 import { json } from "@sveltejs/kit";
 
 export const POST: RequestHandler = async ({ request }) => {

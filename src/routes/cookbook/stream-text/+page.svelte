@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { PUBLIC_WEBSITE_URL } from "$env/static/public";
+	import { PUBLIC_WEBSITE_URL } from "$app/env/public";
 	import { MetaTags } from "svelte-meta-tags";
-	import { Badge } from "$lib/components/ui/badge";
+	import { Badge } from "#lib/components/ui/badge/index.ts";
 	import Demo from "./demo/demo.svelte";
-	import CookbookPrevNext from "$lib/components/cookbook/cookbook-prev-next.svelte";
+	import CookbookPrevNext from "#lib/components/cookbook/cookbook-prev-next.svelte";
 
 	import DemoCode from "./demo/demo.svelte?raw";
-	import { CopyPageDropdown } from "$lib/components/docs/base/main";
-	import { CodeChip, H1, H2, Paragraph } from "$lib/components/docs/markdown";
-	import { SingleFile } from "$lib/components/ui/code";
+	import { CopyPageDropdown } from "#lib/components/docs/base/main/index.ts";
+	import { CodeChip, H1, H2, Paragraph } from "#lib/components/docs/markdown/index.ts";
+	import { SingleFile } from "#lib/components/ui/code/index.ts";
 
 	let llmsTxtUrl = `${PUBLIC_WEBSITE_URL}/cookbook/stream-text/llms.txt`;
 
@@ -16,7 +16,7 @@
 
 	let serverCode = `import { type UIMessage, convertToModelMessages, streamText } from "ai";
 import type { RequestHandler } from "./$types";
-import { defaultModel, openrouter } from "$lib/config/ai";
+import { defaultModel, openrouter } from "#lib/config/ai.ts";
 
 export const POST: RequestHandler = async ({ request }) => {
 	const { messages }: { messages: UIMessage[] } = await request.json();
@@ -46,9 +46,10 @@ export const POST: RequestHandler = async ({ request }) => {
 <article class="mx-auto px-4 py-8 md:px-6 md:py-10">
 	<header class="mb-12">
 		<div class="mb-6 flex flex-col items-start gap-4 sm:flex-row sm:justify-between">
-			<H1 id="stream-text" class="text-3xl font-semibold tracking-tight sm:text-4xl">
-				Stream Text
-			</H1>
+			<H1 id="stream-text" class="text-3xl font-semibold tracking-tight sm:text-4xl"
+				>Stream Text</H1
+			>
+
 			<CopyPageDropdown class="shrink-0" componentName="Stream Text" {llmsTxtUrl} />
 		</div>
 

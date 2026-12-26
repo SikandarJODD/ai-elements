@@ -3,12 +3,12 @@
 		Checkpoint,
 		CheckpointIcon,
 		CheckpointTrigger,
-	} from "$lib/components/ai-elements/checkpoint/index.js";
+	} from "#lib/components/ai-elements/checkpoint/index.js";
 	import {
 		Conversation,
 		ConversationContent,
-	} from "$lib/components/ai-elements/conversation/index.js";
-	import { Message, MessageContent } from "$lib/components/ai-elements/message/index.js";
+	} from "#lib/components/ai-elements/conversation/index.js";
+	import { Message, MessageContent } from "#lib/components/ai-elements/message/index.js";
 
 	type MessageType = {
 		id: string;

@@ -1,17 +1,17 @@
 <script lang="ts">
-	import { Button } from "$lib/components/ui/button";
-	import { createScroll } from "$lib/hooks/use-scroll.svelte";
-	import Logo from "$lib/svg/logo.svelte";
-	import { cn } from "$lib/utils";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { createScroll } from "#lib/hooks/use-scroll.svelte.ts";
+	import Logo from "#lib/svg/logo.svelte";
+	import { cn } from "#lib/utils.ts";
 	import DesktopNav from "./desktop-nav.svelte";
 	import MobileNav from "./mobile-nav.svelte";
-	import { GitHubButton, getStars } from "$lib/components/ui/github-button";
+	import { GitHubButton, getStars } from "#lib/components/ui/github-button/index.ts";
 	import { onMount } from "svelte";
-	import { X } from "$lib/svg";
-	import { LightSwitch } from "$lib/components/ui/light-switch";
-	import { github_repo } from "$lib/config/repo";
+	import { X } from "#lib/svg/index.ts";
+	import { LightSwitch } from "#lib/components/ui/light-switch/index.ts";
+	import { github_repo } from "#lib/config/repo.ts";
 	import { page } from "$app/state";
-	import SearchNavigation from "$lib/components/docs/layout/navigation/search-navigation.svelte";
+	import SearchNavigation from "#lib/components/docs/layout/navigation/search-navigation.svelte";
 
 	let scroll = createScroll(100);
 	let isComponentorDocsPage = $derived.by(() => {

@@ -1,26 +1,26 @@
-import ActionsMessageActionSvelteRaw from "$lib/components/ai-elements/message/actions/message-action.svelte?raw";
-import ActionsMessageActionsSvelteRaw from "$lib/components/ai-elements/message/actions/message-actions.svelte?raw";
-import ActionsMessageToolbarSvelteRaw from "$lib/components/ai-elements/message/actions/message-toolbar.svelte?raw";
-import AttachmentsMessageAttachmentPreviewSvelteRaw from "$lib/components/ai-elements/message/attachments/message-attachment-preview.svelte?raw";
-import AttachmentsMessageAttachmentSvelteRaw from "$lib/components/ai-elements/message/attachments/message-attachment.svelte?raw";
-import AttachmentsMessageAttachmentsSvelteRaw from "$lib/components/ai-elements/message/attachments/message-attachments.svelte?raw";
-import BranchingMessageBranchContentSvelteRaw from "$lib/components/ai-elements/message/branching/message-branch-content.svelte?raw";
-import BranchingMessageBranchNextSvelteRaw from "$lib/components/ai-elements/message/branching/message-branch-next.svelte?raw";
-import BranchingMessageBranchPageSvelteRaw from "$lib/components/ai-elements/message/branching/message-branch-page.svelte?raw";
-import BranchingMessageBranchPreviousSvelteRaw from "$lib/components/ai-elements/message/branching/message-branch-previous.svelte?raw";
-import BranchingMessageBranchSelectorSvelteRaw from "$lib/components/ai-elements/message/branching/message-branch-selector.svelte?raw";
-import BranchingMessageBranchSvelteRaw from "$lib/components/ai-elements/message/branching/message-branch.svelte?raw";
-import ContextMessageContextSvelteTsRaw from "$lib/components/ai-elements/message/context/message-context.svelte.ts?raw";
-import CoreMessageContentSvelteRaw from "$lib/components/ai-elements/message/core/message-content.svelte?raw";
-import CoreMessageSvelteRaw from "$lib/components/ai-elements/message/core/message.svelte?raw";
-import IndexTsRaw from "$lib/components/ai-elements/message/index.ts?raw";
-import ResponseMessageResponseSvelteRaw from "$lib/components/ai-elements/message/response/message-response.svelte?raw";
+import ActionsMessageActionSvelteRaw from "#lib/components/ai-elements/message/actions/message-action.svelte?raw";
+import ActionsMessageActionsSvelteRaw from "#lib/components/ai-elements/message/actions/message-actions.svelte?raw";
+import ActionsMessageToolbarSvelteRaw from "#lib/components/ai-elements/message/actions/message-toolbar.svelte?raw";
+import AttachmentsMessageAttachmentPreviewSvelteRaw from "#lib/components/ai-elements/message/attachments/message-attachment-preview.svelte?raw";
+import AttachmentsMessageAttachmentSvelteRaw from "#lib/components/ai-elements/message/attachments/message-attachment.svelte?raw";
+import AttachmentsMessageAttachmentsSvelteRaw from "#lib/components/ai-elements/message/attachments/message-attachments.svelte?raw";
+import BranchingMessageBranchContentSvelteRaw from "#lib/components/ai-elements/message/branching/message-branch-content.svelte?raw";
+import BranchingMessageBranchNextSvelteRaw from "#lib/components/ai-elements/message/branching/message-branch-next.svelte?raw";
+import BranchingMessageBranchPageSvelteRaw from "#lib/components/ai-elements/message/branching/message-branch-page.svelte?raw";
+import BranchingMessageBranchPreviousSvelteRaw from "#lib/components/ai-elements/message/branching/message-branch-previous.svelte?raw";
+import BranchingMessageBranchSelectorSvelteRaw from "#lib/components/ai-elements/message/branching/message-branch-selector.svelte?raw";
+import BranchingMessageBranchSvelteRaw from "#lib/components/ai-elements/message/branching/message-branch.svelte?raw";
+import ContextMessageContextSvelteTsRaw from "#lib/components/ai-elements/message/context/message-context.svelte.ts?raw";
+import CoreMessageContentSvelteRaw from "#lib/components/ai-elements/message/core/message-content.svelte?raw";
+import CoreMessageSvelteRaw from "#lib/components/ai-elements/message/core/message.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/message/index.ts?raw";
+import ResponseMessageResponseSvelteRaw from "#lib/components/ai-elements/message/response/message-response.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
-import type { Example } from "$lib/types/example";
+import type { Example } from "#lib/types/example.ts";
 import Usage from "./examples/usage.svelte";
 import UsageRaw from "./examples/usage.svelte?raw";
 import FileAttachmentExample from "./examples/file-attachment-example.svelte";
@@ -163,7 +163,7 @@ export let defaultModel = "arcee-ai/trinity-large-preview:free";
 `;
 
 let serverTsRaw = `import { streamText, type UIMessage, convertToModelMessages } from "ai";
-import { openrouter, defaultModel } from "$lib/config/ai";
+import { openrouter, defaultModel } from "#lib/config/ai.ts";
 import type { RequestHandler } from "./$types";
 
 export const POST: RequestHandler = async ({ request }) => {

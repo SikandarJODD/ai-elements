@@ -1,8 +1,8 @@
 <script lang="ts">
-	import * as PromptInput from "$lib/components/ai-elements/prompt-input/index";
-	import * as Message from "$lib/components/ai-elements/message/index";
-	import * as Context from "$lib/components/ai-elements/context/index.js";
-	import type { PromptInputMessage } from "$lib/components/ai-elements/prompt-input/context/types";
+	import * as PromptInput from "#lib/components/ai-elements/prompt-input/index.ts";
+	import * as Message from "#lib/components/ai-elements/message/index.ts";
+	import * as Context from "#lib/components/ai-elements/context/index.js";
+	import type { PromptInputMessage } from "#lib/components/ai-elements/prompt-input/context/types.ts";
 	import { Chat } from "@ai-sdk/svelte";
 	import { DefaultChatTransport } from "ai";
 

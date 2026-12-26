@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import { cn, type WithElementRef } from "$lib/utils";
+	import { cn, type WithElementRef } from "#lib/utils.ts";
 	import type { HTMLButtonAttributes } from "svelte/elements";
 	import type { Snippet } from "svelte";
 
@@ -9,7 +9,7 @@
 </script>
 
 <script lang="ts">
-	import { CollapsibleTrigger } from "$lib/components/ui/collapsible/index.js";
+	import { CollapsibleTrigger } from "#lib/components/ui/collapsible/index.js";
 
 	let {
 		class: className,

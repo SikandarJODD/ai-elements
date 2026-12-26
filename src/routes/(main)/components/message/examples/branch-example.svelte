@@ -1,5 +1,5 @@
 <script lang="ts">
-	import * as Message from "$lib/components/ai-elements/message";
+	import * as Message from "#lib/components/ai-elements/message/index.ts";
 
 	const versions = [
 		{

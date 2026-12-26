@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { ModelSelector } from "$lib/components/ai-elements/model-selector";
+  import { ModelSelector } from "#lib/components/ai-elements/model-selector/index.ts";
 </script>
 
 <ModelSelector />

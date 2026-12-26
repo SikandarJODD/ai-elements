@@ -5,7 +5,7 @@
 		docsPages,
 		// primitivePages,
 		type BadgeType,
-	} from "$lib/registry/components";
+	} from "#lib/registry/components.ts";
 
 	type NavItem = {
 		title: string;
@@ -54,9 +54,9 @@
 </script>
 
 <script lang="ts">
-	import * as Sidebar from "$lib/components/ui/sidebar/index.js";
-	import { ScrollArea, ScrollFadeEffect } from "$lib/components/ui/scroll-area/index.js";
-	import Badge from "$lib/components/ui/spell/badge/badge.svelte";
+	import * as Sidebar from "#lib/components/ui/sidebar/index.js";
+	import { ScrollArea, ScrollFadeEffect } from "#lib/components/ui/scroll-area/index.js";
+	import Badge from "#lib/components/ui/spell/badge/badge.svelte";
 	import { page } from "$app/state";
 	import type { ComponentProps } from "svelte";
 	import { watch } from "runed";

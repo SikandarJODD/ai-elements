@@ -1,6 +1,6 @@
 <script lang="ts">
-	import HoverCardContent from "$lib/components/ui/hover-card/hover-card-content.svelte";
-	import { cn } from "$lib/utils";
+	import HoverCardContent from "#lib/components/ui/hover-card/hover-card-content.svelte";
+	import { cn } from "#lib/utils.ts";
 
 	interface Props {
 		children?: import("svelte").Snippet;

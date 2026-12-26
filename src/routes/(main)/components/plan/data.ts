@@ -1,17 +1,17 @@
-import IndexTsRaw from "$lib/components/ai-elements/plan/index.ts?raw";
-import PlanActionSvelteRaw from "$lib/components/ai-elements/plan/plan-action.svelte?raw";
-import PlanContentSvelteRaw from "$lib/components/ai-elements/plan/plan-content.svelte?raw";
-import PlanContextSvelteTsRaw from "$lib/components/ai-elements/plan/plan-context.svelte.ts?raw";
-import PlanDescriptionSvelteRaw from "$lib/components/ai-elements/plan/plan-description.svelte?raw";
-import PlanFooterSvelteRaw from "$lib/components/ai-elements/plan/plan-footer.svelte?raw";
-import PlanHeaderSvelteRaw from "$lib/components/ai-elements/plan/plan-header.svelte?raw";
-import PlanTitleSvelteRaw from "$lib/components/ai-elements/plan/plan-title.svelte?raw";
-import PlanTriggerSvelteRaw from "$lib/components/ai-elements/plan/plan-trigger.svelte?raw";
-import PlanSvelteRaw from "$lib/components/ai-elements/plan/plan.svelte?raw";
-import TypesTsRaw from "$lib/components/ai-elements/plan/types.ts?raw";
+import IndexTsRaw from "#lib/components/ai-elements/plan/index.ts?raw";
+import PlanActionSvelteRaw from "#lib/components/ai-elements/plan/plan-action.svelte?raw";
+import PlanContentSvelteRaw from "#lib/components/ai-elements/plan/plan-content.svelte?raw";
+import PlanContextSvelteTsRaw from "#lib/components/ai-elements/plan/plan-context.svelte.ts?raw";
+import PlanDescriptionSvelteRaw from "#lib/components/ai-elements/plan/plan-description.svelte?raw";
+import PlanFooterSvelteRaw from "#lib/components/ai-elements/plan/plan-footer.svelte?raw";
+import PlanHeaderSvelteRaw from "#lib/components/ai-elements/plan/plan-header.svelte?raw";
+import PlanTitleSvelteRaw from "#lib/components/ai-elements/plan/plan-title.svelte?raw";
+import PlanTriggerSvelteRaw from "#lib/components/ai-elements/plan/plan-trigger.svelte?raw";
+import PlanSvelteRaw from "#lib/components/ai-elements/plan/plan.svelte?raw";
+import TypesTsRaw from "#lib/components/ai-elements/plan/types.ts?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

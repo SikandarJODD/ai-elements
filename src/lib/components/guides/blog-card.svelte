@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Guide } from "$lib/config/guides";
-	import { cn } from "$lib/utils";
+	import type { Guide } from "#lib/config/guides.ts";
+	import { cn } from "#lib/utils.ts";
 	import { Button } from "../ui/button";
 
 	type Props = Guide & {

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { Button } from "$lib/components/ui/button";
-	import * as Card from "$lib/components/ui/card/index.js";
-	import { github_repo } from "$lib/config/repo";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import * as Card from "#lib/components/ui/card/index.js";
+	import { github_repo } from "#lib/config/repo.ts";
 	import { mode } from "mode-watcher";
 	import { fly } from "svelte/transition";
 

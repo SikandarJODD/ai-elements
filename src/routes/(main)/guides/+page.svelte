@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { MetaTags } from "svelte-meta-tags";
-	import * as Card from "$lib/components/ui/card";
-	import { Button } from "$lib/components/ui/button/index.js";
-	import { guidesData } from "$lib/config/guides";
-	import AllBlogs from "$lib/components/guides/all-blogs.svelte";
+	import * as Card from "#lib/components/ui/card/index.ts";
+	import { Button } from "#lib/components/ui/button/index.js";
+	import { guidesData } from "#lib/config/guides.ts";
+	import AllBlogs from "#lib/components/guides/all-blogs.svelte";
 </script>
 
 <MetaTags

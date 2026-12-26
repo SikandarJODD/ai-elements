@@ -1,6 +1,6 @@
 <script lang="ts">
-	import * as Queue from "$lib/components/ai-elements/queue/index.js";
-	import type { QueueMessage, QueueTodo } from "$lib/components/ai-elements/queue/index.js";
+	import * as Queue from "#lib/components/ai-elements/queue/index.js";
+	import type { QueueMessage, QueueTodo } from "#lib/components/ai-elements/queue/index.js";
 
 	import ArrowUp from "@lucide/svelte/icons/arrow-up";
 	import Trash2 from "@lucide/svelte/icons/trash-2";

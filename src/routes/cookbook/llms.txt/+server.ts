@@ -1,5 +1,5 @@
 import type { RequestHandler } from "./$types";
-import { recipes } from "$lib/config/cookbook";
+import { recipes } from "#lib/config/cookbook.ts";
 
 const cookbookBaseUrl = "https://svelte-ai-elements.vercel.app/cookbook";
 

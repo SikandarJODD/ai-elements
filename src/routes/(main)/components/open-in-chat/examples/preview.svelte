@@ -8,7 +8,7 @@
 		OpenInT3,
 		OpenInTrigger,
 		OpenInV0,
-	} from "$lib/components/ai-elements/open-in-chat/index.js";
+	} from "#lib/components/ai-elements/open-in-chat/index.js";
 
 	let sampleQuery = "How can I implement authentication in SvelteKit?";
 </script>

@@ -18,7 +18,7 @@ pnpm dlx shadcn-svelte@latest add https://svelte-ai-elements.vercel.app/r/prompt
 
 ## First usage
 
-Import `* as PromptInput` from `$lib/components/ai-elements/prompt-input` and render `PromptInput.Root`, `PromptInput.Body`, `PromptInput.Textarea`, `PromptInput.Toolbar`, and `PromptInput.Submit`.
+Import `* as PromptInput` from `#lib/components/ai-elements/prompt-input/index.ts` and render `PromptInput.Root`, `PromptInput.Body`, `PromptInput.Textarea`, `PromptInput.Toolbar`, and `PromptInput.Submit`.
 
 ## Next step
 

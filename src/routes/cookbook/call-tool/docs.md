@@ -29,7 +29,7 @@ export const getWeather = tool({
 
 ```typescript
 import { streamText, convertToModelMessages, stepCountIs } from "ai";
-import { getWeather } from "$lib/components/cookbook/tools";
+import { getWeather } from "#lib/components/cookbook/tools/index.ts";
 
 const tools = { getWeather };
 

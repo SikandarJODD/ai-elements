@@ -1,13 +1,13 @@
-import IndexTsRaw from "$lib/components/ai-elements/tool/index.ts?raw";
-import ToolContentSvelteRaw from "$lib/components/ai-elements/tool/tool-content.svelte?raw";
-import ToolContextSvelteTsRaw from "$lib/components/ai-elements/tool/tool-context.svelte.ts?raw";
-import ToolHeaderSvelteRaw from "$lib/components/ai-elements/tool/tool-header.svelte?raw";
-import ToolInputSvelteRaw from "$lib/components/ai-elements/tool/tool-input.svelte?raw";
-import ToolOutputSvelteRaw from "$lib/components/ai-elements/tool/tool-output.svelte?raw";
-import ToolSvelteRaw from "$lib/components/ai-elements/tool/tool.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/tool/index.ts?raw";
+import ToolContentSvelteRaw from "#lib/components/ai-elements/tool/tool-content.svelte?raw";
+import ToolContextSvelteTsRaw from "#lib/components/ai-elements/tool/tool-context.svelte.ts?raw";
+import ToolHeaderSvelteRaw from "#lib/components/ai-elements/tool/tool-header.svelte?raw";
+import ToolInputSvelteRaw from "#lib/components/ai-elements/tool/tool-input.svelte?raw";
+import ToolOutputSvelteRaw from "#lib/components/ai-elements/tool/tool-output.svelte?raw";
+import ToolSvelteRaw from "#lib/components/ai-elements/tool/tool.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

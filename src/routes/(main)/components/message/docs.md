@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { Message } from "$lib/components/ai-elements/message";
+  import { Message } from "#lib/components/ai-elements/message/index.ts";
 </script>
 
 <Message />

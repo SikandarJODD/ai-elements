@@ -2,7 +2,7 @@ import { streamText, Output } from "ai";
 import { z } from "zod";
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
 import type { RequestHandler } from "./$types";
-import { OPENROUTER_API_KEY } from "$env/static/private";
+import { OPENROUTER_API_KEY } from "$app/env/private";
 
 let defaultModel = "z-ai/glm-4.5-air:free";
 

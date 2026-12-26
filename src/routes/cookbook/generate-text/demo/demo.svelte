@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Button } from "$lib/components/ui/button";
-	import { Textarea } from "$lib/components/ui/textarea";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import { Textarea } from "#lib/components/ui/textarea/index.ts";
 	import type { ModelMessage } from "ai";
 
 	let value = $state("What is Life?"); // Default Prompt

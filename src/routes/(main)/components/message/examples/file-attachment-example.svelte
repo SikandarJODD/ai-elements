@@ -5,7 +5,7 @@
 		MessageAttachments,
 		MessageContent,
 		MessageResponse,
-	} from "$lib/components/ai-elements/message";
+	} from "#lib/components/ai-elements/message/index.ts";
 </script>
 
 <div class="flex w-2xl mx-auto flex-col gap-4">

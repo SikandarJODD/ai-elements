@@ -1,9 +1,9 @@
-import IndexTsRaw from "$lib/components/ai-elements/suggestion/index.ts?raw";
-import SuggestionSvelteRaw from "$lib/components/ai-elements/suggestion/suggestion.svelte?raw";
-import SuggestionsSvelteRaw from "$lib/components/ai-elements/suggestion/suggestions.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/suggestion/index.ts?raw";
+import SuggestionSvelteRaw from "#lib/components/ai-elements/suggestion/suggestion.svelte?raw";
+import SuggestionsSvelteRaw from "#lib/components/ai-elements/suggestion/suggestions.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { goto } from "$app/navigation";
 	import { page } from "$app/state";
-	import { recipes } from "$lib/config/cookbook";
-	import { getPrevNext } from "$lib/registry/components";
-	import { Button } from "$lib/components/ui/button";
-	import * as ButtonGroup from "$lib/components/ui/button-group";
-	import * as DropdownMenu from "$lib/components/ui/dropdown-menu";
-	import * as Kbd from "$lib/components/ui/kbd";
-	import * as Tooltip from "$lib/components/ui/tooltip";
+	import { recipes } from "#lib/config/cookbook.ts";
+	import { getPrevNext } from "#lib/registry/components.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
+	import * as ButtonGroup from "#lib/components/ui/button-group/index.ts";
+	import * as DropdownMenu from "#lib/components/ui/dropdown-menu/index.ts";
+	import * as Kbd from "#lib/components/ui/kbd/index.ts";
+	import * as Tooltip from "#lib/components/ui/tooltip/index.ts";
 	import {
 		OpenIn,
 		OpenInContent,
@@ -16,9 +16,9 @@
 		OpenInClaude,
 		OpenInScira,
 		OpenInT3,
-	} from "$lib/components/ui/open-in-chat";
-	import { CopyMarkdown } from "$lib/components/ui/copy-markdown";
-	import MarkdownIcon from "$lib/components/icons/markdown.svelte";
+	} from "#lib/components/ui/open-in-chat/index.ts";
+	import { CopyMarkdown } from "#lib/components/ui/copy-markdown/index.ts";
+	import MarkdownIcon from "#lib/components/icons/markdown.svelte";
 	import { ChevronDown, ChevronLeft, ChevronRight } from "@lucide/svelte";
 
 	type NavLink = {

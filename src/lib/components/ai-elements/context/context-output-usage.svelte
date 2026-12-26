@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import { getContextValue, estimateCost } from "./context-context.svelte.js";
 	import TokensWithCost from "./tokens-with-cost.svelte";
 

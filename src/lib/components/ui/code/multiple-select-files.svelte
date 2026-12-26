@@ -1,14 +1,21 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
-	import type { CodeBlock } from "$lib/types/code";
+	import { cn } from "#lib/utils.ts";
+	import type { CodeBlock } from "#lib/types/code.ts";
 	import Root from "./code.svelte";
-	import * as Select from "$lib/components/ui/select/index.js";
-	import * as DropdownMenu from "$lib/components/ui/dropdown-menu/index.js";
-	import * as Tooltip from "$lib/components/ui/tooltip/index.js";
-	import { Button } from "$lib/components/ui/button/index.js";
-	import { CopyButton } from "$lib/components/ui/copy-button";
+	import * as Select from "#lib/components/ui/select/index.js";
+	import * as DropdownMenu from "#lib/components/ui/dropdown-menu/index.js";
+	import * as Tooltip from "#lib/components/ui/tooltip/index.js";
+	import { Button } from "#lib/components/ui/button/index.js";
+	import { CopyButton } from "#lib/components/ui/copy-button/index.ts";
 	import { mergeProps } from "bits-ui";
-	import { CodeIcon, CSS, Markdown, Svelte, Terminal, TypeScript } from "$lib/components/icons";
+	import {
+		CodeIcon,
+		CSS,
+		Markdown,
+		Svelte,
+		Terminal,
+		TypeScript,
+	} from "#lib/components/icons/index.ts";
 	import { FolderIcon, FolderTreeIcon } from "@lucide/svelte";
 
 	type Props = {

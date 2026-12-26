@@ -1,15 +1,15 @@
 <script lang="ts">
 	import CopyIcon from "@lucide/svelte/icons/copy";
 	import RefreshCcwIcon from "@lucide/svelte/icons/refresh-ccw";
-	import * as PromptInput from "$lib/components/ai-elements/prompt-input";
-	import type { PromptInputMessage } from "$lib/components/ai-elements/prompt-input";
+	import * as PromptInput from "#lib/components/ai-elements/prompt-input/index.ts";
+	import type { PromptInputMessage } from "#lib/components/ai-elements/prompt-input/index.ts";
 	import {
 		Message,
 		MessageContent,
 		MessageResponse,
 		MessageActions,
 		MessageAction,
-	} from "$lib/components/ai-elements/message";
+	} from "#lib/components/ai-elements/message/index.ts";
 
 	import { Chat } from "@ai-sdk/svelte";
 	let chat = new Chat({});

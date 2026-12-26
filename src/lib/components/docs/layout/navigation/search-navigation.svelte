@@ -1,16 +1,16 @@
 <script lang="ts">
-	import Badge from "$lib/components/ui/spell/badge/badge.svelte";
-	import Button from "$lib/components/ui/button/button.svelte";
-	import * as Command from "$lib/components/ui/command/index.js";
-	import * as Kbd from "$lib/components/ui/kbd/index.js";
-	import { recipes } from "$lib/config/cookbook";
+	import Badge from "#lib/components/ui/spell/badge/badge.svelte";
+	import Button from "#lib/components/ui/button/button.svelte";
+	import * as Command from "#lib/components/ui/command/index.js";
+	import * as Kbd from "#lib/components/ui/kbd/index.js";
+	import { recipes } from "#lib/config/cookbook.ts";
 	import {
 		// blockPages,
 		components,
 		docsPages,
 		// primitivePages
-	} from "$lib/registry/components";
-	import { type Component } from "$lib/registry/components";
+	} from "#lib/registry/components.ts";
+	import { type Component } from "#lib/registry/components.ts";
 	let open = $state(false);
 
 	function handleKeydown(e: KeyboardEvent) {

@@ -9,8 +9,8 @@ import {
 } from "ai";
 import type { RequestHandler } from "./$types";
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
-import { OPENROUTER_API_KEY } from "$env/static/private";
-import { getLocation, getWeather } from "$lib/components/cookbook/tools";
+import { OPENROUTER_API_KEY } from "$app/env/private";
+import { getLocation, getWeather } from "#lib/components/cookbook/tools/index.ts";
 
 const tools = {
 	getLocation,

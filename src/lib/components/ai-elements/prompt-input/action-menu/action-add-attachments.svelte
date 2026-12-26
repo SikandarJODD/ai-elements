@@ -2,7 +2,7 @@
 	import { getAttachmentsContext } from "../context/attachments.svelte.js";
 	import ActionMenuItem from "./action-menu-item.svelte";
 	import ImageIcon from "@lucide/svelte/icons/image";
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 
 	interface Props {
 		onSelect?: () => void;

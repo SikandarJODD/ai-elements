@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { CollapsibleContent } from "$lib/components/ui/collapsible/index.js";
-	import { cn } from "$lib/utils";
+	import { CollapsibleContent } from "#lib/components/ui/collapsible/index.js";
+	import { cn } from "#lib/utils.ts";
 	import type { Snippet } from "svelte";
 
 	interface ToolContentProps {

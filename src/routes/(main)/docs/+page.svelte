@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { PUBLIC_WEBSITE_URL } from "$env/static/public";
-	import { CopyPageDropdown } from "$lib/components/docs/base/main";
-	import { Badge } from "$lib/components/ui/badge";
-	import { Button } from "$lib/components/ui/button";
+	import { PUBLIC_WEBSITE_URL } from "$app/env/public";
+	import { CopyPageDropdown } from "#lib/components/docs/base/main/index.ts";
+	import { Badge } from "#lib/components/ui/badge/index.ts";
+	import { Button } from "#lib/components/ui/button/index.ts";
 	import ArrowRightIcon from "@lucide/svelte/icons/arrow-right";
 	import SparklesIcon from "@lucide/svelte/icons/sparkles";
 	import { MetaTags } from "svelte-meta-tags";

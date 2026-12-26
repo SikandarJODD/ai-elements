@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { TypeScript } from "$lib/components/icons";
-	import { Svelte, Terminal, CSS, Markdown } from "$lib/components/icons";
-	import * as Code from "$lib/components/ui/code";
-	import type { CodeBlock } from "$lib/types/code";
+	import { TypeScript } from "#lib/components/icons/index.ts";
+	import { Svelte, Terminal, CSS, Markdown } from "#lib/components/icons/index.ts";
+	import * as Code from "#lib/components/ui/code/index.ts";
+	import type { CodeBlock } from "#lib/types/code.ts";
 	import CopyButton from "../copy-button/copy-button.svelte";
-	import * as ButtonGroup from "$lib/components/ui/button-group/index.js";
+	import * as ButtonGroup from "#lib/components/ui/button-group/index.js";
 	import Button from "../button/button.svelte";
 	import { untrack } from "svelte";
 

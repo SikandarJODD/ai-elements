@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Suggestion, Suggestions } from "$lib/components/ai-elements/suggestion/index.js";
+	import { Suggestion, Suggestions } from "#lib/components/ai-elements/suggestion/index.js";
 
 	let suggestions = [
 		"What are the latest trends in AI?",

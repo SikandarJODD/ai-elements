@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import { Controls as ControlsPrimitive, type ControlsProps } from "@xyflow/svelte";
 
 	// indexing

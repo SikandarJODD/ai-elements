@@ -16,19 +16,19 @@
 </script>
 
 <script lang="ts">
-	import { cn } from "$lib/utils";
-	import * as Tabs from "$lib/components/ui/tabs";
-	import type { CodeBlock } from "$lib/types/code";
+	import { cn } from "#lib/utils.ts";
+	import * as Tabs from "#lib/components/ui/tabs/index.ts";
+	import type { CodeBlock } from "#lib/types/code.ts";
 	import { Steps, Step } from "$markdown";
-	import { MultipleSelectFiles, SingleFile } from "$lib/components/ui/code";
-	import { PMCommand } from "$lib/components/ui/pm-command";
+	import { MultipleSelectFiles, SingleFile } from "#lib/components/ui/code/index.ts";
+	import { PMCommand } from "#lib/components/ui/pm-command/index.ts";
 	import { PersistedState } from "runed";
 	import type { Agent } from "package-manager-detector";
 	import { createLayoutMotion, STOP_UPDATE, MotionConfig } from "motion-sv";
-	import { jsrepo } from "$lib/config/repo";
+	import { jsrepo } from "#lib/config/repo.ts";
 	import { page } from "$app/state";
-	import type { InstallComponentDocs } from "$lib/types/structure";
-	import * as Code from "$lib/components/ui/code";
+	import type { InstallComponentDocs } from "#lib/types/structure.ts";
+	import * as Code from "#lib/components/ui/code/index.ts";
 
 	let {
 		installUrl,

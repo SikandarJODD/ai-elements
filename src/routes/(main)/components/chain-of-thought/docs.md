@@ -27,7 +27,7 @@ Copy the component source files into your project and update the example files w
 
 ```svelte
 <script lang="ts">
-  import { ChainOfThought } from "$lib/components/ai-elements/chain-of-thought";
+  import { ChainOfThought } from "#lib/components/ai-elements/chain-of-thought/index.ts";
 </script>
 
 <ChainOfThought />

@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils.ts";
 	import type { Snippet } from "svelte";
 	import type { Collapsible as CollapsiblePrimitive } from "bits-ui";
 
@@ -9,7 +9,7 @@
 </script>
 
 <script lang="ts">
-	import { Collapsible } from "$lib/components/ui/collapsible/index.js";
+	import { Collapsible } from "#lib/components/ui/collapsible/index.js";
 
 	let {
 		class: className,

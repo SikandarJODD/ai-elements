@@ -1,6 +1,6 @@
 <script lang="ts">
-	import * as Conversation from "$lib/components/ai-elements/conversation";
-	import * as Message from "$lib/components/ai-elements/message";
+	import * as Conversation from "#lib/components/ai-elements/conversation/index.ts";
+	import * as Message from "#lib/components/ai-elements/message/index.ts";
 
 	import MessageSquare from "@lucide/svelte/icons/message-square";
 

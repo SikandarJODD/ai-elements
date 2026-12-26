@@ -152,11 +152,11 @@ npx shadcn-svelte@latest add https://svelte-ai-elements.vercel.app/r/workflow.js
   import {
     Conversation,
     ConversationContent,
-  } from "$lib/components/ai-elements/conversation";
+  } from "#lib/components/ai-elements/conversation/index.ts";
   import {
     Message,
     MessageContent,
-  } from "$lib/components/ai-elements/message";
+  } from "#lib/components/ai-elements/message/index.ts";
   import {
     PromptInput,
     PromptInputBody,
@@ -164,10 +164,13 @@ npx shadcn-svelte@latest add https://svelte-ai-elements.vercel.app/r/workflow.js
     PromptInputToolbar,
     PromptInputSubmit,
     type PromptInputMessage,
-  } from "$lib/components/ai-elements/prompt-input";
-  import { Response } from "$lib/components/ai-elements/response";
-  import { Reasoning } from "$lib/components/ai-elements/reasoning";
-  import { Actions, Action } from "$lib/components/ai-elements/action";
+  } from "#lib/components/ai-elements/prompt-input/index.ts";
+  import { Response } from "#lib/components/ai-elements/response/index.ts";
+  import { Reasoning } from "#lib/components/ai-elements/reasoning/index.ts";
+  import {
+    Actions,
+    Action,
+  } from "#lib/components/ai-elements/action/index.ts";
 
   let input = $state("");
   const chat = new Chat({ api: "/api/chat" });

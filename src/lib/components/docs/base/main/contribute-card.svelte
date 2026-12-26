@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { github_repo } from "$lib/config/repo";
+	import { github_repo } from "#lib/config/repo.ts";
 	import BugIcon from "@lucide/svelte/icons/bug";
 	import LightbulbIcon from "@lucide/svelte/icons/lightbulb";
 	let { class: className = "" }: { class?: string } = $props();

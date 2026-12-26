@@ -1,21 +1,21 @@
-import IndexTsRaw from "$lib/components/ai-elements/model-selector/index.ts?raw";
-import ModelSelectorContentSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-content.svelte?raw";
-import ModelSelectorDialogSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-dialog.svelte?raw";
-import ModelSelectorEmptySvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-empty.svelte?raw";
-import ModelSelectorGroupSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-group.svelte?raw";
-import ModelSelectorInputSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-input.svelte?raw";
-import ModelSelectorItemSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-item.svelte?raw";
-import ModelSelectorListSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-list.svelte?raw";
-import ModelSelectorLogoGroupSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-logo-group.svelte?raw";
-import ModelSelectorLogoSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-logo.svelte?raw";
-import ModelSelectorNameSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-name.svelte?raw";
-import ModelSelectorSeparatorSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-separator.svelte?raw";
-import ModelSelectorShortcutSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-shortcut.svelte?raw";
-import ModelSelectorTriggerSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector-trigger.svelte?raw";
-import ModelSelectorSvelteRaw from "$lib/components/ai-elements/model-selector/model-selector.svelte?raw";
+import IndexTsRaw from "#lib/components/ai-elements/model-selector/index.ts?raw";
+import ModelSelectorContentSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-content.svelte?raw";
+import ModelSelectorDialogSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-dialog.svelte?raw";
+import ModelSelectorEmptySvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-empty.svelte?raw";
+import ModelSelectorGroupSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-group.svelte?raw";
+import ModelSelectorInputSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-input.svelte?raw";
+import ModelSelectorItemSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-item.svelte?raw";
+import ModelSelectorListSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-list.svelte?raw";
+import ModelSelectorLogoGroupSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-logo-group.svelte?raw";
+import ModelSelectorLogoSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-logo.svelte?raw";
+import ModelSelectorNameSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-name.svelte?raw";
+import ModelSelectorSeparatorSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-separator.svelte?raw";
+import ModelSelectorShortcutSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-shortcut.svelte?raw";
+import ModelSelectorTriggerSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector-trigger.svelte?raw";
+import ModelSelectorSvelteRaw from "#lib/components/ai-elements/model-selector/model-selector.svelte?raw";
 
-import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "$lib/types/structure";
-import type { SEO } from "$lib/types/seo";
+import type { ComponentDoc, ComponentMeta, InstallComponentDocs } from "#lib/types/structure.ts";
+import type { SEO } from "#lib/types/seo.ts";
 import Preview from "./examples/preview.svelte";
 import PreviewCode from "./examples/preview.svelte?raw";
 

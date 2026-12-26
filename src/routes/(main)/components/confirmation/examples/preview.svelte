@@ -1,5 +1,5 @@
 <script lang="ts">
-	import * as Confirmation from "$lib/components/ai-elements/confirmation/index.js";
+	import * as Confirmation from "#lib/components/ai-elements/confirmation/index.js";
 	import CheckIcon from "@lucide/svelte/icons/check";
 	import XIcon from "@lucide/svelte/icons/x";
 

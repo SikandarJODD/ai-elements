@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { page } from "$app/state";
-	import * as Sidebar from "$lib/components/ui/sidebar/index.js";
+	import * as Sidebar from "#lib/components/ui/sidebar/index.js";
 	import ExternalLinkIcon from "@lucide/svelte/icons/external-link";
-	import { recipes } from "$lib/config/cookbook";
+	import { recipes } from "#lib/config/cookbook.ts";
 	import { type ComponentProps } from "svelte";
 
 	let { ref = $bindable(null), ...restProps }: ComponentProps<typeof Sidebar.Root> = $props();

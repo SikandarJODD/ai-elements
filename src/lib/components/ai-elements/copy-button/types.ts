@@ -1,9 +1,9 @@
 import type { Snippet } from "svelte";
-import type { UseClipboard } from "$lib/hooks/use-clipboard.svelte";
+import type { UseClipboard } from "#lib/hooks/use-clipboard.svelte.ts";
 import type { HTMLAttributes } from "svelte/elements";
 import type { WithChildren, WithoutChildren } from "bits-ui";
 
-import type { ButtonSize, ButtonVariant } from "$lib/components/ui/button/index.js";
+import type { ButtonSize, ButtonVariant } from "#lib/components/ui/button/index.js";
 
 export type ButtonPropsWithoutHTML = WithChildren<{
 	ref?: HTMLElement | null;

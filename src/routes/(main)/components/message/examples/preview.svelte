@@ -1,5 +1,9 @@
 <script lang="ts">
-	import { Message, MessageContent, MessageResponse } from "$lib/components/ai-elements/message";
+	import {
+		Message,
+		MessageContent,
+		MessageResponse,
+	} from "#lib/components/ai-elements/message/index.ts";
 
 	let content = `Svelte is a frontend framework used to build fast web applications and user interfaces.
 

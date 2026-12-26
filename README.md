@@ -39,8 +39,8 @@ Here is a very basic `Prompt Input` example f:
 
 ```svelte
 <script lang="ts">
-  import * as PromptInput from "$lib/components/ai-elements/prompt-input";
-  import type { Message } from "$lib/components/ai-elements/prompt-input";
+  import * as PromptInput from "#lib/components/ai-elements/prompt-input/index.ts";
+  import type { Message } from "#lib/components/ai-elements/prompt-input/index.ts";
   import { Chat } from "@ai-sdk/svelte";
 
   let chat = new Chat({});

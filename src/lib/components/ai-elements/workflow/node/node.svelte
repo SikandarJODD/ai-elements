@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { Card } from "$lib/components/ui/card";
+	import { Card } from "#lib/components/ui/card/index.ts";
 	import { Handle, Position } from "@xyflow/svelte";
-	import { cn, type WithElementRef } from "$lib/utils";
+	import { cn, type WithElementRef } from "#lib/utils.ts";
 	import type { HTMLAttributes } from "svelte/elements";
 
 	// indexing

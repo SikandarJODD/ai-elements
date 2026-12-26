@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { cn } from "$lib/utils";
-	import { Badge } from "$lib/components/ui/badge/index.js";
+	import { cn } from "#lib/utils.ts";
+	import { Badge } from "#lib/components/ui/badge/index.js";
 	import type { Snippet } from "svelte";
 	import type { HTMLAttributes } from "svelte/elements";
 
