@@ -27,6 +27,7 @@
 		"@tailwindcss/vite": "^4.3.5",
 		"bits-ui": "^2.24.3",
 		"clsx": "^2.1.1",
+		"cn": "^0.5.2",
 		"embla-carousel-svelte": "^8.6.0",
 		"prettier": "^3.10.3",
 		"prettier-plugin-svelte": "^4.2.0",
