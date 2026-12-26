@@ -152,6 +152,8 @@
 			};
 
 			let onDrop = (e: DragEvent) => {
+				if (e.target instanceof Node && formRef?.contains(e.target)) return;
+
 				if (e.dataTransfer?.types?.includes("Files")) {
 					e.preventDefault();
 				}
