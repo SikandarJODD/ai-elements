@@ -27,5 +27,5 @@
 <Toaster richColors position="bottom-center" />
 
 <!-- <Banner /> -->
-<AppHeader />
+<!-- <AppHeader /> -->
 {@render children?.()}

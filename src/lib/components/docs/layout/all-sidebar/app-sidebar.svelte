@@ -81,9 +81,9 @@
 	);
 </script>
 
-<Sidebar.Root class="bg-background mt-14" {...restProps} bind:ref>
+<Sidebar.Root {...restProps} bind:ref variant="inset">
 	<Sidebar.Content bind:ref={contentRef}>
-		<ScrollFadeEffect class="max-h-[calc(100vh-6rem)] py-4 pr-1">
+		<ScrollFadeEffect class="py-4 pr-1">
 			<!-- We create a Sidebar.Group for each parent. -->
 			{#each data.navMain as group (group.title)}
 				<Sidebar.Group>
