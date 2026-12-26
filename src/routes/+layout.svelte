@@ -4,8 +4,8 @@
 	import { ModeWatcher, toggleMode } from "mode-watcher";
 	import { Toaster } from "svelte-sonner";
 	import { PressedKeys, activeElement } from "runed";
-	import AppHeader from "#lib/components/docs/layout/navigation/header/app-header.svelte";
-	import Banner from "#lib/components/docs/base/main/banner.svelte";
+	import { AppSidebar } from "#lib/components/docs/layout/all-sidebar/index.ts";
+	import * as Sidebar from "#lib/components/ui/sidebar/index.js";
 	let { children } = $props();
 
 	let keys = new PressedKeys();
@@ -26,6 +26,13 @@
 <ModeWatcher defaultMode="dark" />
 <Toaster richColors position="bottom-center" />
 
-<!-- <Banner /> -->
-<!-- <AppHeader /> -->
-{@render children?.()}
+<Sidebar.Provider>
+	<AppSidebar />
+	<Sidebar.Inset class="border">
+		<div data-sidebar-toolbar class="flex items-center px-2 md:hidden">
+			<Sidebar.Trigger class="text-muted-foreground" />
+		</div>
+
+		{@render children?.()}
+	</Sidebar.Inset>
+</Sidebar.Provider>

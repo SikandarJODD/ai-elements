@@ -4,8 +4,6 @@
 	import DocsNavigation from "#lib/components/docs/layout/navigation/docs-navigation.svelte";
 	import { UseToc } from "#lib/hooks/use-toc.svelte.ts";
 	import { getPrevNext } from "#lib/registry/components.ts";
-	import * as Sidebar from "#lib/components/ui/sidebar/index.js";
-	import AppSidebar from "#lib/components/docs/layout/all-sidebar/app-sidebar.svelte";
 	import ContributeCard from "#lib/components/docs/base/main/contribute-card.svelte";
 	import SupportWork from "#lib/components/docs/base/main/support-work.svelte";
 
@@ -29,34 +27,31 @@
 	});
 </script>
 
-<Sidebar.Provider>
-	<AppSidebar />
-	<div
-		class="grid w-full grid-cols-1 gap-x-8 px-4 py-6 sm:px-6 md:grid-cols-6 lg:grid-cols-8 lg:gap-x-10 lg:pr-4 lg:pl-6 xl:grid-cols-8 xl:pl-10"
-	>
-		<main class="min-w-full md:col-span-6 lg:col-span-6 xl:col-span-6" bind:this={toc.ref}>
-			<!-- Main area -->
-			{@render children()}
+<div
+	class="grid w-full grid-cols-1 gap-x-8 px-4 py-6 sm:px-6 md:grid-cols-6 lg:grid-cols-8 lg:gap-x-10 lg:pr-4 lg:pl-6 xl:grid-cols-8 xl:pl-10"
+>
+	<div class="min-w-0 md:col-span-6 lg:col-span-6 xl:col-span-6" bind:this={toc.ref}>
+		<!-- Main area -->
+		{@render children()}
 
-			<!-- Prev/Next Navigation -->
-			<DocsNavigation previous={navigation.previous} next={navigation.next} />
-		</main>
+		<!-- Prev/Next Navigation -->
+		<DocsNavigation previous={navigation.previous} next={navigation.next} />
+	</div>
 
-		<aside class="hidden w-full shrink-0 lg:col-span-2 lg:block xl:col-span-2">
-			<div class="sticky top-28">
-				<div class="flex h-[calc(100vh-10rem)] min-h-0 flex-col">
-					<div>
-						<h2 class="mb-2 text-sm font-medium">On this page</h2>
-					</div>
-					<div class="min-h-0 flex-1 overflow-y-auto pr-2">
-						<Toc toc={toc.current}></Toc>
-						<ContributeCard class="mt-auto" />
-					</div>
-					<div>
-						<SupportWork />
-					</div>
+	<aside class="hidden w-full shrink-0 lg:col-span-2 lg:block xl:col-span-2">
+		<div class="sticky top-28">
+			<div class="flex h-[calc(100vh-10rem)] min-h-0 flex-col">
+				<div>
+					<h2 class="mb-2 text-sm font-medium">On this page</h2>
+				</div>
+				<div class="min-h-0 flex-1 overflow-y-auto pr-2">
+					<Toc toc={toc.current}></Toc>
+					<ContributeCard class="mt-auto" />
+				</div>
+				<div>
+					<SupportWork />
 				</div>
 			</div>
-		</aside>
-	</div>
-</Sidebar.Provider>
+		</div>
+	</aside>
+</div>
